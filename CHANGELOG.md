@@ -5,6 +5,15 @@ All notable changes to this skill are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] — Stage-aware accumulation (2026-09-27)
+
+- Added The Wealth Ladder as strategic routing and Just Keep Buying as the empirical operating layer, preserving the existing module architecture and individual-security exclusion.
+- Integrated household foundation → wealth-stage diagnosis → dominant lever → saving/investing/financing → liquidity/downside stress → life-stage utility.
+- Preserved original wealth bands, named heuristics, and historical assumptions as conditional source material; added boundaries for illiquid wealth, income loss, fixed-date goals, concentration, and retirement withdrawals.
+- Updated worked comparisons that previously implied categorical borrowing or debt-classification conclusions.
+- Added discovery alias and maintainer-only fidelity records; aligned default-language guidance with the English source corpus and explicit user overrides.
+- Structural, source-fidelity, and editorial review recorded separately from controlled behavioral acceptance, which remains unrun.
+
 ## [Unreleased] — Expert core and project guidance
 
 ### Consistency fixes (2026-09-09)

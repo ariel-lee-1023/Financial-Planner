@@ -1,0 +1,11 @@
+{
+  "status": "unrun",
+  "reason": "No fresh-context model endpoint selected or supplied for this task. No model responses or grades were generated.",
+  "suite_sha256": "7883c1c39368ce9527822cd54d47f7339da9dd0597d22d4130e8b0a976da4d60",
+  "attempted_record_check": {
+    "command": "acceptance_suite.py PROJECT --suite fidelity-ledger/acceptance-suite.json",
+    "exit_code": 2,
+    "result": "--results or verified runner paths required"
+  },
+  "editorial_review": "See evaluation.md; not behavioral acceptance."
+}

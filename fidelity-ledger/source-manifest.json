@@ -1,0 +1,46 @@
+{
+  "revision": "2026-09-27",
+  "source_language": "English",
+  "default_language_basis": "All represented source modules are English; explicit user language overrides remain supported.",
+  "sources": [
+    {
+      "id": "just-keep-buying",
+      "title": "Just Keep Buying: Proven Ways to Save Money and Build Your Wealth",
+      "author": "Nick Maggiulli",
+      "edition_year": 2022,
+      "filename": "Just-Keep-Buying-Proven-ways-to-save-money-and-build-your-wealth-Nick-Maggiulli.md",
+      "sha256": "32bd705349a62a6f966e76f0e8907a6f80268604ff5da955bb3a1d061db90693",
+      "format": "Markdown",
+      "estimated_full_source_tokens": 91377,
+      "estimated_pages": 203,
+      "page_count_is_estimate": true,
+      "chapters_from_toc": 21,
+      "extraction_detected_chapters": 0,
+      "source_span_in_extraction": [
+        4,
+        4733
+      ],
+      "target": "references/just-keep-buying.md"
+    },
+    {
+      "id": "wealth-ladder",
+      "title": "The Wealth Ladder: Proven Strategies for Every Step of Your Financial Life",
+      "author": "Nick Maggiulli",
+      "edition_year": 2025,
+      "filename": "The-Wealth-Ladder-Proven-Strategies-for-Every-Step-of-Your-Financial-Life-Nick-M.md",
+      "sha256": "cb560bc0c4ce6a03ff63d9ddde83e6fccd5dacd19a9fcd6bd0f8dd85653a3e71",
+      "format": "Markdown",
+      "estimated_full_source_tokens": 87112,
+      "estimated_pages": 194,
+      "page_count_is_estimate": true,
+      "chapters_from_toc": 13,
+      "extraction_detected_chapters": 1,
+      "source_span_in_extraction": [
+        4737,
+        6533
+      ],
+      "target": "references/wealth-ladder.md"
+    }
+  ],
+  "extraction": "First-party scripts/extract.py, text mode; original books excluded from publication."
+}

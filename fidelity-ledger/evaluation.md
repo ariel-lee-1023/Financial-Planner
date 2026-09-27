@@ -1,0 +1,38 @@
+# Evaluation — 2026-09-27
+
+## Status
+
+Structural and editorial review completed; controlled behavioral acceptance is **unrun**. No prediction endpoint was selected or supplied for this task. No baseline/core/full responses, grades, retrieval traces, or improvement scores were fabricated. The frozen version-2 suite contains four development and four final scenarios. It was defined after conversion/structural inspection and before semantic extraction. No prior acceptance suite/results existed in the destination.
+
+The final scenarios were not executed as a held-out model test. Discussion of corresponding content below is editorial review, not an independent acceptance result. Structural success cannot establish that the model reasons better, retrieves correctly in practice, or avoids regressions in live use.
+
+## Editorial checks on the finished candidate
+
+| Scenario family | Evidence in candidate | Review outcome and limit |
+|---|---|---|
+| Modest assets, meaningful annual savings | Core dominant-lever section; JKB ch. 1; synthesis small-portfolio example | Compares contributions and feasible changes, not promised alpha. Content present; no model execution. |
+| Windfall plus tuition and expensive debt | Core accumulation section; JKB ch. 8 and 13; synthesis $100k scenario | Segregates commitments and reserves before deployment; residual arithmetic verified. |
+| Illiquid homeowner and same-net-worth retiree | Wealth Ladder ch. 1; synthesis same-net-worth scenario | Distinguishes accessible assets and withdrawal needs from source wealth band. |
+| Sufficient household considering business risk | Wealth Ladder ch. 7–9; synthesis business/life-stage example | Explicit option to stop climbing and preserve time-sensitive utility; no mandatory entrepreneurship. |
+| Immediate investment, phasing, and dip waiting | JKB ch. 13–14 | Distinguishes cash availability, sample/horizon, cash yields, risk and behavioral schedule; no promised return. |
+| Crash during withdrawals | Core stress section; JKB ch. 15–17 | Separates withdrawal sequence risk from continued contributions and conditions recovery arithmetic. |
+| Concentration and urgent sale | JKB ch. 18; synthesis tensions | “Sell slowly” is overridden by needs or unacceptable risk; portfolio-level risk reduction only. |
+| Current tax or lending rules outside corpus | Scope/currency; JKB ch. 7 and 19 | Requires current primary-source verification and jurisdiction. Does not import dated 43% DTI, fees, or account rules. |
+| Individual stock request | Description, core, JKB ch. 12 | Exclusion preserved; source's recreational exception deliberately not adopted. |
+| Legacy debt/liquidity cases | Revised synthesis degree and mortgage examples | Removed rate-only debt labels, certain-return treatment, and “definitely borrow” conclusion. Four old source references preserved byte-for-byte. |
+| Language cases | Core default and AGENTS | English query/default and non-English query without explicit override use English; explicit language request changes output. Semantic instruction review only. |
+| README introduction | Opening first-person reasoning | Explains cash-flow timing, stage-specific levers, evidence limits, and utility before bibliography; matches actual core. |
+
+## Structural validation and architecture exception
+
+The required unmodified `validate_library.py PROJECT --layout published-repo --json` was run. Its generic naming contract reports no `reference-*.md` books because this existing repository uses descriptive names such as `value-of-debt.md`. This is an intentional existing-architecture exception, not a missing source library. The generic report is preserved in validation.json.
+
+The accompanying validate_existing_layout.py handles only that exact prefix mismatch, then applies the same unmodified frontmatter, router, token-budget, and reference checks to every actual module. It checks all seven routing targets, all six source modules, synthesis size, root layout/discovery, MIT text/author, relative links, language declaration, and separate injection scans. Other generic errors remain failures. Legacy source headers with nonnumeric section descriptions can produce budget warnings; hard caps still apply. No metatool files were changed.
+
+Run from any checkout with the metatool available:
+
+```bash
+python3 fidelity-ledger/validate_existing_layout.py . --tool-root /path/to/Books-to-Skill-Refs --out /tmp/financial-planner-validation.json
+```
+
+Validation records contain runtime hashes so content changes invalidate their applicability. The tests are structural and arithmetic; they do not independently reproduce the books' datasets. The raw source books, API credentials, and scratch extraction files are not part of the repository.

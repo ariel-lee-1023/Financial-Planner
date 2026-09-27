@@ -1,0 +1,18 @@
+{
+  "jkb": {
+    "unique_lines": 1573,
+    "repeated_lines": 2,
+    "input_tokens": 31901,
+    "unresolved": [],
+    "coverage_fraction": 0.3325581395348837,
+    "budget_alert": true
+  },
+  "ladder": {
+    "unique_lines": 540,
+    "repeated_lines": 46,
+    "input_tokens": 30489,
+    "unresolved": [],
+    "coverage_fraction": 0.3005008347245409,
+    "budget_alert": true
+  }
+}

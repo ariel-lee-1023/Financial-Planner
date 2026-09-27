@@ -1,0 +1,360 @@
+{
+  "sources": {
+    "jkb": {
+      "lines": 4730,
+      "output_budget": 6058
+    },
+    "ladder": {
+      "lines": 1797,
+      "output_budget": 5252
+    }
+  },
+  "reads": [
+    {
+      "source": "ladder",
+      "start": 85,
+      "end": 133,
+      "tokens": 2402,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 166,
+      "end": 237,
+      "tokens": 3482,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 431,
+      "end": 489,
+      "tokens": 2260,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 504,
+      "end": 515,
+      "tokens": 285,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 195,
+      "end": 273,
+      "tokens": 1647,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 325,
+      "end": 381,
+      "tokens": 1009,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 525,
+      "end": 563,
+      "tokens": 889,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 735,
+      "end": 757,
+      "tokens": 272,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 1027,
+      "end": 1075,
+      "tokens": 924,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 253,
+      "end": 273,
+      "tokens": 1506,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 538,
+      "end": 580,
+      "tokens": 2825,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 607,
+      "end": 631,
+      "tokens": 1252,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 653,
+      "end": 675,
+      "tokens": 797,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 704,
+      "end": 750,
+      "tokens": 3500,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 806,
+      "end": 836,
+      "tokens": 1609,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 870,
+      "end": 882,
+      "tokens": 1774,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 938,
+      "end": 950,
+      "tokens": 176,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 1025,
+      "end": 1051,
+      "tokens": 946,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 1168,
+      "end": 1200,
+      "tokens": 1545,
+      "reason": "verification",
+      "question": "What are the exact mobility limitations and legacy formulation after earlier output was truncated?",
+      "resolution": "Verified historical US ten/twenty-year comparisons, no individual forecast, and Legacy = Action \u00d7 Wealth."
+    },
+    {
+      "source": "ladder",
+      "start": 1244,
+      "end": 1256,
+      "tokens": 1068,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 1288,
+      "end": 1300,
+      "tokens": 770,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 1374,
+      "end": 1388,
+      "tokens": 1219,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 1468,
+      "end": 1498,
+      "tokens": 1397,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "ladder",
+      "start": 1168,
+      "end": 1198,
+      "tokens": 1522,
+      "reason": "verification",
+      "question": "What are the exact mobility limitations and legacy formulation after earlier output was truncated?",
+      "resolution": "Verified historical US ten/twenty-year comparisons, no individual forecast, and Legacy = Action \u00d7 Wealth."
+    },
+    {
+      "source": "ladder",
+      "start": 1033,
+      "end": 1047,
+      "tokens": 154,
+      "reason": "verification",
+      "question": "What are the exact mobility limitations and legacy formulation after earlier output was truncated?",
+      "resolution": "Verified historical US ten/twenty-year comparisons, no individual forecast, and Legacy = Action \u00d7 Wealth."
+    },
+    {
+      "source": "jkb",
+      "start": 2690,
+      "end": 2815,
+      "tokens": 2144,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 2830,
+      "end": 2958,
+      "tokens": 2673,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 2814,
+      "end": 2829,
+      "tokens": 321,
+      "reason": "verification",
+      "question": "What precisely distinguishes available-capital Buy Now from twelve installments?",
+      "resolution": "All capital exists initially; twelve equal installments start in first month. Kept distinct from new earnings."
+    },
+    {
+      "source": "jkb",
+      "start": 3018,
+      "end": 3062,
+      "tokens": 767,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 3108,
+      "end": 3142,
+      "tokens": 677,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 3512,
+      "end": 3548,
+      "tokens": 728,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 3572,
+      "end": 3658,
+      "tokens": 1467,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 1368,
+      "end": 1504,
+      "tokens": 3750,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 1538,
+      "end": 1660,
+      "tokens": 2304,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 3698,
+      "end": 3737,
+      "tokens": 583,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 3803,
+      "end": 3897,
+      "tokens": 2401,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 857,
+      "end": 889,
+      "tokens": 661,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 1686,
+      "end": 1749,
+      "tokens": 1246,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 1776,
+      "end": 1808,
+      "tokens": 465,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 3299,
+      "end": 3334,
+      "tokens": 711,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 3374,
+      "end": 3403,
+      "tokens": 516,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 3980,
+      "end": 4009,
+      "tokens": 667,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 4142,
+      "end": 4179,
+      "tokens": 1350,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 1150,
+      "end": 1174,
+      "tokens": 737,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 1312,
+      "end": 1336,
+      "tokens": 436,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 2054,
+      "end": 2125,
+      "tokens": 1414,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 2500,
+      "end": 2548,
+      "tokens": 732,
+      "reason": "targeted source inspection"
+    },
+    {
+      "source": "jkb",
+      "start": 2995,
+      "end": 3017,
+      "tokens": 410,
+      "reason": "targeted source inspection"
+    }
+  ],
+  "measurement_note": "Token fields are script-density estimates of cleaned requested slices. Some tool outputs were truncated, so these are conservative expenditure upper bounds, not exact model-visible input-token counts. Line coverage records requested spans, not proof that every line was visible or read. Heading probes/front-matter inspection are not included. Targeted rereads resolved material truncated claims; no exhaustive source coverage is claimed.",
+  "expenditure_review": "The four-times-budget alert was crossed during new evidence gathering. Subsequent reads were restricted to unresolved formulation/exception checks (deployment definitions, mobility limits, debt liquidity puzzle, asset-menu boundary, dip experiment). No full-corpus reread was performed. Output budgets remain 6,058 and 5,252 estimated tokens; density favored retaining qualifications over anecdotes."
+}

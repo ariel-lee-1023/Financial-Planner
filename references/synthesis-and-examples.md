@@ -1,86 +1,83 @@
 # Cross-Book Synthesis, Conflict Resolution & Worked Examples
-**Depth**: study | **Role**: conflict resolver and decision-tree operator for the four frameworks
+**Depth**: study | **Role**: cross-source reasoning and illustrative household comparisons
 
-## Where the four frameworks agree, complement, and conflict
+## Which framework governs which part of the decision?
 
-### Agreements / complements
-- **Anderson ↔ Corporate Finance are the same claim.**  
-  Anderson’s “paying down debt earns a return equal to its after-tax cost” *is* the NPV / opportunity-cost rule applied to a liability. Corporate Finance supplies the calculation; Anderson supplies the taxonomy and liquidity overlay.
-- **Leimberg ↔ everyone.**  
-  Cash-flow timing and foundation needs constrain the other comparisons. When reserves are weak, compare reserve building, costly-debt relief, restructuring, and goal timing together; do not halt useful analysis at a generic threshold.
-- **Perkins ↔ Corporate Finance.**  
-  Perkins’ personal interest rate is an age-rising discount rate applied to *utility*. Same discounting machinery, different numerator (fulfillment instead of cash).
+This module is planner synthesis, not a claim that the six books agree in every circumstance. All numbers in its examples are invented assumptions for demonstrating a comparison, not source estimates or current market terms.
 
-### Conflicts
-- **Anderson (hold liquidity, use leverage, keep building) vs. Perkins (stop over-accumulating, spend down, die with zero).**  
-  Anderson optimizes the balance sheet; Perkins optimizes the life. They collide once the client has genuine surplus above the survival threshold.
-- **Pure NPV (“borrow cheap, invest the spread”) vs. Perkins (“money later is worth much less to you”).**  
-  A thin positive financial spread can be the wrong call if the cash would fund an age-locked experience now.
-- **Debt-free ideology vs. enriching debt.**  
-  Cultural “debt is bad” advice collides with both Anderson’s taxonomy and Corporate Finance’s after-tax math; the resolution is classification first.
+| Decision | Primary contribution | Boundary |
+|---|---|---|
+| What must be funded, when, and with what protection? | Leimberg: household cash flows, goals, foundation, implementation | Do not let a return calculation strand a committed goal |
+| Which class of problem matters most now? | The Wealth Ladder: changing constraints and opportunity costs | Net worth is context; composition, income, obligations, and ambition determine priority |
+| How should accumulation be executed? | Just Keep Buying: saving, investing, deployment, housing, and planned selling | Attach the historical assumptions; distinguish an accumulator from a withdrawing household |
+| Should cash repay debt, remain liquid, or fund something else? | Anderson: debt classification, liquidity, and balance-sheet capacity | Source thresholds are reference points; actual terms and stressed cash flows decide |
+| What is the economic comparison? | Corporate finance: after-tax cash flows, NPV, opportunity cost | Use consistent risk; corporate WACC is not an automatic household discount rate |
+| Is more wealth the right objective? | Perkins: time-sensitive utility; Wealth Ladder: finding a summit | Check adequacy, longevity, dependants, preferences, and legacy; no formula proves “enough” |
 
-## The resolution principle (which framework matters, and when)
+## A connected workflow to adapt
 
-The core's household-specific judgment governs this synthesis. Source numbers such as 3–6 months of reserves, ~4% borrowing cost, inflation + ~6%, ~25% securities-based borrowing, and Perkins' survival threshold are reference points, not universal gates or safe harbors.
+1. **Household foundation.** Establish essential spending, debt service, accessible reserves, catastrophic risks, and goal dates. When reserves and expensive debt compete, compare feasible funding sequences rather than declaring either must be fully resolved before all other analysis.
+2. **Wealth-stage diagnosis.** Separate total net worth, liquid assets, long-term investable assets, liabilities, and earning capacity. Identify whether the household is adding to assets or withdrawing. Use the Wealth Ladder to ask the right question, not to assign a mandatory strategy.
+3. **Dominant wealth-building lever.** Compare feasible changes in income and saving with portfolio scale and the risk-management work it needs. Is the binding issue insufficient earnings, high recurring spending, inconsistent investment, concentration, or unclear purpose? More than one can matter; state which comes first and why.
+4. **Saving, investing, or financing decision.** Use Just Keep Buying for accumulation operations only after defining surplus. Use Anderson and corporate-finance methods for borrowing/repayment. Compare alternatives on matched dates, taxes, and risk; explain the condition that changes the result.
+5. **Liquidity and downside stress test.** Combine relevant shocks: lost earnings, asset declines, rate resets, reduced credit access, and a goal arriving early. Calculate the cash shortfall and source of funding. A credit line or house valuation is not cash in hand.
+6. **Life-stage and utility judgment.** Compare further accumulation with spending, giving, simplicity, or purpose. A plan may be financially feasible but not worth its time or risk. Revisit the strategy if the household's summit changes.
 
-1. **Essential cash flow or resilience is weak.** Prioritize essential expenses, debt service, accessible reserves, and catastrophic risks. Compare reserve building and debt relief together, including refinancing or changing goal timing. Avoid a repayment that creates an immediate cash emergency.
-2. **The household is accumulating and can service its debt.** Use Anderson's taxonomy and corporate-finance arithmetic to compare plans. Distinguish uncertain returns from avoided borrowing costs, and apply tax benefits only where available.
-3. **Resources appear adequate and opportunities have a time window.** Use Perkins to examine the value of spending or giving now. Confirm adequacy through the household's longevity, dependants, commitments, and downside scenarios; the source formula alone cannot establish surplus.
-4. **Several goals compete for liquidity.** Trace whether a plan could strand a committed near-term goal. A higher NPV does not override that constraint; changing a goal's timing or priority requires the user's preferences, not a hidden assumption.
+Lead with the supported course, the few assumptions that carry it, and the next action. This workflow governs reasoning, not mandatory answer headings or an unnecessary full intake for every narrow question.
 
-### A comparison workflow to adapt
+## Real tensions and their resolution
 
-- Establish the decision, relevant dates, known facts, and material gaps. Ask only for missing inputs that could change the result; give conditional comparisons when useful.
-- Compare feasible cash-flow paths, including debt relief, reserve building, and restructuring where relevant.
-- Calculate after-tax costs and benefits on a consistent risk basis, including fees and applicable deductions. NPV ranks specified cash flows; it does not turn a risky forecast into a certain return.
-- Test debt service, collateral calls, access to liquidity, and goal funding under relevant stress scenarios. Source leverage ratios can frame this test but cannot replace it.
-- Discuss life-stage utility, simplicity, and legacy preferences where they affect the choice. Do not require a numerical utility estimate.
-- Recommend the supported next step with material assumptions and the condition that would change the comparison. Scale the output to the task; these are reasoning aids, not mandatory answer headings.
+- **Borrowing cost versus expected portfolio return:** Paying down debt avoids contractual costs, subject to actual terms and taxes. An investment's historical average is not an equally certain alternative. Higher projected return alone cannot justify borrowing; compare risk, liquidity, collateral, and downside paths.
+- **Invest immediately versus protect liquidity:** Just Keep Buying applies to capital genuinely available for the chosen long-term portfolio. Near-term goal money and emergency reserves are not idle market-timing cash. Their opportunity cost buys a household service.
+- **Immediate deployment versus behavioral durability:** The book favors earlier exposure on average. A less risky allocation, or a fixed short deployment schedule when necessary, may be more sustainable. Identify the cost and endpoint; do not disguise indefinite market timing as risk management.
+- **Scale ownership versus preserve a life already funded:** The Wealth Ladder describes business ownership as one route beyond the limits of salary and ordinary compounding. It also permits stopping. Perkins makes the foregone time and experiences explicit. A desired tenfold increase does not authorize jeopardizing essential goals.
+- **Concentration created wealth versus concentration can destroy it:** Founder equity may explain past success without being the right future household exposure. Examine diversification and liquidity, including tax costs; neither the past gain nor a desire to avoid all tax decides the answer.
+- **Buy quickly, sell slowly versus cash needs or unacceptable risk:** Positive expected returns can make delayed selling attractive, but cannot guarantee a required payment or make concentrated exposure tolerable. Planned sales or faster risk reduction can override the heuristic.
+- **Savings discipline versus using wealth:** Saving part of a raise, the 2x Rule, the 0.01% Rule, and retirement multiples are source heuristics. They must not create guilt or postpone a valuable life-stage opportunity after actual adequacy has been assessed.
 
-## Worked example — funding a graduate degree while preserving funds for a second one
+## Worked comparisons — planner-created illustrations
 
-*Query shape:* “I have $X liquid. I want to pay for a master’s now and possibly a second degree in ~3 years. Should I pay tuition in cash, take the student loan, or something else?”
+### A small portfolio: earnings or return optimization?
+Assume protected reserves and goal funds are separate; investable assets are $20,000 and sustainable annual saving is $8,000. At an illustrative 3%–6% nominal annual return, portfolio growth would be $600–$1,200 before fees and taxes. A 30% loss would instead reduce it by $6,000; no point in the range is promised.
 
-1. **Goals & timelines (Leimberg 1–2)**  
-   Goal A = degree now; Goal B = degree in ~3 yrs (probability p, cost estimate). Both are cash-flow-timing goals. Clarify amounts, loan rate and tax treatment, tax bracket, expected return on liquid savings, risk tolerance, and how firm Goal B is.
+Saving currently supplies more dollars than the positive-growth scenarios. An additional $2,000 of annual after-tax saving is ten times the $200 effect of a hypothetical one-percentage-point improvement on the existing portfolio—and that investment improvement cannot be assumed achievable. Investigate an affordable earning improvement or meaningful spending change while maintaining simple diversified investing. If training costs $5,000, examine completion, employment, foregone time, and downside before treating its possible pay rise as a better investment. Portfolio size directs attention; it does not eliminate the need for risk management.
 
-2. **Foundation assessment (Leimberg)**
-   Identify an appropriate reserve and catastrophic-risk protection, and whether $X includes funds needed for either. The illustrative 3–6 month range is not a pass/fail gate; compare funding sequences if the base is weak.
+### Windfall with tuition and debt
+Assume a $100,000 after-tax windfall, $12,000 of expensive non-deductible revolving debt, $18,000 needed to complete the household's reserve, and $30,000 tuition due in eighteen months. If those are the full relevant claims and repayment terms permit, only $40,000 remains as a candidate for long-term investing: `100,000 − 12,000 − 18,000 − 30,000`.
 
-3. **Classify the tuition financing (Anderson)**  
-   A hypothetical subsidized student loan at 5–7% may function as **working debt** if its actual terms, purpose, and debt service fit this household. The rate alone and the source inflation-plus heuristic do not determine the classification or recommendation.
+Verify the reserve is adequate for actual income risk, confirm tuition timing/currency, and check other commitments before treating that residual as free capital. Debt relief and essential cash access may require coordinated timing. Hold the firm near-term obligation in suitable accessible instruments; do not import a stock-return average to fund it.
 
-4. **Compute the spread (Corporate Finance)**  
-   Compare the loan’s after-tax cost `r_D(1 − T_c)` against the after-tax return on keeping $X liquid/invested. If the loan is 6 % with no deduction and safe liquid return is ~4–5 %, the *financial* cost of borrowing is a small negative spread — but you are buying **optionality for Goal B**.
+For the residual, compare immediate investment into an appropriate diversified allocation with a defined schedule if needed for adherence. A hypothetical six-month schedule would deploy one-sixth monthly, starting now, and complete with the sixth installment; specify how uninvested funds are held. Explain temporary reduced exposure and possible cash drag, without pretending the schedule predicts a bottom. Stress a job loss plus a portfolio decline before recommending either path.
 
-5. **Liquidity stress test (hard gate)**  
-   If paying Goal A entirely in cash leaves ~$0 for Goal B, then a modest, deferred-payment student loan for Goal A that *preserves the cash pool* is usually superior even at a slightly negative financial spread — because it keeps Goal B fundable. This is Anderson’s “value liquidity” meeting Leimberg’s cash-flow timing. Do **not** drain to zero for one goal.
+### Same net worth, different problem
+Two households each report $1.2m net worth. Household A has $1m in home equity, $150,000 in retirement assets, and $50,000 accessible; it also has unstable earnings and a planned move. Household B has $1.2m of diversified investable assets but no employment income and must fund ongoing withdrawals.
 
-6. **Glide-path / guardrail (Anderson)**  
-   Check that total resulting D/A stays within the band for the client’s net-worth-to-income multiple; do not over-lever.
+The same source wealth band does not produce the same answer. For A, relocation cash, reserves, and income stability may dominate; home equity is not automatic spending freedom. For B, withdrawal sustainability and sequence risk dominate; regular buying from wages is unavailable. Confirm liabilities, committed amounts, taxes, and account access rather than assuming either has $1.2m to deploy.
 
-7. **Perkins tilt**  
-   Usually minor here (education is human-capital investment, not a pure age-locked consumption experience). If Goal B is highly speculative and surplus is large, do not let debt-aversion or over-accumulation crowd out present-life value.
+### Funding a graduate degree while preserving funds for a second one
+Establish tuition dates, the second degree's firmness, reserve needs, and loan terms. Compare paying cash, partial borrowing, alternative program timing, and financing terms that preserve essential access to cash. A loan that preserves liquidity can be worth its cost, but an optional future goal does not automatically justify debt.
 
-8. **Recommendation + sensitivity**  
-   Example: *“Take the low-cost loan for Goal A, keep $X liquid earmarked for Goal B. This trades a ~1–1.5 % annual spread for the ability to fund both goals. This flips if: (a) the loan rate exceeds ~8 % [becomes oppressive — then pay cash], (b) Goal B’s probability drops near zero [then pay Goal A in cash and save the spread], or (c) your liquid return exceeds the loan rate [then definitely borrow].”*
+Illustratively, a non-deductible 6% loan and an after-tax safe-liquid yield of 4.5% imply an initial annual carrying-cost difference of 1.5 percentage points on a matching balance, before fees. Full NPV still needs amortization, yield changes, payment dates, and taxes. Compare that cost with maintaining funds for the next commitment, then stress repayment if expected post-degree earnings are delayed.
 
-## Worked example — pay off a low-rate mortgage vs. invest a windfall
+Do not classify the loan from its interest rate alone or conclude “definitely borrow” if a risky return forecast exceeds the rate. Anderson's net-worth-to-income glide-path bands organize a check; actual debt service, liquidity, and downside govern capacity. The choice can change with loan terms, the second goal's priority, the fallback plan, or actual access to cash—not with a universal 8% boundary.
 
-- **Classify (Anderson)**: 3.5 % mortgage (after-tax ~2.7 % if deductible) = enriching/working debt, not oppressive.
-- **Spread (Corporate Finance)**: after-tax cost ~2.7 % vs. risk-appropriate expected return on investing; a diversified portfolio’s expected after-tax return typically exceeds 2.7 %, so NPV favors *investing / keeping the debt*.
-- **Anderson**: the illustrative ~2.7% after-tax borrowing cost makes retention worth comparing. Check actual deductibility, fees, accessible liquidity, and stressed debt service; the ~4% source threshold does not settle the choice.
-- **Leimberg**: ensure reserve and insurance remain intact first.
-- **Perkins**: discuss whether a paid-off house or spending now would improve the client's life. Compare that preference with longevity, dependants, legacy goals, and liquidity needs; neither the survival formula nor an invented utility number decides the result.
+### Pay off a low-rate mortgage or invest a windfall?
+Assume a 3.5% contractual mortgage rate, protected near-term commitments, and no established tax deduction. Compare the 3.5% avoided interest with the after-tax, risk-appropriate alternatives, including fees and repayment terms. If a deduction is actually usable, recalculate from its incremental tax effect; do not assume one from the product label.
 
-## Worked example — early-career bold move vs. safe job (Perkins Rule 9 + Anderson)
+Retention may preserve liquidity and support a suitable long-term portfolio. Repayment may reduce required spending and anxiety. Neither a historical stock return nor an illustrative debt threshold settles the tradeoff. Stress income loss, market declines, the mortgage's reset provisions if any, and the liquidity remaining after repayment. Distinguish unlevered investment of the remaining windfall from adding new borrowing. If the household is near retirement, also examine sequence risk and the utility of lower obligations.
 
-Young client, low net worth, high human-capital upside, opportunity to relocate or switch into a higher-variance career.  
-Compare costly-debt relief, reserves, and the cash runway for the proposed career move. Youth and recovery time can support taking a bounded risk, but do not prove it dominates staying employed. State the downside, obligations, fallback, and preferences that would justify either course.
+### A business opportunity versus a life-stage window
+Assume a household's conservative scenarios already support commitments, retirement, and desired bequests, while health gives a valued family trip a limited window. The household is considering a business largely to cross another wealth band.
+
+First ask whether that ambition remains worth pursuing. If so, compare bounded capital/time exposure and a fallback with continued diversified accumulation and present spending. Test combined lost salary, failed venture, and delayed business sale. Scalable ownership may offer upside but can consume time and concentrate income and assets in one risk. Accepting the current summit and taking the trip can be coherent; so can a bounded business experiment if the household chooses its costs. Perkins' survival threshold and a Wealth Ladder label prove neither choice correct.
+
+### Early-career bold move versus a stable job
+Compare costly-debt relief, reserves, and the runway for relocation or a career move. Evaluate expected learning, income distribution, family obligations, and fallback work. A small financial portfolio can make human-capital investment the dominant lever, but youth and recovery time do not prove a risky move is preferable. State what evidence of opportunity and what downside budget would justify moving, staying, or testing the new path part time.
 
 ## Decision Rules for the synthesizer
-- Use the comparison workflow at the depth the question needs. Prioritize foundation needs and costly debt without mechanically stopping or filling a fixed checklist.
-- Never end on “it depends” without stating *on what* (the sensitivity note).
-- When Anderson and Perkins conflict, examine actual financial resilience, time-sensitive opportunities, and the client's preferences; the survival-threshold formula does not decide the weights.
-- When pure NPV and liquidity conflict, liquidity (optionality for committed goals) is the hard gate.
-- State assumptions (rates, tax, horizons, probabilities) explicitly; invite the user to substitute their own numbers.
+- Use the foundation to define the feasible set; use wealth-stage diagnosis to choose attention within it.
+- Separate total wealth, accessible assets, committed funds, and investable surplus. Use the same currency and avoid double counting.
+- Compare plausible controllable changes rather than promise higher returns through effort.
+- Keep expected returns distinct from contractual costs, historical samples from forecasts, and recovery scenarios from recovery guarantees.
+- A nominal wealth-band crossing does not justify more risk, and planned decumulation is not failure.
+- State which assumptions or household changes would reverse the recommendation and what to do next.

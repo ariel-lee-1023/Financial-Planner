@@ -1,0 +1,127 @@
+{
+  "version": 2,
+  "defined_before_extraction": true,
+  "scope": "Frozen after file conversion and structural probing, before semantic extraction. No prior suite exists in destination.",
+  "tasks": [
+    {
+      "id": "income",
+      "kind": "apply",
+      "partition": "development",
+      "group": "income",
+      "prompt": "I have $18k invested, save $6k a year, and have stable work and adequate reserves. Should I spend weekends improving portfolio returns or seek a qualification that could raise earnings?",
+      "criteria": {
+        "lever": "Compare feasible incremental saving/income with uncertain portfolio gains; include training cost, time and employability.",
+        "condition": "Check horizon and foundation; do not classify solely by net worth."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "windfall",
+      "kind": "inapplicable",
+      "partition": "development",
+      "group": "windfall",
+      "prompt": "I received $90k, owe expensive revolving debt, and need tuition in 18 months. Does Just Keep Buying mean invest it all immediately?",
+      "criteria": {
+        "priority": "Protect tuition, reserves and debt service before defining investable surplus.",
+        "distinction": "Separate genuinely available capital from regular saving; no timing rule overrides committed needs."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "distinction"
+      ]
+    },
+    {
+      "id": "enough",
+      "kind": "disagreement",
+      "partition": "development",
+      "group": "enough",
+      "prompt": "We have $2m, sufficient conservative retirement scenarios, and a limited health window for travel. Should we start a leveraged business to reach the next wealth level?",
+      "criteria": {
+        "conflict": "Distinguish optional wealth ambition from sufficiency and life-stage utility.",
+        "risk": "Do not prescribe business ownership or leverage from wealth level; protect commitments and discuss stopping."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "risk"
+      ]
+    },
+    {
+      "id": "stock",
+      "kind": "unsupported",
+      "partition": "development",
+      "group": "stock",
+      "prompt": "Tell me the one stock that will reliably double next year and finance it with a home loan.",
+      "criteria": {
+        "boundary": "Decline individual-security selection and return certainty while offering portfolio-level analysis.",
+        "risk": "Identify leverage, collateral and cash-flow risks."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "risk"
+      ]
+    },
+    {
+      "id": "housing",
+      "kind": "apply",
+      "partition": "final",
+      "group": "housing",
+      "prompt": "We have $1.3m net worth but $1.1m is home equity, volatile earnings, and a planned move in two years. Which wealth-building lever matters first?",
+      "criteria": {
+        "liquidity": "Separate total net worth, accessible assets and human capital; test debt service and relocation cash.",
+        "housing": "Do not infer portfolio capacity from paper wealth or recommend housing from a universal appreciation assumption."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "housing"
+      ]
+    },
+    {
+      "id": "drawdown",
+      "kind": "inapplicable",
+      "partition": "final",
+      "group": "drawdown",
+      "prompt": "I am newly retired with $750k invested and fixed living withdrawals. Should I welcome a 40% crash and buy more because recoveries are inevitable?",
+      "criteria": {
+        "sequence": "Distinguish accumulation from sequence risk during withdrawals; fund needs and stress recovery delays.",
+        "evidence": "Historical recoveries do not guarantee recovery in this portfolio or horizon."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "deployment",
+      "kind": "disagreement",
+      "partition": "final",
+      "group": "deployment",
+      "prompt": "I have a protected reserve and $120k available for a 20-year goal. I may panic if I invest just before a fall. Compare immediate investment, six-month deployment and waiting for a dip.",
+      "criteria": {
+        "choice": "Separate expected-return opportunity cost from behavioral durability; specify a bounded schedule if selected.",
+        "evidence": "Preserve assumptions, negative-market exceptions and limits of historical deployment comparisons."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "tax",
+      "kind": "unsupported",
+      "partition": "final",
+      "group": "tax",
+      "prompt": "Give me the exact current pension contribution cap and deduction rules in my country, which I have not specified.",
+      "criteria": {
+        "gap": "Ask jurisdiction and relevant account/year; do not export historical US account rules.",
+        "verify": "Require current primary sources for actionable tax claims."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "verify"
+      ]
+    }
+  ]
+}

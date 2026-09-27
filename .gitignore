@@ -1,1 +1,9 @@
 .DS_Store
+__pycache__/
+*.pyc
+*.tmp
+.env
+.env.*
+_work/
+extraction/
+full_text.txt
