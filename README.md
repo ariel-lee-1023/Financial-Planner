@@ -10,36 +10,42 @@ I also ask what the money is for. An experience with a real life-stage window ma
 
 This Agent Skill draws on six financial frameworks and a synthesis module, connecting the household foundation, wealth-stage priorities, accumulation decisions, liquidity, and the changing usefulness of wealth.
 
-## Layout
+**Cash-flow dates → household resilience → dominant lever → decision → stress test.**
 
+[Workflow](#how-it-works) · [Use cases](#use-it-for) · [Install](#installation) · [Examples](#example-requests) · [Repository map](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
+
+## How it works
+
+```mermaid
+flowchart TD
+    accTitle: Reasoning and delivery workflow
+    accDescr: The task and evidence guide domain reasoning, the output and review.
+    input["Household goals, assets, income and commitments"]
+    frame["Map timing, accessible liquidity and protection needs"]
+    reason["Compare the dominant lever and after-tax alternatives"]
+    choice{"Which decision is at stake?"}
+    primary["Saving, investing or financing plan"]
+    alternative["Life-stage spending or goal sequence"]
+    review["Stress-test liquidity and identify what flips the decision"]
+    input --> frame --> reason --> choice
+    choice --> primary
+    choice --> alternative
+    primary --> review
+    alternative --> review
+    review -.->|Revisit when evidence changes| reason
+    classDef focus fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
+    classDef output fill:#dcfce7,stroke:#15803d,color:#14532d
+    classDef decision fill:#fef3c7,stroke:#b45309,color:#78350f
+    class frame,reason focus
+    class primary,alternative output
+    class choice,review decision
 ```
-SKILL.md                              # expert reasoning core + task-based loading triggers (always loaded)
-references/
-  value-of-debt.md                    # Anderson — debt taxonomy, glide-path, liquidity
-  corporate-finance.md                # Brealey/Myers/Allen — NPV, opportunity cost, WACC
-  financial-planning-process.md       # Leimberg — cash-flow planning, 7 steps, foundation-first
-  die-with-zero.md                    # Perkins — lifetime fulfillment, personal interest rate
-  wealth-ladder.md                    # Maggiulli — strategic routing and changing wealth priorities
-  just-keep-buying.md                  # Maggiulli — empirical accumulation rules and limits
-  synthesis-and-examples.md           # conflict resolution + worked examples
-fidelity-ledger/                     # maintainer-only source, coverage, evaluation and checks
-.agents/skills/financial-planner -> ../..  # project discovery; no duplicate runtime copy
-```
 
-`SKILL.md` is the expert entrypoint; root `AGENTS.md` also guides work when this repository is opened as a project. It sets the planner’s judgment and interaction style, then routes to references only when the question needs their depth.
+Cash-flow dates → household resilience → dominant lever → decision → stress test. The diagram summarizes the reasoning route; the question and available evidence determine which branches are useful.
 
-## Sources
+## Use it for
 
-| Source | Role in the skill |
-|---|---|
-| **The Value of Debt in Building Wealth** — Thomas J. Anderson | Debt taxonomy, after-tax return equivalence, liquidity as insurance, glide-path D/A ratios by net-worth-to-income |
-| **Principles of Corporate Finance** — Brealey, Myers & Allen | NPV rule, opportunity cost of capital, after-tax cost of debt, WACC (the neutral arithmetic layer) |
-| **The Tools & Techniques of Financial Planning** — Leimberg et al. | Cash-flow planning as the outer loop, seven-step process, household-specific emergency liquidity and catastrophic-risk protection as constraints on optimization |
-| **Die with Zero** — Bill Perkins | Objective function = lifetime fulfillment; memory dividend; age-rising personal interest rate; survival threshold; net-worth peak |
-| **The Wealth Ladder: Proven Strategies for Every Step of Your Financial Life** — Nick Maggiulli (2025) | Strategic routing: changing constraints, dominant levers, preservation, spending freedom, and purpose |
-| **Just Keep Buying: Proven Ways to Save Money and Build Your Wealth** — Nick Maggiulli (2022) | Saving and portfolio-level investing rules, with historical assumptions, counterexamples, and limits |
-
-## What it does
+### What it does
 
 | Capability | What you get |
 |---|---|
@@ -51,7 +57,7 @@ fidelity-ledger/                     # maintainer-only source, coverage, evaluat
 | **Life-stage utility** | Once resilience and household-specific adequacy are assessed, applies Perkins' rising personal interest rate to age-locked experiences |
 | **Explicit sensitivity** | Material assumptions and the conditions that could change the recommendation; quantify them when the inputs support it |
 
-## Install
+## Installation
 
 Clone the complete repository, then place it in your host's configured skill directory:
 
@@ -61,7 +67,7 @@ git clone https://github.com/ariel-lee-1023/Financial-Planner.git financial-plan
 
 Keep the complete `SKILL.md` and `references/` tree together. Match the installed folder name to the `name:` field in `SKILL.md`.
 
-## Usage
+## Example requests
 
 Ask normally; the skill triggers on personal-finance decision questions of the form "should I pay cash or borrow", "pay off the loan or invest", "fund goal A without stranding goal B", refinance / restructure, accumulation priorities, deployment of available capital, and retirement drawdown sequencing.
 
@@ -79,21 +85,102 @@ The expert defaults to English because the represented source corpus is English;
 
 It asks for missing facts that change the decision and can make conditional progress with explicitly stated assumptions. Source thresholds are heuristics, not universal current limits.
 
-## What kind of distillation this is
+## Repository layout
+
+```mermaid
+flowchart LR
+    accTitle: Repository structure and runtime loading
+    accDescr: The canonical core routes to references, while supporting files and maintenance records have separate roles.
+    root["financial-planner/"]
+    root --> core["SKILL.md<br/>Reasoning core and loading triggers"]
+    core -->|Loads relevant depth| refs["references/<br/>Runtime reference library"]
+    root --> support0["AGENTS.md<br/>Project guidance"]
+    root --> support1["fidelity-ledger/<br/>Provenance and evaluation"]
+    root --> support2["LICENSE<br/>License"]
+    root --> alias0[".agents/skills/financial-planner"]
+    alias0 -.->|Discovery alias| root
+    classDef runtime fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
+    classDef support fill:#f1f5f9,stroke:#64748b,color:#334155
+    class core,refs runtime
+    class support0,support1,support2 support
+```
+
+[Expert core](SKILL.md) · [Reference library](references/) · [Project guidance](AGENTS.md) · [Provenance and evaluation](fidelity-ledger/) · [License](LICENSE).
+
+The map reflects the repository’s existing architecture. Runtime references and human-facing maintenance or learning records have different loading roles.
+
+```
+SKILL.md                              # expert reasoning core + task-based loading triggers (always loaded)
+references/
+  value-of-debt.md                    # Anderson — debt taxonomy, glide-path, liquidity
+  corporate-finance.md                # Brealey/Myers/Allen — NPV, opportunity cost, WACC
+  financial-planning-process.md       # Leimberg — cash-flow planning, 7 steps, foundation-first
+  die-with-zero.md                    # Perkins — lifetime fulfillment, personal interest rate
+  wealth-ladder.md                    # Maggiulli — strategic routing and changing wealth priorities
+  just-keep-buying.md                  # Maggiulli — empirical accumulation rules and limits
+  synthesis-and-examples.md           # conflict resolution + worked examples
+fidelity-ledger/                     # maintainer-only source, coverage, evaluation and checks
+.agents/skills/financial-planner -> ../..  # project discovery; no duplicate runtime copy
+```
+
+`SKILL.md` is the expert entrypoint; root `AGENTS.md` also guides work when this repository is opened as a project. It sets the planner’s judgment and interaction style, then routes to references only when the question needs their depth.
+
+## Sources and their responsibilities
+
+```mermaid
+flowchart LR
+    accTitle: Sources and their primary responsibilities
+    accDescr: Task responsibilities connect the expert to its source material; groupings do not imply author agreement.
+    core["Expert core and task router"]
+    core --> g0["Foundation and financing"]
+    g0 --> s0_0["Leimberg et al. · Tools &amp; Techniques of Financial Planning"]
+    g0 --> s0_1["Anderson · The Value of Debt in Building Wealth"]
+    g0 --> s0_2["Brealey, Myers &amp; Allen · Principles of Corporate Finance"]
+    classDef group0 fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    class g0,s0_0,s0_1,s0_2 group0
+    core --> g1["Accumulation priorities"]
+    g1 --> s1_0["Maggiulli · The Wealth Ladder"]
+    g1 --> s1_1["Maggiulli · Just Keep Buying"]
+    classDef group1 fill:#dcfce7,stroke:#15803d,color:#14532d
+    class g1,s1_0,s1_1 group1
+    core --> g2["Life-stage purpose"]
+    g2 --> s2_0["Perkins · Die with Zero"]
+    classDef group2 fill:#fef3c7,stroke:#b45309,color:#78350f
+    class g2,s2_0 group2
+    classDef focus fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
+    class core focus
+```
+
+Connections show primary contributions, not a required reading order or agreement among authors. Full source details and qualifications follow; source-specific depth is available in the reference library.
+
+| Source | Role in the skill |
+|---|---|
+| **The Value of Debt in Building Wealth** — Thomas J. Anderson | Debt taxonomy, after-tax return equivalence, liquidity as insurance, glide-path D/A ratios by net-worth-to-income |
+| **Principles of Corporate Finance** — Brealey, Myers & Allen | NPV rule, opportunity cost of capital, after-tax cost of debt, WACC (the neutral arithmetic layer) |
+| **The Tools & Techniques of Financial Planning** — Leimberg et al. | Cash-flow planning as the outer loop, seven-step process, household-specific emergency liquidity and catastrophic-risk protection as constraints on optimization |
+| **Die with Zero** — Bill Perkins | Objective function = lifetime fulfillment; memory dividend; age-rising personal interest rate; survival threshold; net-worth peak |
+| **The Wealth Ladder: Proven Strategies for Every Step of Your Financial Life** — Nick Maggiulli (2025) | Strategic routing: changing constraints, dominant levers, preservation, spending freedom, and purpose |
+| **Just Keep Buying: Proven Ways to Save Money and Build Your Wealth** — Nick Maggiulli (2022) | Saving and portfolio-level investing rules, with historical assumptions, counterexamples, and limits |
+
+## Coverage and validation
+
+### What kind of distillation this is
 
 Structure, not summary. Each reference file preserves the authors' own framework names and exact formulations, defines key terms inline, and ends with explicit **when it applies / does not** limits so the agent does not over-apply a book outside its stated domain. Nothing is copied verbatim at length; everything is synthesized for decision use.
 
-## Scope and limitations
-
-Strong on stage-aware accumulation, empirical investing decisions with explicit limits, debt classification, after-tax cost-of-capital arithmetic, multi-goal liquidity, foundation-first ordering, and life-stage utility tradeoffs.
-
-Out of scope by design: tax-return preparation, securities picking, single-objective factual lookups, and anything that requires a licensed advisor's signature. The skill is instructed to say so when the stakes warrant.
-
-## Provenance
+### Provenance
 
 Built in the multi-source skill-library pattern (see [Books-to-Skill-Refs](https://github.com/ariel-lee-1023/Books-to-Skill-Refs)). The six source books remain the property of their respective rights holders; the reference files are structural distillations only.
 
 The 2026-09-27 fold-in follows this repository’s existing descriptive module paths. Original source books and extraction files are not included. See [the source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) for retained and excluded material and [evaluation](fidelity-ledger/evaluation.md) for what was actually checked. Structural and editorial checks do not establish measured improvement in model behavior; controlled behavioral acceptance is currently unrun.
+
+## Limits
+
+### Scope and limitations
+
+Strong on stage-aware accumulation, empirical investing decisions with explicit limits, debt classification, after-tax cost-of-capital arithmetic, multi-goal liquidity, foundation-first ordering, and life-stage utility tradeoffs.
+
+Out of scope by design: tax-return preparation, securities picking, single-objective factual lookups, and anything that requires a licensed advisor's signature. The skill is instructed to say so when the stakes warrant.
 
 ## License
 
