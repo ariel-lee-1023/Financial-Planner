@@ -1,0 +1,127 @@
+{
+  "status": "pass",
+  "generic_profile": {
+    "errors": [
+      "no references/reference-*.md files — a library needs at least one book"
+    ],
+    "warnings": [
+      "CHANGELOG.md — unexpected file at the skill root; the contract is SKILL.md plus a references/ directory",
+      "NOTICE.md — unexpected file at the skill root; the contract is SKILL.md plus a references/ directory",
+      "references/corporate-finance.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+      "references/die-with-zero.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+      "references/financial-planning-process.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+      "references/just-keep-buying.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+      "references/synthesis-and-examples.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+      "references/value-of-debt.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+      "references/wealth-ladder.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md"
+    ],
+    "facts": {
+      "skill_root": ".",
+      "discovery_entry": ".agents/skills/financial-planner",
+      "layout": "published-repo",
+      "license": {
+        "spdx_id": "MIT",
+        "standard_text": true,
+        "copyright_notices": [
+          "Copyright (c) 2026 Ariel Lee"
+        ]
+      },
+      "master_body_tokens": 3258,
+      "master_budget": 4000,
+      "master_capabilities": 8,
+      "books": 0
+    }
+  },
+  "architecture_exception": {
+    "reason": "Existing destination uses descriptive module filenames and a separate synthesis module; preserve its architecture per fold-in instructions.",
+    "handled_error": "no references/reference-*.md files — a library needs at least one book",
+    "replacement": "Validate all seven actual routing targets and six source references explicitly using the unmodified validator methods."
+  },
+  "native_layout": {
+    "errors": [],
+    "warnings": [
+      "corporate-finance.md has no `**Sections**: N` in its header line, so its Step 7 budget cannot be computed — only the 14,000 cap could be checked",
+      "financial-planning-process.md has no `**Sections**: N` in its header line, so its Step 7 budget cannot be computed — only the 14,000 cap could be checked"
+    ],
+    "facts": {
+      "master_body_tokens": 3258,
+      "master_budget": 4450,
+      "master_capabilities": 8,
+      "references": {
+        "corporate-finance.md": {
+          "tokens": 1825,
+          "cap": 14000,
+          "depth": "study",
+          "type": "text",
+          "sections": null,
+          "budget": null
+        },
+        "die-with-zero.md": {
+          "tokens": 2435,
+          "cap": 14000,
+          "depth": "study",
+          "type": "text",
+          "sections": 9,
+          "budget": 7800
+        },
+        "financial-planning-process.md": {
+          "tokens": 1886,
+          "cap": 14000,
+          "depth": "study",
+          "type": "text",
+          "sections": null,
+          "budget": null
+        },
+        "just-keep-buying.md": {
+          "tokens": 6289,
+          "cap": 8500,
+          "depth": "reference",
+          "type": "text",
+          "sections": 21,
+          "budget": 6058
+        },
+        "value-of-debt.md": {
+          "tokens": 2321,
+          "cap": 19500,
+          "depth": "study",
+          "type": "technical",
+          "sections": 7,
+          "budget": 9527
+        },
+        "wealth-ladder.md": {
+          "tokens": 4284,
+          "cap": 11000,
+          "depth": "reference",
+          "type": "technical",
+          "sections": 13,
+          "budget": 6851
+        }
+      },
+      "synthesis_tokens": 3259
+    }
+  },
+  "injection_scans": {
+    "core": {
+      "exit_code": 0,
+      "findings": []
+    },
+    "references": {
+      "exit_code": 0,
+      "findings": []
+    }
+  },
+  "arithmetic": "pass",
+  "relative_links": "pass",
+  "behavioral_acceptance": "unrun",
+  "runtime_sha256": {
+    "SKILL.md": "4b031bf9fbd8e5f3167ae52f1c0e245db58efafccb4e0ad1764719f047bb9318",
+    "references/corporate-finance.md": "e4d8388b71b9852c4bf72b6d37df8c1d1cbf2f5a7c63ef1652488b37510f92ad",
+    "references/die-with-zero.md": "6b78a1be97d704e7bfb4e904d36a7f96f0624b740b991885ca408fb5ba92a9a7",
+    "references/financial-planning-process.md": "1f0ffa1236f4972de814566a48f5936e8dfa9c0051ad204c1f796a63a8314f39",
+    "references/just-keep-buying.md": "94c04dbe1963d0e4b5546a0a800887d8bfc5c0a5b51e87b97017edef2d469fc3",
+    "references/synthesis-and-examples.md": "6a5dbf14934ff0ba7f8390b8bc76fc8ca09135f1735f680424dfa6154c522b1f",
+    "references/value-of-debt.md": "90c36cc17057d98e48bd2f2499625c10c4927869a1c87ff0afb75b6c53136ab4",
+    "references/wealth-ladder.md": "56b9945c64e6122ebd8bfa136eb9d579f7b9bfe3b772fef75e07e5d24fd4cda5"
+  },
+  "validator_sha256": "c1a660f10d319ec6e8275e77adfa067d46536c569d43d9dc115a3f4eb33b8fab"
+}

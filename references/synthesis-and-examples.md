@@ -3,11 +3,14 @@
 
 ## Which framework governs which part of the decision?
 
-This module is planner synthesis, not a claim that the six books agree in every circumstance. All numbers in its examples are invented assumptions for demonstrating a comparison, not source estimates or current market terms.
+This module is planner synthesis, not a claim that the nine books agree in every circumstance. The worked illustrations use hypothetical numbers. Named textbook cases and source data are identified separately. None supplies current market terms.
 
 | Decision | Primary contribution | Boundary |
 |---|---|---|
 | What must be funded, when, and with what protection? | Leimberg: household cash flows, goals, foundation, implementation | Do not let a return calculation strand a committed goal |
+| Does risk transfer improve resilience? | Sowell, chs. 12–14 and Leimberg, chs. 26 and 29 | Pooling can reduce uncertainty while a coverage gap still threatens an individual household |
+| Why did claims change? | Rasmusen, §§7.1, 8.5 and 9.4 | Compare changes in participants and behavior before drawing an inference about a deductible |
+| How much confidence does a funding forecast deserve? | Tetlock & Gardner, chs. 3, 5, 7–8, 11–12 | Separate forecast accuracy from what the household loses by being wrong |
 | Which class of problem matters most now? | The Wealth Ladder: changing constraints and opportunity costs | Net worth is context; composition, income, obligations, and ambition determine priority |
 | How should accumulation be executed? | Just Keep Buying: saving, investing, deployment, housing, and planned selling | Attach the historical assumptions; distinguish an accumulator from a withdrawing household |
 | Should cash repay debt, remain liquid, or fund something else? | Anderson: debt classification, liquidity, and balance-sheet capacity | Source thresholds are reference points; actual terms and stressed cash flows decide |
@@ -35,7 +38,31 @@ Lead with the supported course, the few assumptions that carry it, and the next 
 - **Buy quickly, sell slowly versus cash needs or unacceptable risk:** Positive expected returns can make delayed selling attractive, but cannot guarantee a required payment or make concentrated exposure tolerable. Planned sales or faster risk reduction can override the heuristic.
 - **Savings discipline versus using wealth:** Saving part of a raise, the 2x Rule, the 0.01% Rule, and retirement multiples are source heuristics. They must not create guilt or postpone a valuable life-stage opportunity after actual adequacy has been assessed.
 
+## Applying the methods together
+
+**A lower premium can leave a worse risk.** Holding insurance terms fixed, compare the same exposure retained and transferred. Then relax that assumption. A change in participation can change average claims without any change in individual behavior. A change in precautions can change the loss rate within a group. Rasmusen's contracts can induce care or sort buyers, and Sowell's large fleet may already spread its own risks. None settles whether the family can meet a deductible next week. Leimberg's cash and benefit tests govern that separate question.
+
+**A probability cannot pay a bill.** Define an event as cleared funds by the payment deadline. Use a comparable pool of past payments, then distinguish independent confirmation from two reports repeating the same source. Keep a dated estimate and an observation that would change it. Compare the cash gap at the deadline with and without payment, including correlated loss of access to credit. Model the price of an extension only if the counterparty offers it. The update changes the expected cost of waiting. The loss of a nonrefundable place can still control the choice.
+
+**Corporate tools in a household.** Compare the incremental cost of acting with the cost of preserving a genuine right to decide later. At each later branch use the best action still available there. Avoid counting the same flexibility again as a separate gain. A household cannot usually sell its future labor or diversify away every consequence of losing a job. Include nonmarket commitments and check liquidity at the worst date, even when net present value is positive.
+
+## Reconstructing two textbook cases
+
+These calculations are the planner's checks on Leimberg et al., pp. 576–584. The multiple-choice alternatives carry no presumption of correctness.
+
+**Cindy Wilson.** Income of $3,618 less $3,486 of listed outflows leaves $132 each month. Card and medical payments of $128 and $120 already appear in those outflows, alongside a $300 Roth contribution. Keeping those allocations intact and redirecting the full margin gives **$380 total** for the three balances. Even before interest, 24 payments total $9,120 against $9,100 on cards and $1,200 in medical debt. Closing the gap would require at least $1,180 more. Verify minimums and the zero-interest payment agreement before prioritizing the higher-rate card. A draw on the $2,850 of checking and savings would reduce the cash available for emergencies.
+
+Separately, the p. 577 liabilities sum to $123,200 against the printed $117,300. With $243,350 of assets this implies $120,150 of net worth against the reported $126,050. Reconcile the $5,900 difference to statements before relying on either balance. The monthly arithmetic can be checked independently.
+
+**Jeff and Sharon Williams.** Under the question's assumptions, $325,000 today plus $5,000 at the start of each of 15 years at 6% accumulates to $902,244.05. Making the deposits at year-end instead reduces the result. For the separate rental proposal, $95,000 growing at 5% for four years sells for $115,473.09. Assume annual payments in arrears. Discount net receipts of $300, $300, $400 and $500 at each year-end and the sale at the fourth year-end at 7%. Subtract $95,000 today. The result is **−$5,655.76** despite appreciation. Check missing costs or tax assumptions before using a similar calculation.
+
 ## Worked comparisons — planner-created illustrations
+
+### A bonus and a tuition deadline
+
+Suppose a comparable group missed the June 1 payment date in 20% of cases. A payroll hold appeared in 60% of late cases and 20% of on-time cases. Seeing that hold triples late odds from 1∶4 to 3∶4, or about 43% late. A second message quoting payroll adds no independent evidence. Log both estimates, resolve against cleared funds on June 1, and compare similar forecasts over repeated decisions.
+
+Assume $4,000 due, $3,000 free and a $1,500 bonus. The late branch needs $1,000 at the deadline. If a binding $80 extension today completely avoids a $300 late charge, its break-even late probability is 80/300, about 27%. The update reverses the expected-cost ranking. That comparison assumes the charge is the only consequence and a late bonus will arrive within the extension. Check what happens if the bonus disappears or the place can be lost. The fee itself reduces cash by $80. A missing bonus then leaves a $1,080 gap even after buying time.
 
 ### A small portfolio: earnings or return optimization?
 Assume protected reserves and goal funds are separate; investable assets are $20,000 and sustainable annual saving is $8,000. At an illustrative 3%–6% nominal annual return, portfolio growth would be $600–$1,200 before fees and taxes. A 30% loss would instead reduce it by $6,000; no point in the range is promised.

@@ -7,6 +7,31 @@
     "ladder": {
       "lines": 1797,
       "output_budget": 5252
+    },
+    "sowell": {
+      "lines": 7553,
+      "output_budget": 1550
+    },
+    "tetlock": {
+      "lines": 3623,
+      "output_budget": 2000
+    },
+    "rasmusen": {
+      "lines": 239152,
+      "output_budget": 2000
+    },
+    "brealey": {
+      "lines": 31230,
+      "output_budget": 2750
+    },
+    "rasmusen-layout": {
+      "lines": 3778,
+      "output_budget": 2000
+    },
+    "leimberg": {
+      "lines": 668,
+      "output_budget": 8250,
+      "coordinate": "One line represents one PDF leaf. Print 1 = leaf 19. Coverage includes navigation and partial probes. See event types."
     }
   },
   "reads": [
@@ -143,7 +168,7 @@
       "tokens": 1545,
       "reason": "verification",
       "question": "What are the exact mobility limitations and legacy formulation after earlier output was truncated?",
-      "resolution": "Verified historical US ten/twenty-year comparisons, no individual forecast, and Legacy = Action \u00d7 Wealth."
+      "resolution": "Verified historical US ten/twenty-year comparisons, no individual forecast, and Legacy = Action × Wealth."
     },
     {
       "source": "ladder",
@@ -180,7 +205,7 @@
       "tokens": 1522,
       "reason": "verification",
       "question": "What are the exact mobility limitations and legacy formulation after earlier output was truncated?",
-      "resolution": "Verified historical US ten/twenty-year comparisons, no individual forecast, and Legacy = Action \u00d7 Wealth."
+      "resolution": "Verified historical US ten/twenty-year comparisons, no individual forecast, and Legacy = Action × Wealth."
     },
     {
       "source": "ladder",
@@ -189,7 +214,7 @@
       "tokens": 154,
       "reason": "verification",
       "question": "What are the exact mobility limitations and legacy formulation after earlier output was truncated?",
-      "resolution": "Verified historical US ten/twenty-year comparisons, no individual forecast, and Legacy = Action \u00d7 Wealth."
+      "resolution": "Verified historical US ten/twenty-year comparisons, no individual forecast, and Legacy = Action × Wealth."
     },
     {
       "source": "jkb",
@@ -353,6 +378,1418 @@
       "end": 3017,
       "tokens": 410,
       "reason": "targeted source inspection"
+    },
+    {
+      "source": "sowell",
+      "start": 1,
+      "end": 275,
+      "tokens": 2150,
+      "reason": "title, edition, structure and source integrity"
+    },
+    {
+      "source": "tetlock",
+      "start": 1,
+      "end": 174,
+      "tokens": 2163,
+      "reason": "title, edition, structure and source integrity"
+    },
+    {
+      "source": "rasmusen",
+      "start": 1,
+      "end": 231,
+      "tokens": 2000,
+      "reason": "title, edition, structure and source integrity"
+    },
+    {
+      "source": "brealey",
+      "start": 1,
+      "end": 135,
+      "tokens": 1994,
+      "reason": "title, edition, structure and source integrity"
+    },
+    {
+      "source": "sowell",
+      "start": 2426,
+      "end": 2426,
+      "tokens": 205,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2472,
+      "end": 2478,
+      "tokens": 901,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2514,
+      "end": 2518,
+      "tokens": 428,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2548,
+      "end": 2548,
+      "tokens": 177,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2570,
+      "end": 2570,
+      "tokens": 184,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2574,
+      "end": 2574,
+      "tokens": 236,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2584,
+      "end": 2588,
+      "tokens": 638,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2664,
+      "end": 2664,
+      "tokens": 137,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2712,
+      "end": 2716,
+      "tokens": 543,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2730,
+      "end": 2734,
+      "tokens": 524,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2742,
+      "end": 2742,
+      "tokens": 188,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2760,
+      "end": 2776,
+      "tokens": 1719,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2782,
+      "end": 2790,
+      "tokens": 699,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2798,
+      "end": 2798,
+      "tokens": 189,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2882,
+      "end": 2886,
+      "tokens": 411,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2906,
+      "end": 2916,
+      "tokens": 894,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2958,
+      "end": 2958,
+      "tokens": 109,
+      "reason": "Risk transfer, compensation for time and uncertainty, insurance pool, anticipatory response"
+    },
+    {
+      "source": "sowell",
+      "start": 2548,
+      "end": 2548,
+      "tokens": 177,
+      "reason": "verification",
+      "question": "Middle of first retrieval truncated. What does the annuity promise and where is self-insurance a viable exception?",
+      "resolution": "Lifetime payment can exceed the no-depletion income, and a large pool can self-insure if exposure is sufficiently spread."
+    },
+    {
+      "source": "sowell",
+      "start": 2570,
+      "end": 2570,
+      "tokens": 184,
+      "reason": "verification",
+      "question": "Middle of first retrieval truncated. What does the annuity promise and where is self-insurance a viable exception?",
+      "resolution": "Lifetime payment can exceed the no-depletion income, and a large pool can self-insure if exposure is sufficiently spread."
+    },
+    {
+      "source": "sowell",
+      "start": 2574,
+      "end": 2574,
+      "tokens": 236,
+      "reason": "verification",
+      "question": "Middle of first retrieval truncated. What does the annuity promise and where is self-insurance a viable exception?",
+      "resolution": "Lifetime payment can exceed the no-depletion income, and a large pool can self-insure if exposure is sufficiently spread."
+    },
+    {
+      "source": "sowell",
+      "start": 2584,
+      "end": 2588,
+      "tokens": 638,
+      "reason": "verification",
+      "question": "Middle of first retrieval truncated. What does the annuity promise and where is self-insurance a viable exception?",
+      "resolution": "Lifetime payment can exceed the no-depletion income, and a large pool can self-insure if exposure is sufficiently spread."
+    },
+    {
+      "source": "sowell",
+      "start": 2664,
+      "end": 2664,
+      "tokens": 137,
+      "reason": "verification",
+      "question": "Middle of first retrieval truncated. What does the annuity promise and where is self-insurance a viable exception?",
+      "resolution": "Lifetime payment can exceed the no-depletion income, and a large pool can self-insure if exposure is sufficiently spread."
+    },
+    {
+      "source": "sowell",
+      "start": 2712,
+      "end": 2716,
+      "tokens": 543,
+      "reason": "verification",
+      "question": "Middle of first retrieval truncated. What does the annuity promise and where is self-insurance a viable exception?",
+      "resolution": "Lifetime payment can exceed the no-depletion income, and a large pool can self-insure if exposure is sufficiently spread."
+    },
+    {
+      "source": "sowell",
+      "start": 2730,
+      "end": 2734,
+      "tokens": 524,
+      "reason": "verification",
+      "question": "Middle of first retrieval truncated. What does the annuity promise and where is self-insurance a viable exception?",
+      "resolution": "Lifetime payment can exceed the no-depletion income, and a large pool can self-insure if exposure is sufficiently spread."
+    },
+    {
+      "source": "sowell",
+      "start": 2742,
+      "end": 2742,
+      "tokens": 188,
+      "reason": "verification",
+      "question": "Middle of first retrieval truncated. What does the annuity promise and where is self-insurance a viable exception?",
+      "resolution": "Lifetime payment can exceed the no-depletion income, and a large pool can self-insure if exposure is sufficiently spread."
+    },
+    {
+      "source": "sowell",
+      "start": 2760,
+      "end": 2768,
+      "tokens": 923,
+      "reason": "verification",
+      "question": "Middle of first retrieval truncated. What does the annuity promise and where is self-insurance a viable exception?",
+      "resolution": "Lifetime payment can exceed the no-depletion income, and a large pool can self-insure if exposure is sufficiently spread."
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 4,
+      "end": 109,
+      "tokens": 1708,
+      "reason": "Recover original PDF page order for classification, contract constraints, insurance games I–III, and equilibrium exceptions"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 686,
+      "end": 734,
+      "tokens": 652,
+      "reason": "Recover original PDF page order for classification, contract constraints, insurance games I–III, and equilibrium exceptions"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 1855,
+      "end": 2040,
+      "tokens": 2682,
+      "reason": "Recover original PDF page order for classification, contract constraints, insurance games I–III, and equilibrium exceptions"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 2950,
+      "end": 3071,
+      "tokens": 1822,
+      "reason": "Recover original PDF page order for classification, contract constraints, insurance games I–III, and equilibrium exceptions"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 3635,
+      "end": 3641,
+      "tokens": 107,
+      "reason": "Recover original PDF page order for classification, contract constraints, insurance games I–III, and equilibrium exceptions"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 3666,
+      "end": 3680,
+      "tokens": 237,
+      "reason": "Recover original PDF page order for classification, contract constraints, insurance games I–III, and equilibrium exceptions"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 735,
+      "end": 747,
+      "tokens": 160,
+      "reason": "Counterexamples: competition, noise, renegotiation, selection with heterogeneous preferences"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 827,
+      "end": 846,
+      "tokens": 371,
+      "reason": "Counterexamples: competition, noise, renegotiation, selection with heterogeneous preferences"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 1426,
+      "end": 1444,
+      "tokens": 339,
+      "reason": "Counterexamples: competition, noise, renegotiation, selection with heterogeneous preferences"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 1512,
+      "end": 1525,
+      "tokens": 242,
+      "reason": "Counterexamples: competition, noise, renegotiation, selection with heterogeneous preferences"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 1530,
+      "end": 1546,
+      "tokens": 244,
+      "reason": "Counterexamples: competition, noise, renegotiation, selection with heterogeneous preferences"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 1826,
+      "end": 1854,
+      "tokens": 501,
+      "reason": "Counterexamples: competition, noise, renegotiation, selection with heterogeneous preferences"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 2709,
+      "end": 2723,
+      "tokens": 244,
+      "reason": "Counterexamples: competition, noise, renegotiation, selection with heterogeneous preferences"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 2811,
+      "end": 2827,
+      "tokens": 276,
+      "reason": "Counterexamples: competition, noise, renegotiation, selection with heterogeneous preferences"
+    },
+    {
+      "source": "rasmusen-layout",
+      "start": 2933,
+      "end": 2949,
+      "tokens": 272,
+      "reason": "Counterexamples: competition, noise, renegotiation, selection with heterogeneous preferences"
+    },
+    {
+      "source": "sowell",
+      "start": 2682,
+      "end": 2682,
+      "tokens": 122,
+      "reason": "Check inflation reversals, public loss allocation, and delay caveat"
+    },
+    {
+      "source": "sowell",
+      "start": 2686,
+      "end": 2686,
+      "tokens": 243,
+      "reason": "Check inflation reversals, public loss allocation, and delay caveat"
+    },
+    {
+      "source": "sowell",
+      "start": 2718,
+      "end": 2718,
+      "tokens": 200,
+      "reason": "Check inflation reversals, public loss allocation, and delay caveat"
+    },
+    {
+      "source": "sowell",
+      "start": 2816,
+      "end": 2816,
+      "tokens": 180,
+      "reason": "Check inflation reversals, public loss allocation, and delay caveat"
+    },
+    {
+      "source": "sowell",
+      "start": 2892,
+      "end": 2892,
+      "tokens": 103,
+      "reason": "Check inflation reversals, public loss allocation, and delay caveat"
+    },
+    {
+      "source": "tetlock",
+      "start": 545,
+      "end": 547,
+      "tokens": 232,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 569,
+      "end": 573,
+      "tokens": 500,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 588,
+      "end": 600,
+      "tokens": 1184,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 764,
+      "end": 764,
+      "tokens": 341,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 1009,
+      "end": 1011,
+      "tokens": 334,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 1017,
+      "end": 1019,
+      "tokens": 291,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 1045,
+      "end": 1053,
+      "tokens": 582,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 1237,
+      "end": 1241,
+      "tokens": 584,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 1338,
+      "end": 1344,
+      "tokens": 765,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 1433,
+      "end": 1439,
+      "tokens": 655,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 2025,
+      "end": 2029,
+      "tokens": 653,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 2149,
+      "end": 2151,
+      "tokens": 325,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 2161,
+      "end": 2172,
+      "tokens": 640,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 2629,
+      "end": 2629,
+      "tokens": 246,
+      "reason": "Calibration, scoring convention, forecast update examples, long-horizon planning and question clusters"
+    },
+    {
+      "source": "tetlock",
+      "start": 2252,
+      "end": 2320,
+      "tokens": 3696,
+      "reason": "Qualification probes, operating rules and timing of scoring"
+    },
+    {
+      "source": "tetlock",
+      "start": 1427,
+      "end": 1431,
+      "tokens": 13,
+      "reason": "Qualification probes, operating rules and timing of scoring"
+    },
+    {
+      "source": "tetlock",
+      "start": 2826,
+      "end": 2826,
+      "tokens": 165,
+      "reason": "Qualification probes, operating rules and timing of scoring"
+    },
+    {
+      "source": "tetlock",
+      "start": 1571,
+      "end": 1575,
+      "tokens": 456,
+      "reason": "Qualification probes, operating rules and timing of scoring"
+    },
+    {
+      "source": "tetlock",
+      "start": 1441,
+      "end": 1459,
+      "tokens": 1309,
+      "reason": "Quantitative updating, uncertainty and agnosticism"
+    },
+    {
+      "source": "tetlock",
+      "start": 2948,
+      "end": 2948,
+      "tokens": 206,
+      "reason": "Quantitative updating, uncertainty and agnosticism"
+    },
+    {
+      "source": "tetlock",
+      "start": 1233,
+      "end": 1235,
+      "tokens": 533,
+      "reason": "Quantitative updating, uncertainty and agnosticism"
+    },
+    {
+      "source": "brealey",
+      "start": 10194,
+      "end": 10234,
+      "tokens": 2206,
+      "reason": "Project stress tests, break-even, option rights, debt capacity and liquidity costs"
+    },
+    {
+      "source": "brealey",
+      "start": 10246,
+      "end": 10252,
+      "tokens": 18,
+      "reason": "Project stress tests, break-even, option rights, debt capacity and liquidity costs"
+    },
+    {
+      "source": "brealey",
+      "start": 10332,
+      "end": 10342,
+      "tokens": 445,
+      "reason": "Project stress tests, break-even, option rights, debt capacity and liquidity costs"
+    },
+    {
+      "source": "brealey",
+      "start": 10443,
+      "end": 10445,
+      "tokens": 300,
+      "reason": "Project stress tests, break-even, option rights, debt capacity and liquidity costs"
+    },
+    {
+      "source": "brealey",
+      "start": 10519,
+      "end": 10525,
+      "tokens": 283,
+      "reason": "Project stress tests, break-even, option rights, debt capacity and liquidity costs"
+    },
+    {
+      "source": "brealey",
+      "start": 16578,
+      "end": 16596,
+      "tokens": 828,
+      "reason": "Project stress tests, break-even, option rights, debt capacity and liquidity costs"
+    },
+    {
+      "source": "brealey",
+      "start": 22883,
+      "end": 22889,
+      "tokens": 534,
+      "reason": "Project stress tests, break-even, option rights, debt capacity and liquidity costs"
+    },
+    {
+      "source": "brealey",
+      "start": 26438,
+      "end": 26438,
+      "tokens": 79,
+      "reason": "Project stress tests, break-even, option rights, debt capacity and liquidity costs"
+    },
+    {
+      "source": "brealey",
+      "start": 26840,
+      "end": 26846,
+      "tokens": 339,
+      "reason": "Project stress tests, break-even, option rights, debt capacity and liquidity costs"
+    },
+    {
+      "source": "brealey",
+      "start": 9670,
+      "end": 9680,
+      "tokens": 460,
+      "reason": "Valuation constraints, cash-planning pitfalls and replication limits"
+    },
+    {
+      "source": "brealey",
+      "start": 7668,
+      "end": 7674,
+      "tokens": 512,
+      "reason": "Valuation constraints, cash-planning pitfalls and replication limits"
+    },
+    {
+      "source": "brealey",
+      "start": 9812,
+      "end": 9812,
+      "tokens": 418,
+      "reason": "Valuation constraints, cash-planning pitfalls and replication limits"
+    },
+    {
+      "source": "brealey",
+      "start": 10312,
+      "end": 10316,
+      "tokens": 19,
+      "reason": "Valuation constraints, cash-planning pitfalls and replication limits"
+    },
+    {
+      "source": "brealey",
+      "start": 16904,
+      "end": 16912,
+      "tokens": 753,
+      "reason": "Valuation constraints, cash-planning pitfalls and replication limits"
+    },
+    {
+      "source": "brealey",
+      "start": 17537,
+      "end": 17539,
+      "tokens": 103,
+      "reason": "Valuation constraints, cash-planning pitfalls and replication limits"
+    },
+    {
+      "source": "brealey",
+      "start": 21701,
+      "end": 21708,
+      "tokens": 514,
+      "reason": "Valuation constraints, cash-planning pitfalls and replication limits"
+    },
+    {
+      "source": "brealey",
+      "start": 27139,
+      "end": 27149,
+      "tokens": 583,
+      "reason": "Valuation constraints, cash-planning pitfalls and replication limits"
+    },
+    {
+      "source": "brealey",
+      "start": 21438,
+      "end": 21440,
+      "tokens": 491,
+      "reason": "Exercise rights, usable financing, tradeoff and pecking order"
+    },
+    {
+      "source": "brealey",
+      "start": 21522,
+      "end": 21538,
+      "tokens": 1081,
+      "reason": "Exercise rights, usable financing, tradeoff and pecking order"
+    },
+    {
+      "source": "brealey",
+      "start": 21566,
+      "end": 21568,
+      "tokens": 569,
+      "reason": "Exercise rights, usable financing, tradeoff and pecking order"
+    },
+    {
+      "source": "brealey",
+      "start": 21719,
+      "end": 21725,
+      "tokens": 820,
+      "reason": "Exercise rights, usable financing, tradeoff and pecking order"
+    },
+    {
+      "source": "brealey",
+      "start": 22900,
+      "end": 22908,
+      "tokens": 26,
+      "reason": "Exercise rights, usable financing, tradeoff and pecking order"
+    },
+    {
+      "source": "brealey",
+      "start": 27121,
+      "end": 27135,
+      "tokens": 122,
+      "reason": "Exercise rights, usable financing, tradeoff and pecking order"
+    },
+    {
+      "source": "brealey",
+      "start": 27081,
+      "end": 27083,
+      "tokens": 58,
+      "reason": "Exercise rights, usable financing, tradeoff and pecking order"
+    },
+    {
+      "source": "brealey",
+      "start": 16451,
+      "end": 16453,
+      "tokens": 97,
+      "reason": "Exercise rights, usable financing, tradeoff and pecking order"
+    },
+    {
+      "source": "brealey",
+      "start": 16513,
+      "end": 16515,
+      "tokens": 379,
+      "reason": "Exercise rights, usable financing, tradeoff and pecking order"
+    },
+    {
+      "source": "brealey",
+      "start": 5744,
+      "end": 5756,
+      "tokens": 964,
+      "reason": "Retain NPV, CAPM, payout and financing limits under original assumptions"
+    },
+    {
+      "source": "brealey",
+      "start": 6823,
+      "end": 6836,
+      "tokens": 345,
+      "reason": "Retain NPV, CAPM, payout and financing limits under original assumptions"
+    },
+    {
+      "source": "brealey",
+      "start": 8098,
+      "end": 8098,
+      "tokens": 408,
+      "reason": "Retain NPV, CAPM, payout and financing limits under original assumptions"
+    },
+    {
+      "source": "brealey",
+      "start": 9088,
+      "end": 9088,
+      "tokens": 152,
+      "reason": "Retain NPV, CAPM, payout and financing limits under original assumptions"
+    },
+    {
+      "source": "brealey",
+      "start": 14705,
+      "end": 14705,
+      "tokens": 543,
+      "reason": "Retain NPV, CAPM, payout and financing limits under original assumptions"
+    },
+    {
+      "source": "brealey",
+      "start": 15571,
+      "end": 15571,
+      "tokens": 456,
+      "reason": "Retain NPV, CAPM, payout and financing limits under original assumptions"
+    },
+    {
+      "source": "brealey",
+      "start": 16572,
+      "end": 16576,
+      "tokens": 556,
+      "reason": "Retain NPV, CAPM, payout and financing limits under original assumptions"
+    },
+    {
+      "source": "brealey",
+      "start": 26903,
+      "end": 26909,
+      "tokens": 14,
+      "reason": "Retain NPV, CAPM, payout and financing limits under original assumptions"
+    },
+    {
+      "source": "brealey",
+      "start": 23976,
+      "end": 23978,
+      "tokens": 665,
+      "reason": "Transfer constraints in corporate finance, cancellation and APV"
+    },
+    {
+      "source": "brealey",
+      "start": 24017,
+      "end": 24017,
+      "tokens": 523,
+      "reason": "Transfer constraints in corporate finance, cancellation and APV"
+    },
+    {
+      "source": "brealey",
+      "start": 24029,
+      "end": 24031,
+      "tokens": 798,
+      "reason": "Transfer constraints in corporate finance, cancellation and APV"
+    },
+    {
+      "source": "brealey",
+      "start": 23448,
+      "end": 23453,
+      "tokens": 377,
+      "reason": "Transfer constraints in corporate finance, cancellation and APV"
+    },
+    {
+      "source": "brealey",
+      "start": 9089,
+      "end": 9092,
+      "tokens": 22,
+      "reason": "Transfer constraints in corporate finance, cancellation and APV"
+    },
+    {
+      "source": "brealey",
+      "start": 17522,
+      "end": 17525,
+      "tokens": 7,
+      "reason": "Transfer constraints in corporate finance, cancellation and APV"
+    },
+    {
+      "source": "brealey",
+      "start": 3376,
+      "end": 3376,
+      "tokens": 317,
+      "reason": "Check residual governance, value additivity and alternative risk models"
+    },
+    {
+      "source": "brealey",
+      "start": 16866,
+      "end": 16866,
+      "tokens": 83,
+      "reason": "Check residual governance, value additivity and alternative risk models"
+    },
+    {
+      "source": "brealey",
+      "start": 17998,
+      "end": 17998,
+      "tokens": 84,
+      "reason": "Check residual governance, value additivity and alternative risk models"
+    },
+    {
+      "source": "brealey",
+      "start": 18857,
+      "end": 18865,
+      "tokens": 266,
+      "reason": "Check residual governance, value additivity and alternative risk models"
+    },
+    {
+      "source": "brealey",
+      "start": 9083,
+      "end": 9086,
+      "tokens": 188,
+      "reason": "Check residual governance, value additivity and alternative risk models"
+    },
+    {
+      "source": "brealey",
+      "start": 2100,
+      "end": 2100,
+      "tokens": 498,
+      "reason": "Check residual governance, value additivity and alternative risk models"
+    },
+    {
+      "start": 1,
+      "end": 18,
+      "tokens": 704,
+      "reason": "page navigation and partial inspection only",
+      "filter": "index",
+      "source": "leimberg"
+    },
+    {
+      "start": 19,
+      "end": 26,
+      "tokens": 5985,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 27,
+      "end": 34,
+      "tokens": 6570,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 35,
+      "end": 43,
+      "tokens": 5406,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 44,
+      "end": 53,
+      "tokens": 6162,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 54,
+      "end": 62,
+      "tokens": 6431,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 63,
+      "end": 70,
+      "tokens": 7232,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 71,
+      "end": 80,
+      "tokens": 8926,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 81,
+      "end": 90,
+      "tokens": 7710,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 91,
+      "end": 100,
+      "tokens": 7550,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 101,
+      "end": 110,
+      "tokens": 7893,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 111,
+      "end": 120,
+      "tokens": 9806,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 121,
+      "end": 130,
+      "tokens": 10337,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 131,
+      "end": 302,
+      "tokens": 139347,
+      "reason": "sequential review of available OCR",
+      "filter": "OCR, with visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 303,
+      "end": 330,
+      "tokens": 26981,
+      "reason": "sequential review of available OCR",
+      "filter": "OCR, with visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 331,
+      "end": 350,
+      "tokens": 15970,
+      "reason": "sequential review of available OCR",
+      "filter": "OCR, with visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 351,
+      "end": 372,
+      "tokens": 22567,
+      "reason": "sequential review of available OCR",
+      "filter": "OCR, with visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 373,
+      "end": 380,
+      "tokens": 7806,
+      "reason": "sequential review of available OCR",
+      "filter": "OCR, with visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 381,
+      "end": 384,
+      "tokens": 3437,
+      "reason": "sequential review of available OCR",
+      "filter": "OCR, with visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 385,
+      "end": 400,
+      "tokens": 13812,
+      "reason": "sequential review of available OCR",
+      "filter": "OCR, with visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 401,
+      "end": 406,
+      "tokens": 4756,
+      "reason": "sequential review of available OCR",
+      "filter": "OCR, with visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 407,
+      "end": 424,
+      "tokens": 19092,
+      "reason": "sequential review of available OCR",
+      "filter": "OCR, with visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 425,
+      "end": 435,
+      "tokens": 9706,
+      "reason": "sequential review of available OCR",
+      "source": "leimberg"
+    },
+    {
+      "start": 436,
+      "end": 440,
+      "tokens": 3805,
+      "reason": "sequential review of available OCR",
+      "source": "leimberg"
+    },
+    {
+      "start": 441,
+      "end": 448,
+      "tokens": 7698,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 449,
+      "end": 456,
+      "tokens": 8717,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 457,
+      "end": 462,
+      "tokens": 5920,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 463,
+      "end": 466,
+      "tokens": 3356,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 467,
+      "end": 474,
+      "tokens": 6893,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 475,
+      "end": 483,
+      "tokens": 5518,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 484,
+      "end": 492,
+      "tokens": 6824,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 493,
+      "end": 502,
+      "tokens": 8641,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 503,
+      "end": 509,
+      "tokens": 7591,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 510,
+      "end": 516,
+      "tokens": 7181,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 517,
+      "end": 524,
+      "tokens": 8792,
+      "reason": "sequential review of available OCR",
+      "source": "leimberg"
+    },
+    {
+      "start": 525,
+      "end": 531,
+      "tokens": 8391,
+      "reason": "sequential review of available OCR",
+      "source": "leimberg"
+    },
+    {
+      "start": 532,
+      "end": 538,
+      "tokens": 6044,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 539,
+      "end": 544,
+      "tokens": 4783,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 545,
+      "end": 552,
+      "tokens": 8702,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 553,
+      "end": 559,
+      "tokens": 7769,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 560,
+      "end": 566,
+      "tokens": 6461,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 567,
+      "end": 574,
+      "tokens": 4089,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 575,
+      "end": 580,
+      "tokens": 3808,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 581,
+      "end": 590,
+      "tokens": 5839,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 591,
+      "end": 598,
+      "tokens": 4520,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 599,
+      "end": 602,
+      "tokens": 1817,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 603,
+      "end": 604,
+      "tokens": 430,
+      "reason": "appendix divider and scan bleed",
+      "source": "leimberg"
+    },
+    {
+      "start": 605,
+      "end": 642,
+      "tokens": 1515,
+      "reason": "page navigation and partial inspection only",
+      "filter": "index",
+      "source": "leimberg"
+    },
+    {
+      "start": 643,
+      "end": 649,
+      "tokens": 7047,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 650,
+      "end": 656,
+      "tokens": 6958,
+      "reason": "sequential review of available OCR",
+      "filter": "sequential full available OCR, selected visual checks",
+      "source": "leimberg"
+    },
+    {
+      "start": 657,
+      "end": 668,
+      "tokens": 401,
+      "reason": "page navigation and partial inspection only",
+      "filter": "index",
+      "source": "leimberg"
+    },
+    {
+      "start": 425,
+      "end": 604,
+      "tokens": 3542,
+      "reason": "verification",
+      "filter": "heads",
+      "source": "leimberg",
+      "question": "Print 407–586. Which section boundaries does the scan preserve?",
+      "resolution": "Used the printed contents and divider pages to reconcile extraction splits."
+    },
+    {
+      "start": 520,
+      "end": 521,
+      "tokens": 510,
+      "reason": "verification",
+      "filter": "own occupation|any occupation|total disability",
+      "source": "leimberg",
+      "question": "Print 502–503. Which loss qualifies and for how long?",
+      "resolution": "Distinguished expenses, duties, earnings, recurrence and care tests. Checked the original for interrupted OCR."
+    },
+    {
+      "start": 503,
+      "end": 516,
+      "tokens": 4846,
+      "reason": "verification",
+      "filter": "deductible|co-insurance|coinsurance|stop.loss|maximum out|employer|fee.for.service|portab|balance bill|provider",
+      "source": "leimberg",
+      "question": "Print 485–498. Which loss qualifies and for how long?",
+      "resolution": "Distinguished expenses, duties, earnings, recurrence and care tests. Checked the original for interrupted OCR."
+    },
+    {
+      "start": 532,
+      "end": 537,
+      "tokens": 3374,
+      "reason": "verification",
+      "filter": "Question|disability|waiting period|care|exclusions",
+      "source": "leimberg",
+      "question": "Print 514–519. Which loss qualifies and for how long?",
+      "resolution": "Distinguished expenses, duties, earnings, recurrence and care tests. Checked the original for interrupted OCR."
+    },
+    {
+      "start": 467,
+      "end": 501,
+      "tokens": 6880,
+      "reason": "verification",
+      "filter": "page-by-page selection, 680",
+      "source": "leimberg",
+      "question": "Print 449–483. How does timing or risk change portfolio policy?",
+      "resolution": "Reconciled the six steps with the life-cycle and allocation exceptions."
+    },
+    {
+      "start": 468,
+      "end": 468,
+      "tokens": 999,
+      "reason": "verification",
+      "source": "leimberg",
+      "question": "Print 450–450. How does timing or risk change portfolio policy?",
+      "resolution": "Reconciled the six steps with the life-cycle and allocation exceptions."
+    },
+    {
+      "start": 493,
+      "end": 493,
+      "tokens": 893,
+      "reason": "verification",
+      "source": "leimberg",
+      "question": "Print 475–475. How does timing or risk change portfolio policy?",
+      "resolution": "Reconciled the six steps with the life-cycle and allocation exceptions."
+    },
+    {
+      "start": 545,
+      "end": 565,
+      "tokens": 5188,
+      "reason": "verification",
+      "filter": "page-by-page selection, 860",
+      "source": "leimberg",
+      "question": "Print 527–547. What powers or charges can bypass intentions?",
+      "resolution": "Separate each appointment and check funding and who bears costs."
+    },
+    {
+      "start": 441,
+      "end": 466,
+      "tokens": 3482,
+      "reason": "verification",
+      "filter": "page-by-page selection, 475",
+      "source": "leimberg",
+      "question": "Print 423–448. What controls tax timing?",
+      "resolution": "Separate basis, recognition and cash. Excluded period thresholds."
+    },
+    {
+      "start": 539,
+      "end": 544,
+      "tokens": 1026,
+      "reason": "verification",
+      "filter": "page-by-page selection, 620",
+      "source": "leimberg",
+      "question": "Print 521–526. How do donor and recipient interests differ?",
+      "resolution": "Qualified the split-interest comparison and deduction rules."
+    },
+    {
+      "start": 643,
+      "end": 656,
+      "tokens": 1109,
+      "reason": "verification",
+      "filter": "page-by-page selection, 300",
+      "source": "leimberg",
+      "question": "Print 625–638. What powers or charges can bypass intentions?",
+      "resolution": "Separate each appointment and check funding and who bears costs."
+    },
+    {
+      "start": 569,
+      "end": 602,
+      "tokens": 4594,
+      "reason": "verification",
+      "filter": "page-by-page selection, 505",
+      "source": "leimberg",
+      "question": "Print 551–584. Which assumption changes the case result?",
+      "resolution": "Checked case branches and dates separately. Conflicting totals flagged in coverage-audit.md."
+    },
+    {
+      "start": 587,
+      "end": 587,
+      "tokens": 644,
+      "reason": "verification",
+      "source": "leimberg",
+      "question": "Print 569–569. Which assumption changes the case result?",
+      "resolution": "Checked case branches and dates separately. Conflicting totals flagged in coverage-audit.md."
+    },
+    {
+      "start": 570,
+      "end": 570,
+      "tokens": 587,
+      "reason": "verification",
+      "source": "leimberg",
+      "question": "Print 552–552. Which assumption changes the case result?",
+      "resolution": "Checked case branches and dates separately. Conflicting totals flagged in coverage-audit.md."
+    },
+    {
+      "start": 576,
+      "end": 576,
+      "tokens": 634,
+      "reason": "verification",
+      "source": "leimberg",
+      "question": "Print 558–558. Which assumption changes the case result?",
+      "resolution": "Checked case branches and dates separately. Conflicting totals flagged in coverage-audit.md."
+    },
+    {
+      "start": 601,
+      "end": 602,
+      "tokens": 746,
+      "reason": "verification",
+      "source": "leimberg",
+      "question": "Print 583–584. Which assumption changes the case result?",
+      "resolution": "Checked case branches and dates separately. Conflicting totals flagged in coverage-audit.md."
+    },
+    {
+      "start": 520,
+      "end": 521,
+      "tokens": 2323,
+      "reason": "verification",
+      "source": "leimberg",
+      "question": "Print 502–503. Which loss qualifies and for how long?",
+      "resolution": "Distinguished expenses, duties, earnings, recurrence and care tests. Checked the original for interrupted OCR."
+    },
+    {
+      "start": 11,
+      "end": 11,
+      "tokens": 558,
+      "reason": "verification",
+      "source": "leimberg",
+      "question": "Which edition and scope does the preface describe?",
+      "resolution": "2017. Treat rule examples as historical."
     }
   ],
   "measurement_note": "Token fields are script-density estimates of cleaned requested slices. Some tool outputs were truncated, so these are conservative expenditure upper bounds, not exact model-visible input-token counts. Line coverage records requested spans, not proof that every line was visible or read. Heading probes/front-matter inspection are not included. Targeted rereads resolved material truncated claims; no exhaustive source coverage is claimed.",

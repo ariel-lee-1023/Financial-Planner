@@ -8,7 +8,9 @@ Once the foundation holds, I ask which lever can change your position most. With
 
 I also ask what the money is for. An experience with a real life-stage window may justify spending that a balance-sheet-only comparison would postpone. That judgment still has to accommodate dependants, longevity uncertainty, intended gifts, and your own margin for comfort. I give you a recommended course, the assumptions carrying it, and the observable change that would warrant revisiting it.
 
-This Agent Skill draws on six financial frameworks and a synthesis module, connecting the household foundation, wealth-stage priorities, accumulation decisions, liquidity, and the changing usefulness of wealth.
+If a policy starts paying after 90 days, I check who covers the first 90. If an expected bonus is the bridge, I ask how often comparable payments cleared on time, which new evidence changes those odds and what the household can do if this one arrives late. A shift in who enrolled can change average claims even if nobody changes their behavior.
+
+This Agent Skill draws on nine sources and one synthesis module. I work at the household and portfolio levels. Individual security selection remains outside the mandate.
 
 **Cash-flow dates → household resilience → dominant lever → decision → stress test.**
 
@@ -26,10 +28,13 @@ flowchart TD
     choice{"Which decision is at stake?"}
     primary["Saving, investing or financing plan"]
     alternative["Life-stage spending or goal sequence"]
+    protection["Coverage gaps, loss timing and fallback funds"]
     review["Stress-test liquidity and identify what flips the decision"]
     input --> frame --> reason --> choice
     choice --> primary
     choice --> alternative
+    choice --> protection
+    protection --> review
     primary --> review
     alternative --> review
     review -.->|Revisit when evidence changes| reason
@@ -37,7 +42,7 @@ flowchart TD
     classDef output fill:#dcfce7,stroke:#15803d,color:#14532d
     classDef decision fill:#fef3c7,stroke:#b45309,color:#78350f
     class frame,reason focus
-    class primary,alternative output
+    class primary,alternative,protection output
     class choice,review decision
 ```
 
@@ -49,6 +54,9 @@ Cash-flow dates → household resilience → dominant lever → decision → str
 
 | Capability | What you get |
 |---|---|
+| **Insurance and incentives** | Separates selection from behavior, then checks triggers, waiting periods, retained losses, exclusions and who can claim |
+| **Uncertain funding** | Updates a dated estimate, compares linked shocks and identifies what it costs to keep a choice open |
+| **Implementation** | Checks who controls each asset, who receives it and who can act during incapacity or after death |
 | **Stage-aware priorities** | Identifies the dominant lever using earning capacity, accessible assets, goals, and life stage; treats net-worth bands as context |
 | **Accumulation decisions** | Distinguishes regular saving from available-capital deployment, checks the cost of waiting and ability to stay invested, and plans selling for needs or risk control |
 | **Debt-vs-cash tradeoffs** | Classifies the debt first, computes the after-tax spread, and only then recommends pay-down, keep, or restructure |
@@ -80,6 +88,10 @@ For a debt-versus-cash comparison, a useful answer might follow this sequence; a
 > Recommendation → debt classification + after-tax comparison → liquidity / stress check → assumptions and sensitivity note ("this flips if …").
 
 Try: “My net worth is mostly home equity; should I focus on investing or earnings?” or “I have a windfall, tuition due in eighteen months, and a twenty-year retirement goal—what can I invest now?”
+
+“A 90-day disability waiting period cuts premiums. We have two months of cash. What would have to be true for this to work?”
+
+“Our bonus may arrive after tuition is due. How should we revise that forecast and value a paid extension?”
 
 The expert defaults to English because the represented source corpus is English; an explicit language request overrides that default.
 
@@ -113,8 +125,11 @@ The map reflects the repository’s existing architecture. Runtime references an
 SKILL.md                              # expert reasoning core + task-based loading triggers (always loaded)
 references/
   value-of-debt.md                    # Anderson — debt taxonomy, glide-path, liquidity
-  corporate-finance.md                # Brealey/Myers/Allen — NPV, opportunity cost, WACC
-  financial-planning-process.md       # Leimberg — cash-flow planning, 7 steps, foundation-first
+  corporate-finance.md                # Brealey et al. — NPV, uncertainty, options, flexibility
+  financial-planning-process.md       # Leimberg et al. — planning, policies, authority, cases
+  basic-economics.md                  # Sowell — risk bearing, pooling and incentives
+  games-and-information.md            # Rasmusen — hidden action and hidden type
+  superforecasting.md                 # Tetlock & Gardner — estimates, updating and calibration
   die-with-zero.md                    # Perkins — lifetime fulfillment, personal interest rate
   wealth-ladder.md                    # Maggiulli — strategic routing and changing wealth priorities
   just-keep-buying.md                  # Maggiulli — empirical accumulation rules and limits
@@ -135,7 +150,7 @@ flowchart LR
     core --> g0["Foundation and financing"]
     g0 --> s0_0["Leimberg et al. · Tools &amp; Techniques of Financial Planning"]
     g0 --> s0_1["Anderson · The Value of Debt in Building Wealth"]
-    g0 --> s0_2["Brealey, Myers &amp; Allen · Principles of Corporate Finance"]
+    g0 --> s0_2["Brealey, Myers, Allen &amp; Edmans · Principles of Corporate Finance"]
     classDef group0 fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
     class g0,s0_0,s0_1,s0_2 group0
     core --> g1["Accumulation priorities"]
@@ -147,6 +162,12 @@ flowchart LR
     g2 --> s2_0["Perkins · Die with Zero"]
     classDef group2 fill:#fef3c7,stroke:#b45309,color:#78350f
     class g2,s2_0 group2
+    core --> g3["Risk and judgment under uncertainty"]
+    g3 --> s3_0["Sowell · Basic Economics"]
+    g3 --> s3_1["Rasmusen · Games and Information"]
+    g3 --> s3_2["Tetlock &amp; Gardner · Superforecasting"]
+    classDef group3 fill:#fce7f3,stroke:#be185d,color:#831843
+    class g3,s3_0,s3_1,s3_2 group3
     classDef focus fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
     class core focus
 ```
@@ -156,8 +177,11 @@ Connections show primary contributions, not a required reading order or agreemen
 | Source | Role in the skill |
 |---|---|
 | **The Value of Debt in Building Wealth** — Thomas J. Anderson | Debt taxonomy, after-tax return equivalence, liquidity as insurance, glide-path D/A ratios by net-worth-to-income |
-| **Principles of Corporate Finance** — Brealey, Myers & Allen | NPV rule, opportunity cost of capital, after-tax cost of debt, WACC (the neutral arithmetic layer) |
-| **The Tools & Techniques of Financial Planning** — Leimberg et al. | Cash-flow planning as the outer loop, seven-step process, household-specific emergency liquidity and catastrophic-risk protection as constraints on optimization |
+| **Principles of Corporate Finance** — Brealey, Myers, Allen & Edmans (14th ed.) | Incremental value, risk and diversification, scenarios, real options and financing flexibility, adapted to household constraints |
+| **The Tools & Techniques of Financial Planning** — Leimberg et al. (12th ed., 2017) | Cash-flow review, goal funding, risk transfer, portfolio policy, health and income gaps, fiduciaries and seven cases |
+| **Basic Economics** — Thomas Sowell (4th ed., chs. 12–14) | Timing, risk bearing, pooling and incentives |
+| **Games and Information** — Eric Rasmusen (chs. 7–9) | Participation, incentives, adverse selection, moral hazard and insurance design |
+| **Superforecasting** — Philip E. Tetlock & Dan Gardner | Base rates, update size, scoring, calibration, resolution and surprise |
 | **Die with Zero** — Bill Perkins | Objective function = lifetime fulfillment; memory dividend; age-rising personal interest rate; survival threshold; net-worth peak |
 | **The Wealth Ladder: Proven Strategies for Every Step of Your Financial Life** — Nick Maggiulli (2025) | Strategic routing: changing constraints, dominant levers, preservation, spending freedom, and purpose |
 | **Just Keep Buying: Proven Ways to Save Money and Build Your Wealth** — Nick Maggiulli (2022) | Saving and portfolio-level investing rules, with historical assumptions, counterexamples, and limits |
@@ -166,13 +190,13 @@ Connections show primary contributions, not a required reading order or agreemen
 
 ### What kind of distillation this is
 
-Structure, not summary. Each reference file preserves the authors' own framework names and exact formulations, defines key terms inline, and ends with explicit **when it applies / does not** limits so the agent does not over-apply a book outside its stated domain. Nothing is copied verbatim at length; everything is synthesized for decision use.
+Source modules identify the reasoning, examples and limits behind a decision. The [synthesis](references/synthesis-and-examples.md) separates the planner’s own examples and reconstructions from the books. The textbook’s historical US rules, terms, rates and professional standards require verification against current authority and actual policy documents.
 
 ### Provenance
 
-Built in the multi-source skill-library pattern (see [Books-to-Skill-Refs](https://github.com/ariel-lee-1023/Books-to-Skill-Refs)). The six source books remain the property of their respective rights holders; the reference files are structural distillations only.
+Built in the multi-source skill-library pattern (see [Books-to-Skill-Refs](https://github.com/ariel-lee-1023/Books-to-Skill-Refs)). The nine source books remain the property of their respective rights holders.
 
-The 2026-09-27 fold-in follows this repository’s existing descriptive module paths. Original source books and extraction files are not included. See [the source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) for retained and excluded material and [evaluation](fidelity-ledger/evaluation.md) for what was actually checked. Structural and editorial checks do not establish measured improvement in model behavior; controlled behavioral acceptance is currently unrun.
+The 2026-12-26 revision follows this repository’s existing descriptive module paths. Original source books and extraction files are not included. See [the source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) for retained and excluded material and [evaluation](fidelity-ledger/evaluation.md) for what was actually checked. The [source audit](fidelity-ledger/coverage-audit.md) details the chapter review, checks against original tables, conflicting figures and exclusions. The [validation record](fidelity-ledger/validation.json) distinguishes generic and native checks. Controlled behavioral acceptance remains unrun.
 
 ## Limits
 

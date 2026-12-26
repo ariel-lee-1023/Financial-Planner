@@ -1,3 +1,32 @@
+# Evaluation · 2026-12-26
+
+## What was checked
+
+The [native report](validation.json) captures the preserved descriptive layout, budget estimates, scanner results, arithmetic checks and runtime hashes. The general published-repository profile expects a different naming convention and returns one error for absent reference-prefixed files. The native adapter preserves that report, exempts only the known filename error and checks each actual target, including the separate synthesis. It enforces the repository's 8,500-token ceiling on all ten reference files. The core is checked against the tool's advisory guideline.
+
+| Check | Observed result |
+|---|---|
+| Income interruption | The insurance route distinguishes bills, work restrictions, waiting periods, partial earnings and custodial benefits. |
+| Changing pool claims | The economic and contract routes distinguish changing participants from behavior after enrollment. |
+| Before a dated expense | A worked forecast updates late odds once and compares the result to a cost threshold. Failure of the payment itself reopens liquidity. |
+| Conflicting totals | The household example preserves the printed discrepancy, checks debt-service capacity separately and avoids counting committed payments twice. |
+| Return and timing | Checks cover proportional recovery, portfolio compounding, contributions at the beginning of each year and assumed rent at year-end. |
+| Boundary | Concentration prompts a household risk check. Individual security selection remains excluded in the core. |
+| Architecture | The root alias, routes, links, navigation fragments and separate maintainer ledger were checked. Three README diagrams rendered locally. |
+
+These are inspection and arithmetic results. The [suite](acceptance-suite.json) retains eight prior tasks unchanged and adds eight frozen tasks. The [previous suite](history/2026-09-27/acceptance-suite.json), [status](history/2026-09-27/acceptance-status.json) and [report](history/2026-09-27/validation.json) remain archived. The [current status](acceptance-status.json) records the absence of an independent prediction and grading configuration. No baseline, core-only or reference-enabled behavioral comparison ran. No improvement, regression result or final acceptance is claimed.
+
+Reproduce the native checks from the repository root with a local Books-to-Skill-Refs checkout.
+
+```sh
+python3 fidelity-ledger/validate_existing_layout.py . --tool-root "$BOOKS_TO_SKILL_REFS" --out fidelity-ledger/validation.json
+python3 "$BOOKS_TO_SKILL_REFS/tools/reading_audit.py" fidelity-ledger/reading-ledger.json --out fidelity-ledger/reading-report.json
+```
+
+---
+
+> Historical record from 2026-09-27. The counts and assessment below describe that revision.
+
 # Evaluation — 2026-09-27
 
 ## Status

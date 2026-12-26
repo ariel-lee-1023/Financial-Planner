@@ -1,78 +1,76 @@
 # Principles of Corporate Finance — Brealey, Myers, Allen & Edmans (14th ed.)
-**Format**: markdown (extracted textbook) | **Pages**: ~900+ | **Sections**: valuation, risk, financing, governance | **Depth**: study (household-relevant core)
+
+**Format**: Markdown checked against PDF | **Pages**: 1,057 PDF leaves | **Sections**: 34 chapters, selected topics | **Depth**: study
+
+**Source**: McGraw Hill, international edition, copyright 2023, ISBN 9781265074159. Page references use the printed numbers.
 
 ## Mental Model (read first)
-Finance is the application of the **net-present-value rule** under uncertainty. Every real decision is a claim on future cash flows; the correct price of those cash flows is obtained by discounting at the **opportunity cost of capital** (the return available on an equivalent-risk alternative). Tax shields, leverage, and agency problems modify the cash flows or the discount rate, but they do not replace the NPV logic. For a household the same machinery adjudicates “pay down the loan vs. invest vs. fund a goal.”
+
+The opportunity cost of capital is the expected return available on an alternative with comparable risk. The rate a lender offers can reflect existing collateral or borrowing capacity even when the proposed use of the money is risky. Separate what the investment adds, what financing changes and which later decisions can still be made after learning more. (Ch. 2, “The Opportunity Cost of Capital,” chs. 9–10, 18, 23.)
 
 ## Frameworks & Structure
 
-### Valuation and the NPV rule (Parts 1–3)
-- **Core idea**: Accept projects (or personal decisions) with positive NPV; among mutually exclusive options choose the highest NPV.
-- **NPV formula**:
-  ```
-  NPV = −C₀ + Σₜ Cₜ / (1 + r)ᵗ
-  ```
-  where `r` is the opportunity cost of capital for cash flows of that risk class.
-- **Opportunity cost of capital**: the expected return shareholders (or the household) forgo by committing capital here rather than in a matched-risk market investment. It is the single consistent hurdle that makes “pay debt / invest / consume” comparable.
-- **Law of one price / value additivity**: two identical cash-flow streams must have the same present value; portfolios are worth the sum of parts in perfect markets.
-- **Anti-pattern** — using accounting rates of return, payback, or internal rate of return without NPV as the primary screen; IRR can rank mutually exclusive projects incorrectly and is silent on scale.
+### Value the difference between plans — chapters 2–3, 5–6
 
-### Risk, return, and the cost of capital
-- **Market risk vs. specific risk**: only non-diversifiable (market/beta) risk is priced; idiosyncratic risk is not compensated in equilibrium.
-- **CAPM / multifactor models**: expected return ≈ r_f + β × market risk premium (+ other factor premia). For household decisions the relevant “equity” opportunity cost is the expected after-tax return on the diversified portfolio the cash would otherwise occupy.
-- **Certainty equivalents vs. risk-adjusted discount rates**: two equivalent ways to handle risk; risk-adjusted rates are the practical default.
-- **Anti-pattern** — discounting risky personal cash flows at the risk-free rate, or applying a single “hurdle rate” to projects of very different risk.
+1. Compare dated cash flows with and without the commitment. Include opportunity costs, effects on other activities, funds tied up and later released, and actual changes in tax payments. Omit irrecoverable past costs. Match nominal cash flows to nominal rates or real flows to real rates. (§6-1.)
+2. Value the operating investment first, excluding interest and principal payments. Treat financing consistently in a separate step. At a constant opportunity cost r, net present value is `NPV = −initial outlay + Σ expected incremental cash flow at t / (1 + r)^t`. With varying rates, apply the discount factor for each date. Identical claims to a risk-free dollar on the same date have equal value under the law of one price. (Chs. 2–3, §§5-1, 6-1.)
+3. An unconstrained firm adds value by taking positive-NPV investments. For mutually exclusive alternatives, compare incremental value on a common basis. With limited capital or other binding constraints, the feasible combination matters. Payback ignores later proceeds. Accounting return misses timing. Internal rates of return can misrank alternatives of different scales or lives, change interpretation for borrowing, or multiply when cash flows change sign more than once. (§§5-2–5-4, 6-4.)
 
-### After-tax cost of debt, tax shields, and WACC
-- **After-tax cost of debt**:
-  ```
-  r_D (1 − T_c)
-  ```
-  Interest tax deductibility (where available) lowers the effective cost.
-- **After-tax weighted-average cost of capital**:
-  ```
-  WACC = r_D (1 − T_c) (D/V) + r_E (E/V)
-  ```
-  Use market values; adjust when debt capacity or business risk changes.
-- **Interest tax shield**: the present value of tax savings from deductible interest is a real source of value (Modigliani–Miller with taxes).
-- **Household translation**: the “cost of debt” is the after-tax loan rate; the “cost of equity” is the after-tax expected return on the alternative use of cash. The spread between them is the financial edge of borrowing vs. using cash.
-- **Anti-pattern** — comparing pre-tax investment returns with after-tax debt costs, or ignoring the tax shield when it is available.
+### Separate forecast error from the market price of risk — chapters 7–9
 
-### Financing decisions, payout, and capital structure
-- **MM propositions (baseline)**: in perfect markets capital structure and dividend policy are irrelevant; value is determined by real assets.
-- **Trade-off theory**: optimal leverage balances tax shields against costs of financial distress and agency costs.
-- **Pecking-order / asymmetric-information effects**: managers prefer internal funds, then debt, then equity.
-- **Payout policy**: dividends vs. repurchases; information content; residual policy after investment needs are met.
-- **Household parallel**: the household capital structure decision is exactly the Anderson enrichment/oppressive classification plus the NPV spread calculation.
+- **Diversification.** For weights a and b, portfolio variance is `a²σ₁² + b²σ₂² + 2abρσ₁σ₂`. The two off-diagonal entries in Figure 7.10 are both needed. As an equally weighted portfolio grows, average covariance increasingly determines total variance. Exposures to the same economic shock can persist across many holdings. Investors able to diversify cheaply need not pay a premium merely for combining unrelated businesses. (§§7-3–7-5, p. 197.)
+- **Systematic risk.** In the CAPM, expected return is the risk-free rate plus beta times the expected market premium. Beta measures covariance with the market divided by market variance. Multifactor models allow several sources of systematic exposure. These are pricing models for diversified investors. The use of funds determines the relevant project risk. (Ch. 8, equations 8.1, 8.3 and discussion of arbitrage pricing, §9-1.)
+- **Expected cash flow.** Include adverse branches and their probabilities, even for diversifiable risks. A central or most likely outcome may exceed the mean. Correct optimism in the forecast itself. Adding an arbitrary amount to the discount rate instead compounds the penalty each period and can severely undervalue distant receipts. (§9-3, Example 9.4, Table 9.3.)
+- **Certainty equivalents.** Either discount expected cash flows at a rate appropriate to their risk or convert them into equivalent certain amounts and discount those at the risk-free rate. Applying both risk adjustments to the same exposure double counts it. A single constant adjusted rate embeds progressively larger proportional deductions in later years. (§9-4.)
 
-### Options, real options, and flexibility
-- **Financial options** (calls, puts) and the Black–Scholes/binomial machinery give the value of asymmetric payoffs.
-- **Real options**: the option to delay, expand, abandon, or switch a project can dominate a naïve NPV that treats the decision as now-or-never.
-- **Household parallel**: liquidity and undrawn credit lines are real options; their value rises with uncertainty — the formal justification for Anderson’s “value liquidity.”
+### Find the assumption that changes the decision — §§10-1–10-3
 
-### Governance, agency, and corporate objectives (later chapters)
-- **Agency problems**: conflicts between managers and shareholders, and between shareholders and creditors.
-- **Stakeholder vs. shareholder objectives**: recent editions (Edmans) expand the discussion of purpose, long-term value, and responsible business; the core NPV logic remains the measurement engine.
-- **Anti-pattern** — treating governance or ESG as a substitute for cash-flow discipline rather than a modifier of long-run cash flows and risk.
+| Question | Procedure | Limit |
+|---|---|---|
+| Which estimate deserves work? | Vary one input at a time, recompute NPV and rank the changes. A tornado diagram shows the spread for each input. | Different definitions of pessimism distort the ranking. The extremes of separate inputs do not produce a probability distribution for total cash flow. (Figure 10.1, pp. 279–280.) |
+| Which joint shock matters? | Describe a plausible change in the environment. Link prices, costs, demand and funding needs consistently, then specify how the plan would respond. | A stress scenario is a test of exposure. Its construction alone says little about its probability. (Pp. 280–281.) |
+| How far can one input move before value disappears? | Solve for the input making NPV zero. Distinguish this from sales that cover costs and depreciation. | Accounting break-even can leave capital earning less than its opportunity cost. Fixed costs amplify the effect of weak sales. (Tables 10.3–10.4, p. 282.) |
+| Is it worth learning more? | Identify the damage that testing could avert by changing the decision or design. Compare its probability-weighted value with the cost of testing. | Information that leaves the response unchanged offers little decision value. (P. 279.) |
+
+### Value an actual choice — §§10-3, 23-1–23-6, 26-3
+
+A decision tree distinguishes chance events from choices. Work back from the last decision, retaining the best available action conditional on what will be known then. At a chance branch, allow for the probability of reaching each outcome. Avoid valuing the same flexibility twice when the forecast already includes contingent action. (Figure 10.3, pp. 289–291, §23-3 note 6.)
+
+- **Delay.** Compare investing now with keeping the right to invest later. Waiting can prevent a bad commitment if uncertainty will resolve. The cash flows forfeited in the meantime can justify immediate action even under considerable uncertainty. (§23-3.)
+- **Expand or stage.** A pilot can create the opportunity to scale after evidence arrives. The next expenditure remains a choice. Count the extra cost of reserving capacity and the future investment needed to use it. (§§10-3, 23-1–23-2.)
+- **Abandon or pause.** Compare continuation with the value recoverable on exit. Fixed costs to stop and restart can produce different switching thresholds. Between them, continuing an operating asset and keeping an idle asset idle can both be rational. (§23-4, Figure 23.5, p. 677.)
+- **Switch or cancel.** Flexible production permits a change of inputs or outputs. A cancellable lease lets the lessee retain a favorable rate or leave when alternatives improve. The price premium compensates the party taking the other side of that right. (§§23-5, 26-3.)
+- **Valuation limit.** Option pricing starts with the underlying asset. A traded replicating portfolio can discipline a financial option price. Where the underlying real asset cannot be traded, the arbitrage argument weakens. Applying market-based methods requires assumptions about access to comparable risks. (Ch. 22, §23-6.)
+
+### Distinguish financing effects from the underlying investment — chapters 15–20
+
+In the Modigliani–Miller perfect-market benchmark, changing leverage redistributes risk. Cheaper borrowing raises the required return on the riskier residual equity. Similarly, increasing the dividend while fixing investment and debt policy requires replacement capital and transfers value to new shareholders. (Chs. 15–16.)
+
+When deductible corporate interest creates usable tax savings, the after-tax debt cost in the standard formula is `rD × (1 − Tc)`. **WACC** equals that cost times D/V plus the equity cost times E/V, with market values D and E, V = D + E and marginal corporate rate Tc. The firm's rate fits projects with its business risk and target financing mix. **Adjusted present value** instead adds the present value of financing effects, including shields and issue costs, to an all-equity base case. A shield already captured in WACC must stay out of the cash flows. (§§18-1, 18-4.)
+
+The **trade-off theory** balances tax advantages against financial distress. The **pecking order** starts from information asymmetry. Internal funds come first, then safer external claims before equity. Observed leverage can reflect past funding needs even without a target ratio. **Financial slack** preserves access to promising investments when external funding is costly. Excess discretionary cash can also encourage managers to overinvest. Ownership and control can diverge. The case for broader stakeholder objectives depends on which assumptions behind shareholder-value maximization fail. (§§17-3–17-4, 19-1, 20-2–20-3.)
+
+### Test access to cash when it matters — §§25-3, 27-1–27-2, 29-5, 30-1–30-3
+
+Start with the cumulative funding requirement, including seasonal peaks. Trace the gap period by period. Track opening cash and outstanding debt, actual collections and payments, proceeds from liquidating assets, interest and lost earnings, amounts drawn, maturities, repayments and closing availability. A favorable year-end balance can conceal a midyear funding problem. Recompute for slower collections or lower sales. Test whether moving the outlay or matching debt maturity to the need changes the peak. (Figure 30.1, Tables 30.5–30.6, pp. 866–868.)
+
+Reserve borrowing power can escape simple cash ratios. Distinguish a committed facility from a future application. Include the borrowing limit, duration, fees on unused capacity, interest on drawn funds, and the payment or refinancing required at maturity. A discount loan's effective rate uses proceeds actually received. Renegotiation depends in part on continued creditworthiness. (§§25-3, 29-5.)
+
+Risk reduction is most valuable when a cash shortfall would cause distress or force a valuable commitment to be abandoned. Stabilizing receipts can be counterproductive if funding needs already rise and fall with those receipts. An insurer can spread independent losses, advise on prevention and assess claims. Common shocks resist pooling. Administration, selection, monitoring and weakened precautions can raise the premium above expected loss. (§§27-1–27-2.)
 
 ## Worked Example
-**Graduate-degree financing.**  
-Tuition $60 k due now; low-cost student loan at 5.5 % (non-deductible); after-tax liquid return opportunity ~4.5 % (conservative short-term) or ~6 % (balanced portfolio).  
-NPV of “borrow and keep cash invested” ≈ present value of interest differential. At a modest negative financial spread the loan still dominates if it preserves a second near-term goal (liquidity real option). Recompute with the actual tax rate, the true expected portfolio return, and a stress scenario (loss of income). The ranking is the input to the Anderson liquidity gate and the Leimberg foundation gate; it is not the final recommendation by itself.
+
+**Otobai's machine pretest.** A project has an estimated NPV of ¥2.02 billion. A machine problem has a one-in-ten chance of reducing value by ¥2.50 billion, enough to leave NPV at −¥0.48 billion. A ¥0.10 billion pretest would let the firm resolve and correct the problem. The expected loss avoided is ¥0.25 billion, leaving ¥0.15 billion net of the test. This result depends on being able to avert the damage once detected. (§10-1, p. 279.)
 
 ## Decision Rules & Judgment
-- Always express competing personal-finance options as after-tax cash-flow streams and rank by NPV at a risk-appropriate opportunity cost of capital.
-- After-tax cost of debt = r_D (1 − T_c); never compare pre-tax returns with after-tax debt costs.
-- Positive NPV is necessary but not sufficient — it is utility-blind and liquidity-blind; hand the ranking to Anderson (liquidity/leverage limits) and Perkins (age-varying utility).
-- Real-option value of cash and credit lines rises with uncertainty; a thin positive NPV that destroys optionality is often the wrong choice.
-- Diversifiable risk should not raise the household discount rate; concentration risk should.
-- When debt capacity or risk changes, recompute WACC / opportunity cost; do not use a stale blended rate.
+
+- Put the consequences of possible failure into the expected cash flows. Use the cost of capital to price the relevant systematic exposure. (§9-3.)
+- When assumptions move together, test a coherent scenario before interpreting the sensitivity ranking. (§10-1.)
+- Compare the cost of preserving an option with the actions it actually permits after new information arrives. (§§10-3, 23-3–23-6.)
+- A plan that closes one period's gap by shifting payments forward has to fund those payments and their associated costs in the next period. (§30-3.)
 
 ## Key Takeaways
-1. NPV at the opportunity cost of capital is the neutral ranking engine for every cash-vs-borrow-vs-invest decision.
-2. After-tax cost of debt is the correct comparison rate for payoff-vs-invest choices.
-3. Only non-diversifiable risk is priced; size leverage so that stress scenarios remain survivable.
-4. Tax shields are real value; ignore them only when they are legally unavailable.
-5. Liquidity and flexibility are real options whose value is invisible to a myopic interest-rate comparison.
-6. Capital-structure theory (trade-off, pecking order) maps directly onto household debt taxonomy and sequencing.
-7. Never let a pure positive-NPV answer end the analysis before liquidity and life-stage utility checks.
+
+1. A financing quote alone cannot establish the value of the proposed use of funds.
+2. Market pricing, the probability of loss and the ability to withstand a shortfall are distinct tests.
+3. Optionality depends on timing, exercise costs and continued access to resources.

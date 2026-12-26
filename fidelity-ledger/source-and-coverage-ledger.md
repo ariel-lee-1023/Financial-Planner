@@ -1,3 +1,39 @@
+# Household risk, uncertainty and implementation · 2026-12-26
+
+## Scope and provenance
+
+Nine sources feed the existing descriptive modules and the separate synthesis. Three new books supply economic risk bearing, insurance incentives and forecast calibration. Two existing references were rebuilt from the original sources. The September review of two accumulation sources is preserved below. Anderson and Perkins were retained as existing material without a new source pass.
+
+See the [manifest](source-manifest.json), [source and exception audit](coverage-audit.md), [reading ledger](reading-ledger.json), [reading report](reading-report.json) and [evaluation](evaluation.md). All five editions examined are in English. The core, new references and revisions retain English and the existing response-language rule. Each affected module was reviewed for attributable direct statements, source terms, actual conditions, counterexamples and unsupported extrapolation. The combined workflow and illustrative household comparisons belong to the planner. They claim no author endorsement.
+
+## Decision coverage
+
+| Source units | Change in reasoning | Deliberate boundary |
+|---|---|---|
+| Leimberg 1–9 | Financial control loop, scope, incentives, stakeholder interviews, lifestyle and transitions | No current professional-code or immigration determination |
+| 10–17 | Overlapping tuition and retirement, care, settlement cash, contingent debts, reserve units and actual-horizon financing | No blanket reserve or leverage target |
+| 18–25 | Dated payments, unequal horizons, intermediation, authority, ownership and settlement design | No cycle timing, automatic entity shield or instrument drafting |
+| 26 | Measure, control, retain or transfer each exposure. Test recovery, sublimits, life cover and actual payment layers | No product sale or ranking |
+| 27, 30 | Recognition timing, use of relief and charitable cash streams | No tax-return preparation or unverified deductions |
+| 28 | Goal-linked asset classes, return measures, shared risk, policy comparison and costs | No security selection or transfer of historical probabilities |
+| 29 | Claim evidence, medical bills, lost income and care with different eligibility periods | No inferred entitlement |
+| 31, Appendix I | Executor, agent, trustee, protector, advisers, conflicts, validity and funding | No automatic authority from a title |
+| Seven cases | Financial conflicts in all seven, with independent Wilson and Williams arithmetic | No answer bank, unstated timing or silent reconciliation |
+| Sowell 12–14 | Risk bearing across time, pooled loss, incentives and self-insurance | A pool-level mechanism leaves the individual's ability to retain loss open |
+| Rasmusen 7–9 | Participation, hidden action versus hidden type, separation and equilibrium failure | A large claim cannot identify conduct or enrollment selection |
+| Tetlock & Gardner 3–8, 11–12, appendix | Base rate, updates, calibration versus resolution, surprises, asymmetric loss | No invented probability or inference from one forecast |
+| Brealey et al., selected sections of 2, 7, 9–10, 17–18, 23, 27, 30 and related valuation material | Distinguish joint shocks, diversification, risk-sensitive NPV, peak need and options to act after learning | No default corporate hurdle rate, option price for a nontraded asset or personal security recommendation |
+
+## Loading
+
+The core keeps timed household commitments ahead of optimization. Its routes point to [planning](../references/financial-planning-process.md), [risk bearing](../references/basic-economics.md), [information and contracts](../references/games-and-information.md), [forecasting](../references/superforecasting.md) and [valuation](../references/corporate-finance.md) only where needed. Use [synthesis](../references/synthesis-and-examples.md) for disagreement, timing and applications. Existing roles and file paths remain intact.
+
+The core costs about 4,190 estimated tokens before metadata and 4,359 as loaded. The planning module uses 8,270 tokens including 7,939 of body text and tables. Its 7,500–8,500 allocation prioritizes the four focus chapters, seven cases and reusable questions across the rest of the text. The synthesis uses 4,489 including 4,281 of body text, within a 4,000–5,000 allocation for examples and cross-source judgments. The audit records the smaller allocations for the four other revised or new sources. A single forecasting question needs about 6,391 tokens with the core. A planning case requiring both the textbook and the synthesis needs about 17,118. These estimates assume whole-file loading and exclude the user task and host instructions.
+
+---
+
+> Historical record from 2026-09-27. The counts and assessment below describe that revision.
+
 # Stage-aware accumulation fold-in — 2026-09-27
 
 ## Purpose and architecture

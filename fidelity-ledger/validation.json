@@ -5,12 +5,13 @@
       "no references/reference-*.md files — a library needs at least one book"
     ],
     "warnings": [
-      "CHANGELOG.md — unexpected file at the skill root; the contract is SKILL.md plus a references/ directory",
-      "NOTICE.md — unexpected file at the skill root; the contract is SKILL.md plus a references/ directory",
+      "references/basic-economics.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
       "references/corporate-finance.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
       "references/die-with-zero.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
       "references/financial-planning-process.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+      "references/games-and-information.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
       "references/just-keep-buying.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
+      "references/superforecasting.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
       "references/synthesis-and-examples.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
       "references/value-of-debt.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
       "references/wealth-ladder.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md"
@@ -26,63 +27,104 @@
           "Copyright (c) 2026 Ariel Lee"
         ]
       },
-      "master_body_tokens": 3258,
-      "master_budget": 4000,
-      "master_capabilities": 8,
+      "master_body_tokens": 4190,
+      "master_budget": 4700,
+      "master_capabilities": 10,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
       "books": 0
     }
   },
   "architecture_exception": {
     "reason": "Existing destination uses descriptive module filenames and a separate synthesis module; preserve its architecture per fold-in instructions.",
     "handled_error": "no references/reference-*.md files — a library needs at least one book",
-    "replacement": "Validate all seven actual routing targets and six source references explicitly using the unmodified validator methods."
+    "replacement": "Validate all ten actual routing targets and nine source references explicitly using the unmodified validator methods."
   },
   "native_layout": {
     "errors": [],
-    "warnings": [
-      "corporate-finance.md has no `**Sections**: N` in its header line, so its Step 7 budget cannot be computed — only the 14,000 cap could be checked",
-      "financial-planning-process.md has no `**Sections**: N` in its header line, so its Step 7 budget cannot be computed — only the 14,000 cap could be checked"
-    ],
+    "warnings": [],
     "facts": {
-      "master_body_tokens": 3258,
-      "master_budget": 4450,
-      "master_capabilities": 8,
+      "master_body_tokens": 4190,
+      "master_budget": 5375,
+      "master_capabilities": 10,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
       "references": {
-        "corporate-finance.md": {
-          "tokens": 1825,
+        "basic-economics.md": {
+          "tokens": 1507,
+          "guideline": 14000,
           "cap": 14000,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "text",
-          "sections": null,
-          "budget": null
+          "sections": 26,
+          "budget": 10949
+        },
+        "corporate-finance.md": {
+          "tokens": 2846,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 34,
+          "budget": 12046
         },
         "die-with-zero.md": {
           "tokens": 2435,
+          "guideline": 14000,
           "cap": 14000,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "text",
           "sections": 9,
           "budget": 7800
         },
         "financial-planning-process.md": {
-          "tokens": 1886,
+          "tokens": 8270,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 31,
+          "budget": 15882
+        },
+        "games-and-information.md": {
+          "tokens": 1876,
+          "guideline": 14000,
           "cap": 14000,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "text",
-          "sections": null,
-          "budget": null
+          "sections": 3,
+          "budget": 5898
         },
         "just-keep-buying.md": {
           "tokens": 6289,
+          "guideline": 8500,
           "cap": 8500,
+          "budget_kind": "advisory",
           "depth": "reference",
           "type": "text",
           "sections": 21,
           "budget": 6058
         },
+        "superforecasting.md": {
+          "tokens": 2032,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 12,
+          "budget": 8496
+        },
         "value-of-debt.md": {
           "tokens": 2321,
+          "guideline": 19500,
           "cap": 19500,
+          "budget_kind": "advisory",
           "depth": "study",
           "type": "technical",
           "sections": 7,
@@ -90,14 +132,16 @@
         },
         "wealth-ladder.md": {
           "tokens": 4284,
+          "guideline": 11000,
           "cap": 11000,
+          "budget_kind": "advisory",
           "depth": "reference",
           "type": "technical",
           "sections": 13,
           "budget": 6851
         }
       },
-      "synthesis_tokens": 3259
+      "synthesis_tokens": 4489
     }
   },
   "injection_scans": {
@@ -114,14 +158,17 @@
   "relative_links": "pass",
   "behavioral_acceptance": "unrun",
   "runtime_sha256": {
-    "SKILL.md": "4b031bf9fbd8e5f3167ae52f1c0e245db58efafccb4e0ad1764719f047bb9318",
-    "references/corporate-finance.md": "e4d8388b71b9852c4bf72b6d37df8c1d1cbf2f5a7c63ef1652488b37510f92ad",
+    "SKILL.md": "77ffb1c86d1f8f0660233fc825d7490ca69c38748aaefa0364ecef61764be37a",
+    "references/basic-economics.md": "0394e3e3cca4707f4c7aa8768da7885205dac8b4c0f792f405e2e94afff3b6b8",
+    "references/corporate-finance.md": "55545baf4b3650b58561b8f652c1d64726bfedd4c4d999e06723bd310863fdac",
     "references/die-with-zero.md": "6b78a1be97d704e7bfb4e904d36a7f96f0624b740b991885ca408fb5ba92a9a7",
-    "references/financial-planning-process.md": "1f0ffa1236f4972de814566a48f5936e8dfa9c0051ad204c1f796a63a8314f39",
+    "references/financial-planning-process.md": "fa087404acbccc78396f4d05df05526f59cbc5de0681b1037c95f505bac3a6a2",
+    "references/games-and-information.md": "66b0ec921ba504c4f7adf5f536daf002199168f3640476270fe136de6c7c1c95",
     "references/just-keep-buying.md": "94c04dbe1963d0e4b5546a0a800887d8bfc5c0a5b51e87b97017edef2d469fc3",
-    "references/synthesis-and-examples.md": "6a5dbf14934ff0ba7f8390b8bc76fc8ca09135f1735f680424dfa6154c522b1f",
+    "references/superforecasting.md": "b4be73ccbf31d98b417ba9453e2b0f2b3c29317e631e5f0beb6fd554bf60ee66",
+    "references/synthesis-and-examples.md": "80fe3f869739cf7ca9653ff524d5c7f5174cf0c070439076048fc928812a482e",
     "references/value-of-debt.md": "90c36cc17057d98e48bd2f2499625c10c4927869a1c87ff0afb75b6c53136ab4",
     "references/wealth-ladder.md": "56b9945c64e6122ebd8bfa136eb9d579f7b9bfe3b772fef75e07e5d24fd4cda5"
   },
-  "validator_sha256": "c1a660f10d319ec6e8275e77adfa067d46536c569d43d9dc115a3f4eb33b8fab"
+  "validator_sha256": "a04303addb84d98491b9e09f10b69560de1160d8a9174054ad74ca8d24e4a022"
 }

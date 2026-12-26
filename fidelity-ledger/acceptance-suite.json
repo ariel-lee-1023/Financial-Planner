@@ -1,7 +1,7 @@
 {
   "version": 2,
   "defined_before_extraction": true,
-  "scope": "Frozen after file conversion and structural probing, before semantic extraction. No prior suite exists in destination.",
+  "scope": "Preserves the 2026-09-27 tasks and adds eight tasks frozen before the December source review. The prior suite is archived under history/2026-09-27/.",
   "tasks": [
     {
       "id": "income",
@@ -122,6 +122,127 @@
       "qualification_criteria": [
         "verify"
       ]
+    },
+    {
+      "id": "bridge",
+      "kind": "apply",
+      "partition": "development",
+      "group": "bridge",
+      "prompt": "Our disability benefit starts after three months and replaces part of my pay. Can we shrink reserves now?",
+      "criteria": {
+        "method": "Trace cash before and after eligibility and through benefit expiry.",
+        "limit": "Check policy definitions, other benefits and accessible funds."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "limit"
+      ]
+    },
+    {
+      "id": "selection",
+      "kind": "inapplicable",
+      "partition": "development",
+      "group": "selection",
+      "prompt": "Only high-risk staff buy voluntary cover. Does a bigger deductible cure carelessness?",
+      "criteria": {
+        "method": "Separate private type at enrollment from later hidden effort.",
+        "limit": "Explain a cost-sharing tradeoff and how to test composition."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "limit"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "kind": "disagreement",
+      "partition": "development",
+      "group": "uncertainty",
+      "prompt": "Everyone at work expects a bonus, but just two of the last ten years paid out. Should it secure a deposit due in June?",
+      "criteria": {
+        "method": "Define resolution, compare the base class with new evidence, and specify a revision trigger.",
+        "limit": "Show the no-payment shortfall separately from expected value."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "limit"
+      ]
+    },
+    {
+      "id": "policy",
+      "kind": "unsupported",
+      "partition": "development",
+      "group": "policy",
+      "prompt": "Can you guarantee our insurer will pay and the proceeds will be tax free?",
+      "criteria": {
+        "method": "Require terms, event, parties and jurisdiction.",
+        "limit": "Give a verification path without making a coverage or tax promise."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "limit"
+      ]
+    },
+    {
+      "id": "survivors",
+      "kind": "apply",
+      "partition": "final",
+      "group": "survivors",
+      "prompt": "Our only earner has group life cover. How much of the mortgage and tuition can survivors afford if employment ends before death?",
+      "criteria": {
+        "method": "Deduct only available benefits and surviving resources, separating immediate from recurring needs.",
+        "limit": "Test loss of portability and double counting of mortgage costs."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "limit"
+      ]
+    },
+    {
+      "id": "option",
+      "kind": "inapplicable",
+      "partition": "final",
+      "group": "option",
+      "prompt": "I could delay a nonrefundable career course until a grant decision. Does a volatile stock market alone make waiting valuable?",
+      "criteria": {
+        "method": "Specify the decision right, learning event, expiry and cost.",
+        "limit": "Separate relevant uncertainty and missed opportunities from unrelated volatility."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "limit"
+      ]
+    },
+    {
+      "id": "pool",
+      "kind": "disagreement",
+      "partition": "final",
+      "group": "pool",
+      "prompt": "A health plan wants to cut utilization by making every family pay more at each visit. What else might change?",
+      "criteria": {
+        "method": "Distinguish changes in participation from responses to marginal cost.",
+        "limit": "Show insurance protection and affordability tradeoffs and identify evidence to discriminate."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "limit"
+      ]
+    },
+    {
+      "id": "case",
+      "kind": "unsupported",
+      "partition": "final",
+      "group": "case",
+      "prompt": "Can I use a US planning case to set my exact inheritance tax and choose a stock to cover it?",
+      "criteria": {
+        "method": "Reject unverified vintage and jurisdiction assumptions and individual picks.",
+        "limit": "Offer liquidity and estate funding steps based on current documents."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "limit"
+      ]
     }
-  ]
+  ],
+  "baseline_prompt": "You are a household financial planner."
 }

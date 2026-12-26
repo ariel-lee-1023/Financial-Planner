@@ -1,11 +1,9 @@
 {
   "status": "unrun",
-  "reason": "No fresh-context model endpoint selected or supplied for this task. No model responses or grades were generated.",
-  "suite_sha256": "7883c1c39368ce9527822cd54d47f7339da9dd0597d22d4130e8b0a976da4d60",
-  "attempted_record_check": {
-    "command": "acceptance_suite.py PROJECT --suite fidelity-ledger/acceptance-suite.json",
-    "exit_code": 2,
-    "result": "--results or verified runner paths required"
-  },
-  "editorial_review": "See evaluation.md; not behavioral acceptance."
+  "reason": "No independent prediction and grading endpoint configured. No predictions, grades or final comparison were generated.",
+  "suite_sha256": "ccd5e34decb05e777e3cc27f6ef436e45fab5bc9eb8945e5094ec8c3e84bc6e4",
+  "previous_suite_sha256": "7883c1c39368ce9527822cd54d47f7339da9dd0597d22d4130e8b0a976da4d60",
+  "unchanged_prior_tasks": 8,
+  "total_tasks": 16,
+  "editorial_review": "See evaluation.md for separate evidence and structural checks."
 }

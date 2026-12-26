@@ -5,7 +5,14 @@ All notable changes to this skill are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased] — Stage-aware accumulation (2026-09-27)
+## [Unreleased] — Risk, insurance and financial uncertainty (2026-12-26)
+
+- Added Sowell, Rasmusen and Tetlock & Gardner to the household decision routes. Separated selection, incentives and the ability to bear the retained loss.
+- Rebuilt the planning reference from the 12th edition across 31 chapters and seven cases. Distinguished the planning loop, historical practice steps, portfolio process and different reserve denominators.
+- Extended corporate finance to joint shocks, diversification, real options and financing flexibility. Added worked checks on dated forecasts and textbook cash flows.
+- Preserved the portfolio-level mandate and the exclusion of individual security selection. Updated the evidence records, checks and task routes.
+
+## Earlier unreleased work — Stage-aware accumulation (2026-09-27)
 
 - Added The Wealth Ladder as strategic routing and Just Keep Buying as the empirical operating layer, preserving the existing module architecture and individual-security exclusion.
 - Integrated household foundation → wealth-stage diagnosis → dominant lever → saving/investing/financing → liquidity/downside stress → life-stage utility.

@@ -14,5 +14,53 @@
     "unresolved": [],
     "coverage_fraction": 0.3005008347245409,
     "budget_alert": true
+  },
+  "sowell": {
+    "unique_lines": 357,
+    "repeated_lines": 29,
+    "input_tokens": 14730,
+    "unresolved": [],
+    "coverage_fraction": 0.047265987025023166,
+    "budget_alert": true
+  },
+  "tetlock": {
+    "unique_lines": 354,
+    "repeated_lines": 0,
+    "input_tokens": 15873,
+    "unresolved": [],
+    "coverage_fraction": 0.09770908087220535,
+    "budget_alert": true
+  },
+  "rasmusen": {
+    "unique_lines": 231,
+    "repeated_lines": 0,
+    "input_tokens": 2000,
+    "unresolved": [],
+    "coverage_fraction": 0.0009659128922191744,
+    "budget_alert": false
+  },
+  "brealey": {
+    "unique_lines": 437,
+    "repeated_lines": 0,
+    "input_tokens": 21297,
+    "unresolved": [],
+    "coverage_fraction": 0.01399295549151457,
+    "budget_alert": true
+  },
+  "rasmusen-layout": {
+    "unique_lines": 646,
+    "repeated_lines": 0,
+    "input_tokens": 9857,
+    "unresolved": [],
+    "coverage_fraction": 0.1709899417681313,
+    "budget_alert": true
+  },
+  "leimberg": {
+    "unique_lines": 668,
+    "repeated_lines": 348,
+    "input_tokens": 555631,
+    "unresolved": [],
+    "coverage_fraction": 1.0,
+    "budget_alert": true
   }
 }

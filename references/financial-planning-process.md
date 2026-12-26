@@ -1,71 +1,158 @@
-# The Tools & Techniques of Financial Planning — Leimberg, Jackson & Satinsky (12th ed.)
-**Format**: PDF (front matter + structure) | **Pages**: ~600+ | **Sections**: process, tax, risk, insurance, legal, special needs | **Depth**: study (process core)
+# The Tools & Techniques of Financial Planning — Stephan R. Leimberg, Michael S. Jackson & Martin J. Satinsky
+
+**Format**: PDF scan | **Pages**: 668 PDF leaves | **Sections**: 31 chapters, seven cases and appendices | **Depth**: study
+**Source**: The National Underwriter Company, 12th edition, 2017, ISBN 978-1-945424-42-7. Locators use printed pages. US laws, plan designs, professional rules, fees and data reflect the source period. Their present applicability requires separate verification.
 
 ## Mental Model (read first)
-Financial planning is **cash-flow planning**: the right amount of cash, at the right time, in the right place. Everything else — investments, insurance, tax, estate, debt — exists to serve timed cash-flow goals. The discipline is process-first and foundation-first: understand the client, lock the base (liquidity + catastrophic-risk cover), then optimize. Suitability of products is judged against the client’s goals and behavioral profile, not against abstract product features.
+
+Financial planning is cash-flow planning. Link each goal to a date, amount, priority and source of funds. The loss of earnings, a premature death or the wrong disposition of property can interrupt that chain even when net worth looks adequate. Establish the facts, compare feasible means and review the result against the original objective. (Chs. 1–2, pp. 1–15, Figs. 1.1–2.1)
 
 ## Frameworks & Structure
 
-### Cash-flow planning as the definition of the profession
-- **Core idea**: “In the purest sense, financial planning is, quite simply, cash flow planning. It is planning to have available the amount of cash needed at the time it is needed.”
-- Multi-goal problems (education + house + retirement + business) are therefore **timing problems**, not merely allocation problems.
-- **Anti-pattern** — product-first recommendations that ignore when cash must actually be available.
+### Chapters 1–3 · Where the plan can fail (1–46)
 
-### The seven-step financial planning process
-1. **Understand** the client’s personal and financial circumstances (quantitative and qualitative, including values and behavioral tendencies).
-2. **Identify and select goals** — with explicit timelines, priorities, and firmness/probability.
-3. **Analyze** the current course of action and potential alternatives.
-4. **Develop** the recommendation(s).
-5. **Present** the recommendation(s) in a way the client can act on.
-6. **Implement** the recommendation(s).
-7. **Monitor** progress and **update** as circumstances and laws change.
+**L-I-V-E-S** has three I's. Look for lack of liquidity, inadequate resources, inflation, improper disposition, loss of value, excessive taxes and special needs. An asset can hold its value yet reach the wrong person or arrive too late. Model normal life, death, disability and retirement separately. Include possible parental support and uncertainty over when an inheritance might arrive. (1–5)
 
-For an AI or one-shot interaction, use circumstances already supplied and ask only for decision-changing gaps. Scale the seven steps to the task; a narrow question does not require a full intake. Implementation means proposed next steps unless action is separately authorized. Review means triggers the user can revisit, not a promise of background monitoring.
+**Run the feedback loop.** Establish the relationship and responsibilities. Analyze the household, income, outgo, financial position and risk attitudes. Set objectives in money and time, with priorities. Project the budget and future position under alternative means. Assign actions and control execution. Measure progress. Stay the course until the next review if on track. A miss sends the planner back through objectives and background facts. When a goal is met, reconsider where to direct its contributions. The separate professional sequence in this edition groups the work into engagement, gathering data and goals, analysis, developing and presenting recommendations, implementation and monitoring. Agree who will monitor and when. Missing evidence may require a narrower engagement or withholding a recommendation. (Fig. 2.1, 12 and pp. 16–29, 64)
 
-### Hierarchy of financial needs and risks (foundation first)
-- **Maslow-style ordering**: prioritize essential cash flow and resilience when they are at risk. Compare feasible sequences rather than treating every unmet reserve target as a reason to stop analysis.
-- **Emergency reserve**: **3–6 months of essential expenses** is a starting rule of thumb. Adapt it to income volatility, dependants, access to funds, and committed expenses; reaching the range alone does not establish resilience.
-- **Catastrophic-risk insurance principle**: insure any loss large enough to place other wealth-accumulation objectives in jeopardy (disability, premature death of an earner, liability, major health). You do not optimize a portfolio or a leverage strategy while a single uninsured event can destroy it.
-- **Higher-layer choices**: test accumulation, leverage, tax-aware investing, and discretionary spending against foundation needs. Refinancing, insurance, reserve building, and costly-debt repayment may need to be compared together.
-- **Anti-pattern** — “optimizing” asset allocation or debt structure while the client has no liquid reserve or is one disability away from ruin.
+**R-B-R diversification** weighs after-tax return, balance between liquidity and marketability, and tolerable risk. Quoted prices alone cannot ensure proceeds at short notice. Compute the required return given present capital, future saving, withdrawals and timing. Reopen those inputs if the required risk exceeds capacity. In Fig. 3.3 even smooth 6% growth on $1 million fails to sustain $100,000 annual spending rising 3% by year 13. Favorable leverage in Fig. 3.7 depends on the spread after tax, ability to service debt and alternative uses of funds. Check whether the deduction is available. (31–46)
 
-### Client relationship and behavioral overlay
-- Client-oriented materials emphasize the planner–client relationship and the suitability of products relative to goals and behavioral characteristics.
-- Techniques for assessing individual financial goals *and* behavioral traits (present bias, loss aversion, mental accounting) so recommendations are implementable, not merely theoretically optimal.
-- Special-needs and special-circumstance planning: aging, disability, elder care, non-traditional relationships — each alters cash-flow timing and risk hierarchy.
+### Chapters 4–9 · Who is deciding and what changed? (47–112)
 
-### Wills, trusts, and fiduciaries (12th-edition additions)
-- Basics of wills and trusts for non-lawyer planners: how the instruments are designed and put into practice, not how to draft them.
-- Selecting the right fiduciaries (attorneys, trustees, accountants, other professionals) who form the client’s planning team.
-- These tools are downstream of the cash-flow plan; they implement timed transfers and protection once the foundation and goals are clear.
+- **Mandate and incentives (4–5, 47–77).** Establish client, authority, services, term, exit, costs and conflicts. Trace fees, commissions, referrals and affiliate benefits even when the consultation is free. Identify who advises, executes, holds assets and can move money. Check who enforces each professional or legal duty. Registration, a credential and disciplinary history answer different questions.
+- **Interview and lifestyle (6–7, 79–90).** Ask each person what a goal protects and what would be sacrificed. A standard intake can reflect the planner's specialty. Check the account with the people involved. Risk tolerance can differ across borrowing, investment and liability. Distinguish absolute spending from its share of available resources. Price a bequest separately, including whether spending and principal must each keep pace with inflation.
+- **Transitions (8, 91–96).** Before divorce settlement, run two budgets and extend them beyond temporary support. Equal face amounts in cash and a retirement account can yield unequal spending power. At a job change compare whole benefit packages, relocation costs, deadlines and the risk of involuntary departure if the offer is declined.
+- **Cross-border obligations (9, 97–112).** Budget support, travel, education and business commitments abroad. Record citizenship, residence, work, title, signing powers and family location separately. Income, account reporting and succession may engage different jurisdictions. Confirm meaning, confidentiality and authorization with a competent interpreter where needed.
 
-### Tax, risk management, and insurance planning
-- Income-tax planning, risk management, and insurance are integrated into the same process rather than treated as isolated product silos.
-- Updated tax rates and strategies for major purchases, education funding, and retirement — always evaluated against the cash-flow timeline.
-- Long-term care, healthcare reform impacts, and other exogenous policy risks that can invalidate an otherwise sound cash-flow plan.
+### Chapters 10–14 · Goal funding and protection (113–222)
 
-### Alignment with CFP Board Principal Topics and ethics
-- Content is intentionally mapped to the CFP Board’s Principal Topics and ethical requirements so that process discipline and suitability obligations are not optional add-ons.
+- **Education (10, 113–151).** Price each child's share of tuition, housing, travel and extras by year, including cost growth after enrollment. Discount each payment at a plausible after-tax return, subtract dedicated assets once and solve for deposits on their actual dates. Test the cash balance through overlapping withdrawals. Aid eligibility can change with ownership. Separate grants, wages when earned, and borrowing net of fees. Allocate expenses across tax benefits without using the same dollar twice.
+- **Retirement (11, 153–182).** Verify accrued versus vested and projected benefits, commencement dates, offsets and indexing. Compare retiring earlier and later. Fund a survivor floor through the second death and the incremental cost of two people until the first. Test both orders of death and what each payment becomes. Do not count the same account as capital and as a separate income stream. Separate one-off outlays and a pension fixed in dollars from costs that keep rising.
+- **Special needs (12, 183–188).** Convert daily, monthly and hourly care prices into costs at actual levels of use. Project beyond the current caregiver's ability to provide care. Check replacements, access to benefits after gifts, treatment instructions and who can make medical and financial decisions.
+- **Estate (13, 189–210).** Map each asset through title, beneficiary contract, funded trust, will or intestacy. Distinguish probate administration from possible tax inclusion. Compare settlement costs, debts, taxes and cash gifts with what the representative can reach. Verify funding of a business buyout and the value left if the operator dies.
+- **Budget (14, 211–221).** Compare actual and intended cash flow month by month under low and higher earnings. In Figs. 14.3–4 a lost $15,000 bonus reduces tax by $4,700, turning a $5,800 surplus into a $4,500 deficit. Keep operating cash, committed purchases and emergency reserves separate. The text gives at least three months of disposable income in ch. 2 (13–14) and three to six months of income here. Adjust for earner stability, household size, protection gaps and resources that will still be available in distress.
+
+### Chapters 15–17 · Convert the balance sheet into a borrowing test (223–284)
+
+- **Statements (15, 223–232).** Reconcile dated net worth, period cash and taxable income. Separate sale proceeds from gain, principal from depreciation and business distributions from allocated income. Show proportional ownership, guarantees, valuation assumptions and embedded tax costs. Fig. 15.3 uses four to eight months of **expenses** for liquidity. A change of denominator alone can change the result.
+- **Credit (16, 233–251).** Identify capacity, character and collateral. If both housing and total-payment limits apply, take the lower of the housing ceiling and the total ceiling less other payments. Include taxes, insurance and dues before solving for the loan payment. Check actual spendable cash separately. Consolidation can put the home behind previously unsecured bills. Distinguish report errors, accurate arrears and fraud.
+- **Financing (17, 253–284).** Separate amortization, maturity, reset and recast. A payment cap can defer interest into the balance. Test the end of a draw period or subsidy without refinancing. Compare loans over the expected holding period, including closing cash, payments, payoff balances and dated incremental tax effects. For reverse borrowing distinguish line growth from advances and accrued debt. Test an early move for care, survivor occupancy and residual equity.
+
+### Chapters 18–25 · Check the economics, control and timing (285–406)
+
+- **Economic context (18, 285–311).** Check duration, depth and diffusion of an apparent downturn. A decline driven by one component can differ from a broad contraction. Test the household's own cost basket.
+- **Time value (19, 313–332 and Appendices A–F).** Match periods and first payment. At a common valuation date, moving each level payment one period earlier multiplies the ordinary annuity value by one plus the period rate. Price uneven payments separately. Compare after-tax net present values over matched horizons with feasible reinvestment. Alternating cash-flow signs can yield multiple internal rates of return.
+- **Intermediaries (20, 333–353).** Identify the institution behind a name, asset owned, method of redemption, fees and any protection. The authors defend life insurance as an investment in a payment contingent on death. Contrast the capital available on early death with saving for a fixed date and annuity income contingent on survival. Check surrender, refund and guarantee terms before comparing states. (Fig. 20.3)
+- **Businesses and title (21–22, 355–366).** Check personal guarantees and dependence on the owner's labor even with a separate entity. Taxable income may arrive without a distribution. Trace current use, transfer powers, survivorship and remainder separately. Test retained powers even where a trust is irrevocable.
+- **Responsibility (23, 367–382).** Verify actual authority, conditions for performance and remedies before counting a promised receipt. A bond against dishonesty, insurance for enrollment errors and liability for discretionary decisions can cover different losses.
+- **Settlements (24, 383–388).** First price arrears, immediate costs and future needs. Compare a lump sum, periodic payments and a combination after tax. A fixed term can end early relative to need. Life-only payments can leave survivors uncovered. A later sale can involve approval and a steep discount.
+- **Wills and trusts (25, 389–406).** Verify actual transfers into the trust. Direct insurance and retirement proceeds can bypass intended management for a beneficiary. Distinguish assigning powers in the instrument from hiring help. Check who directs, monitors and can override a decision, particularly for a concentrated family business.
+
+### Chapter 26 · From loss exposure to an insurance decision (pp. 407–422)
+
+**Identify, measure, choose, implement and monitor.** A pure risk has a loss side without a corresponding gain opportunity. Speculative exposure can produce gain or loss. For the former, identify the object at risk and the peril separately. Include physical damage and associated loss of use or income, liability to others, obligations assumed by contract, and the loss of a person's services or earnings. Estimate the resources needed after the event and the loss the household can carry. A low-frequency event can still destroy the plan. Rank exposures as severe, important or optional by their consequences. (407–409)
+
+| Response | Decision test and residual exposure |
+|---|---|
+| Avoid or control | What activity must stop, or what prevention could reduce frequency or severity? Consider what is lost by avoiding it. |
+| Retain | Can accessible reserves meet the full retained amount without a forced sale or ill-timed debt? Identify unavoidable exclusions alongside deliberate deductibles. |
+| Transfer by contract | Identify who owes reimbursement under an indemnity or lease. Reallocating the bill leaves the physical danger in place. |
+| Share or insure | Combine retention with reimbursement. When a severe loss has no effective alternative, identify purpose, amount and type of cover. Compare claims service, financial strength, underwriting fit and price. |
+
+Implement prevention as well as payment arrangements. Check who handles claims. Review periodically and when property values, business ownership, liabilities or dependants change. A plan can become underinsured without any change to the contract. (409–410)
+
+**Test recovery against the actual loss.** With named perils, find the cause on the list. With open perils, check exclusions and conditions. Flood and earth movement deserve separate attention. Distinguish dwelling, contents, temporary loss of use and liability. Depreciated actual cash value can leave a rebuilding gap. Check replacement-cost terms, agreed values, limits, deductibles and any coordination with other insurers. Indemnity generally limits property recovery to economic loss. A life benefit has a different basis. (408, 411, 420–422)
+
+**Check where each layer starts.** Separate injury per person, injury per accident and property damage under split auto limits. A single claimant can exhaust a sublimit while aggregate capacity remains. Identify use exclusions, medical payments, uninsured or underinsured motorists, and own-vehicle coverage separately. Compare the required underlying limits of an umbrella with actual home and auto liability cover. The household can be left with a gap below the excess layer. (421–422)
+
+**Life cover has five decisions.** Specify purpose, amount by need, type, ownership and beneficiary. Distinguish income support, debts, education, business succession and settlement costs from a desired additional inheritance. Test death dates, inflation, existing resources and the discount a hurried sale of an illiquid asset might impose. Check the assumptions behind a sales projection. (408, 412–417)
+
+- A finite tuition obligation may suit term coverage. Compare renewal, fresh evidence of health, premium paths and the end of the need. A continuing estate-liquidity need calls for testing the cost of keeping protection in force. A last-survivor benefit available at the second death cannot replace the first earner's income then lost.
+- Separate mortality costs, administration and investment results. Whole-life reserves can support level premiums. With universal life, reducing planned premiums can exhaust the value that must carry later charges. Check whether the death benefit is level or increasing before adding cash value to the face amount. Variable accounts shift investment exposure to the policyholder. Verify each guarantee and its funding conditions.
+- Distinguish the insured life, control over the policy, recipient of proceeds and authority to distribute them over time. Check whether intended recipients need management through a trust. A transfer for value, retained ownership powers and a gift of premiums raise different tax questions in the 2017 US discussion. A beneficiary designation alone cannot resolve all three.
+
+### Chapters 27 and 30 · Cash available after taxes and gifts
+
+**Track three dates.** At acquisition, establish how the asset arrived and its basis. While it is held, separate cash receipts, taxable accruals and costs that must be capitalized. At disposal, compare amount realized with adjusted basis, then identify the character and recognition date of the result. In an installment receipt, return of capital, gain and interest are different components. In the $50,000 sale on pp. 428–429, $10,000 basis and a $20,000 down payment yield $4,000 of basis recovery and $16,000 gain at closing. Check for recapture and collection risk. A cash inflow need not equal taxable income, and a recognized amount need not arrive in cash. (423–432, 435, 439–441)
+
+**Test whether a projected saving can actually be used.** In the historical US examples, basis, amount at risk, passive loss restrictions, investment interest limits and timing can defer or restrict relief. Compare the incremental effect on the household at the relevant date. A marginal rate applied to every apparent expense can misstate the saving. Verify the applicable tax base and interaction with other levies. (424–425, 432–448)
+
+**Establish charitable intent and affordability before selecting a vehicle.** Identify the recipient, date, form of property and income the family still needs. Compare an outright transfer, a bequest and a split interest. In a charitable remainder arrangement, payment to individuals precedes the charity's remainder. A fixed annuity and a percentage of periodically revalued assets place investment variability differently. A lead arrangement gives the charity the initial stream. The type of property and recipient affect the deduction analysis, and interacting limits cannot simply be summed. (521–526, Figure 30.1)
+
+### Chapter 28 · When a portfolio can do its job (pp. 449–483)
+
+**Investment planning has six steps.** Establish investable resources now and expected additions, locate withdrawals on a timeline, reconcile risk with tolerance, set the portfolio mix, evaluate performance against an appropriate benchmark and rebalance when necessary. These are separate from the overall planning process in chapter 2. For a half-equity, half-bond policy, an all-equity index answers the wrong performance question. If equities drift to 65%, first check whether the original goal and risk policy still hold. Restoring the old mix cannot repair a changed objective. (449–450)
+
+**Required return versus plausible return.** A funding equation can require more than the household can reasonably expect. Build the personal investment profile from the loss the client can withstand without abandoning the plan, income versus real growth, the date money comes out and marginal tax exposure. Check what can move given housing, business ownership, plan restrictions and earnings linked to the same industry. Life-cycle ranges are broad illustrations. When retirement is close and funding is short, compare a reduction in present or future spending, later retirement and higher investment risk. A short recovery window makes the last especially costly. Working longer can add saving, extend compounding and shorten the funded retirement period at a given lifespan. (449, 474–477, Tables 28.8–9)
+
+**Use the right return measure.** Arithmetic mean describes an average period. Geometric return reproduces terminal wealth on a reinvested lump sum. In the three annual returns +15%, −10%, +10%, the arithmetic mean is 5%, while $1 ends at $1.1385, about 4.42% compound annually. Compare purchasing power on a consistent inflation basis. Standard deviation captures dispersion on both sides. The loss that matters also depends on the starting point and the objective. The narrower historical ranges of annualized returns over longer horizons are observations about those samples. Table 28.3 compares pairs of real outcomes over one or fifteen years using 1926–1994 data. It cannot supply a new household's probability of meeting a withdrawal. (450–461, Tables 28.1–3, Figures 28.1–6)
+
+**Check what moves together.** At a given expected return, efficiency turns on the variance of the combination. In Table 28.4 the two weather exposures move in opposite directions. A half share of +25% and a half share of −10% produce +7.5% in either weather state. The cancellation depends on those payoffs. Spreading independent shocks still leaves a common shock, like wind moving all the darts. Diversify within classes and across imperfectly correlated classes. Keep the simulated 1968–1987 portfolio separate from the nominal and real 1975–2006 correlation matrices. Neither fixes future weights. (458–466, 470–473, Tables 28.4–7)
+
+**Ask what a performance statistic explains.** Strategic allocation reflects long-term goals. Tactical shifts depend on judgments about changing opportunities. A policy benchmark weights class returns by the policy mix. Variation through time for one fund, differences between funds and the ratio of policy return to actual return answer three distinct questions. A high share of time-series variation explained by policy cannot tell a household how much more it would earn by changing its mix. (466–469)
+
+**Costs and comparison groups.** In a defined market, passive dollars holding market weights earn the gross market return. The remaining active dollars in aggregate must therefore also earn it before costs. Higher aggregate costs reduce their net return. An equal-weighted manager average, surviving funds alone or a mismatched benchmark can conceal that comparison. Mispricing creates an opportunity for a skilled counterparty as well. Evidence about missing unusually good days illustrates the stakes of being out during those days, without identifying them ahead of time. (477–483)
+
+### Chapter 29 · Three losses from the same illness (pp. 485–517)
+
+**Medical bills.** Identify eligible people, services and providers before comparing premiums. Contrast a network restriction with a higher cost for going outside a network. Check prior authorization, the deductible already met, coinsurance on the remaining covered expense and which expenses count toward a maximum. A high deductible shifts early bills to the household. Distinguish an employee's account from an employer's reimbursement arrangement. A job change can affect coverage, employer subsidies and continuation choices differently. Compare the itemized bill with the explanation of benefits. On denial, identify the reason, who can appeal, evidence required, review routes and deadlines. Test how an employer reimbursement affects premium assistance before adding both. Check continuation separately for medical and long-term care benefits. (418–420, 485–498, 514–517)
+
+**Lost earnings.** A disability income policy replaces part of earnings. Treatment, rehabilitation, family income, business overhead, hiring a replacement for a key employee and buying out a disabled owner are separate funding problems. Identify the insured, policyholder and payee for each. (499–501)
+
+1. **Qualifying event.** Inability to work in one's own occupation, inability to work there while remaining out of other work, and inability to perform any suitable occupation are different tests. Some policies change the test after an initial period. Read the care and proof requirements. Returning to work can change eligibility. (502–503)
+2. **Partial return.** A duties test concerns which tasks remain possible. A residual benefit can turn on the loss of earnings, with a prior total disability sometimes required. Compare the earnings loss with the benefit formula. A pro rata clause paying 60% of a $3,000 scheduled benefit gives $1,800, even if the dollar loss is larger. Recurrence terms determine whether another waiting period starts. (503)
+3. **Timing.** During the elimination period, fund living expenses and medical costs from other reliable income and liquid assets. If reserves last 60 days, a cheaper 90-day wait leaves a gap. Then compare the spendable benefit with continuing needs until recovery or benefit expiry. Check who paid the premiums and how those payments were taxed before using a quoted replacement percentage. Check public and group benefits separately. (501–506)
+4. **Durability.** Check portability at job exit and whether individual underwriting is feasible. In the forms described here, noncancelable protection fixes rates for the specified term, guaranteed renewal allows class increases, and conditional renewal can depend on full-time employment. A premium waiver preserves the policy. A separate retirement contribution rider may address interrupted saving. Neither automatically funds present living costs. (504–506)
+
+**Assistance with daily living.** Weigh a long care episode against other household members' living costs, affordability through retirement, available informal care, the choice of setting and resources for self-funding. A nonfatal condition can matter to underwriting. Medical coverage alone may leave custodial care unfunded. (506–513)
+
+- Separate the **benefit trigger** from the **elimination period**. The text's US qualified-policy discussion distinguishes certified need for substantial assistance with activities of daily living from supervision for severe cognitive impairment. The duration in a functional test and the days until payment are independent conditions. Some other contracts allow a separate medical-necessity trigger. Check whether waiting recurs. (508–511)
+- Compare local charges by setting with the daily limit for that setting. Reimbursement pays eligible expenses up to the limit. An indemnity benefit can pay the contractual sum regardless of actual charges. Check the total pool as well as the daily ceiling. At $120 per day for five 365-day years, the illustrative pool is $219,000. The same pool does not imply the same home-care payment. (507–508, 511–512)
+- Project a simple increase on the original amount and a compound increase on the prior year's amount over the likely delay to claim. A right to buy more later may cost more to exercise and can lapse if declined. Check restoration after recovery, premium waiver by setting and reduced cover on discontinuance. Accelerating a life benefit can leave survivors short. (508–510, 512–516)
+
+### Chapter 31 · Who can carry out the plan? (pp. 527–547)
+
+**Assign each responsibility before naming the person.** The skill required to settle an estate under deadlines can differ from the patience to administer distributions for decades. Check how the appointments interact. (527–528)
+
+| Assignment | Test the appointment |
+|---|---|
+| Personal representative or successor administering assets at death (527–533) | Confirm willingness, availability, empathy, organization, judgment under time pressure and familiarity with unusual assets. A nearby business may need local management. Assess lost work, travel, fees, access to specialists and backups. The authors generally resist appointing the drafter as executor. Hiring the drafter as the executor’s counsel is a separate decision. |
+| Agent during life (533–534 and notes at 547) | Check the actual document, governing jurisdiction, scope, activation, duration, revocation of older grants, conflicting appointments and successors. Distinguish health decisions from property management. The principal may need help for years. Check who must prove incapacity and whether a counterparty will accept that proof in time. Death shifts authority to other arrangements. |
+| Trustee (534–542) | Match investment, reporting, distribution and accounting duties to the assets and beneficiaries. Test independence where a current beneficiary and eventual recipients want different distributions. A family member may understand special needs or a business but face divided loyalties. A corporate trustee offers continuity, yet personnel can change and minimums or fees can make the arrangement impractical. |
+| Trust protector (542–543) | Identify the precise powers, limits, duty to monitor if any, responsibility, compensation, removal and replacement. The authors prefer broader authority with accountability over removal alone. Compare the ability to veto a distribution with a limited power to replace a trustee. |
+| Counsel and other advisors (543–546) | Match complexity to expertise. Test competence, compassion, clarity and affordability. Distinguish explaining a planning need from drafting the instrument. Choose who coordinates the team by contact and knowledge, then check for overlapping work and conflicts. |
+
+**Plan for disagreement and succession now.** In a blended family, specify the desired priority between a surviving partner and children. Consider independent administration where discretion could favor one side. Ask who receives accountings, who can remove a trustee, on what grounds, who fills a vacancy and whether independence restrictions survive replacement. Review the tax consequences of control over distributions for both initial and successor appointees with counsel. (536–542)
+
+**Check the whole transfer plan.** Reconcile the will with ownership, trusts, benefit plans, buy-sell arrangements and insurance designations. Test a beneficiary dying first, a specifically gifted asset disappearing, an estate charge falling on the wrong recipient and a fiduciary who also benefits. A residuary beneficiary may bear taxes attributable to assets going directly to someone else. Verify the trust can release funds the estate expects to use. Rerun formula gifts against current values and title. Check powers, reporting, backups and liquidity. (Appendix I, 625–638)
+
+### Case studies · Seven sets of competing facts (pp. 549–584)
+
+The cases pose questions. The alternatives offered in those questions are candidates, with some questions changing the starting facts. Keep each conditional branch separate.
+
+| Case | Decisive tension in the record |
+|---|---|
+| **Jason and Andrea Dalton** (551–556) | Two accounts heavily in fixed income coexist with a large block of the employer's equity, salary and group benefits tied to the same firm. Divorce changes ownership, support and beneficiary questions. The vacation-home question suspends the divorce assumption. In question 20 a warning about concentration is mistaken for an instruction to sell. |
+| **Phillip and Marsha Sanders** (557–562) | Disability income has a 90-day wait and a change from regular to suitable occupation after two years. The accident was four months ago and disability income appears in current cash flow. An expected malpractice settlement is still pending. Tuition for two children has different starting dates and its own inflation rate. Recovery can change eligibility even when the household still needs cash. |
+| **James Wilson and Harold Newton** (563–567) | A stated wish to provide for each other coexists with a home held by one partner, restrictions on a family trust, Harold’s will favoring his parents and James’s retirement designation favoring his sister. Harold names James on a separate retirement account. Account ownership, beneficiary and authority during incapacity require separate readings. |
+| **Janice Peterson** (568–572) | Borrowing against the house funded care for a parent. Her mother's cash belongs to her mother. Mother and daughter appoint each other. Janice’s minor child is a direct beneficiary. The wage replacement percentage is subject to a cap, a wait and an occupational test. |
+| **Tom and Sharon Brown** (573–575) | A joint taxable account largely represents earlier insurance proceeds. Sharon has a housing goal for her daughters, the spouses have different loss tolerances and both question adviser conduct. Check authority, compensation, disclosure and personal trading separately from agreement on a strategy. |
+| **Cindy Wilson** (576–580) | Monthly income and expenses, existing payments, outstanding balances and cash on hand answer different questions. The medical bill is interest-free while the two cards carry different rates. Printed liability line items and the stated total conflict. |
+| **Jeff and Sharon Williams** (581–584) | The loan to their son is shown at its original amount three years earlier. Tuition withdrawals and retirement deposits start at period beginnings. The rental illustration lists annual amounts and a fourth-year sale. State the dates assumed for receipts. The distinction between appreciation and value after opportunity cost drives the last comparison. |
 
 ## Worked Example
-**Two sequential education goals.**  
-Client has $X liquid, wants a master’s now and a possible second degree in ~3 years.  
-Leimberg lens: both are cash-flow timing goals. Step 1–2 require clarifying amounts, loan rates, tax treatment, probability of the second degree, current emergency reserve, and catastrophic-risk cover.  
-If foundation needs are unmet, compare how reserve building, financing terms, and the timing or scale of education would protect essential cash flow. With those needs addressed, compare paying Goal A from $X with preserving funds through suitable working debt. State which path keeps the selected goals fundable under the stated stress assumptions, and what change in goal probability or loan terms would warrant review.
+
+**A partial loss below the policy limit (ch. 26, p. 411).** A building valued at $1 million carries a clause requiring insurance equal to 80% of value. Required cover is $800,000. The owner bought $600,000. A covered fire causes $200,000 damage. The book's proportional clause pays `200,000 × (600,000 / 800,000) = 150,000` before any separate deductible. The retained $50,000 arises from the shortfall against **required insurance**, even though the loss is below the face limit. At $800,000 of cover the same example pays $200,000. This property clause differs from sharing an allowed medical charge by percentage (ch. 29, p. 489).
 
 ## Decision Rules & Judgment
-- Use known circumstances and goals. Ask for missing facts that could change the decision; otherwise give a conditional comparison with explicit assumptions.
-- Give essential cash flow and catastrophic-risk resilience priority. Treat 3–6 months as an adaptable reserve guideline; compare debt relief and reserve building without a mechanical stop gate.
-- Every product or strategy is judged by its effect on the *timed cash-flow plan*, not by internal rate of return or product features in isolation.
-- Behavioral profile constrains what will actually be implemented; a theoretically optimal plan the client will abandon is a failed plan.
-- Special circumstances (aging, disability, non-traditional family) reorder both the risk hierarchy and the cash-flow calendar.
-- Identify review triggers such as changes in tax rules, health, loan terms, and goal probability. Update when the user returns or through an explicitly configured service; do not imply continuous monitoring.
+
+- When performance changes, distinguish a change in the goal from drift in the means used to reach it. Reopen the background analysis when the plan fails its objectives. (Fig. 2.1, 12 and ch. 28, 450)
+- Compare a lower premium with the additional time or amount the household would have to fund. A severe exposure requires an effective response even when no policy covers it completely. (408–410, 504, 512)
+- Test each promised payment against its own triggering facts, duration, recipient and remaining pool. A waiver of premiums, replacement earnings and reimbursement for care solve different problems. (499–513)
+- When authority or intended recipients change, revisit the actual documents and backup appointments. An efficient transfer to the wrong person defeats the plan. (531–543, Appendix I)
 
 ## Key Takeaways
-1. Financial planning = cash-flow planning (right cash, right time, right place).
-2. The seven-step process organizes a full engagement; scale it to the question and information already available.
-3. Foundation first: emergency reserve + catastrophic-risk insurance before any optimization.
-4. Multi-goal problems are timing problems; never strand a committed near-term goal for a thin financial edge.
-5. Suitability includes behavioral fit, not only quantitative optimality.
-6. Wills, trusts, and fiduciaries implement the plan; they do not replace it.
-7. Specify when and why to review the cash-flow schedule; do not imply unattended monitoring.
+
+1. A plan connects dated obligations to accessible resources and people with authority to act.
+2. The benefit amount is only one determinant of recovery. Timing, eligibility, cost sharing and coordination can dominate.
+3. A portfolio benchmark measures one part of progress. A changed household goal can require revision even after strong performance.
