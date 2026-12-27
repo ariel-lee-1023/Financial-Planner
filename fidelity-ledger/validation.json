@@ -27,7 +27,7 @@
           "Copyright (c) 2026 Ariel Lee"
         ]
       },
-      "master_body_tokens": 4190,
+      "master_body_tokens": 4322,
       "master_budget": 4700,
       "master_capabilities": 10,
       "master_guideline": 4500,
@@ -44,7 +44,7 @@
     "errors": [],
     "warnings": [],
     "facts": {
-      "master_body_tokens": 4190,
+      "master_body_tokens": 4322,
       "master_budget": 5375,
       "master_capabilities": 10,
       "master_guideline": 4500,
@@ -158,7 +158,7 @@
   "relative_links": "pass",
   "behavioral_acceptance": "unrun",
   "runtime_sha256": {
-    "SKILL.md": "77ffb1c86d1f8f0660233fc825d7490ca69c38748aaefa0364ecef61764be37a",
+    "SKILL.md": "9268767002033d8d920193fe290359712cf9ad4cedf7ac04033adb1a42847fb1",
     "references/basic-economics.md": "0394e3e3cca4707f4c7aa8768da7885205dac8b4c0f792f405e2e94afff3b6b8",
     "references/corporate-finance.md": "55545baf4b3650b58561b8f652c1d64726bfedd4c4d999e06723bd310863fdac",
     "references/die-with-zero.md": "6b78a1be97d704e7bfb4e904d36a7f96f0624b740b991885ca408fb5ba92a9a7",
