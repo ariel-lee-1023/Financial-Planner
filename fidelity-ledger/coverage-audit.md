@@ -1,5 +1,7 @@
 # Source and exception audit · 2026-12-26
 
+> For the [27 December review](source-review-2026-12-27.md) and [current sizes](allocation-2026-12-27.md), follow these links. The later review includes both Anderson and Perkins and revisits the numerical examples. The earlier record follows.
+
 ## The Tools & Techniques of Financial Planning
 
 The older planning note concentrated on introductory process material. The replacement uses the original 12th edition scan (2017, 668 PDF leaves). No corresponding complete Markdown was available. The printed contents on xiii–xiv give 31 chapters. The extractor detected 39 divisions. All chapter references below use the printed organization. A printed Arabic page plus 18 gives its one-based PDF leaf.

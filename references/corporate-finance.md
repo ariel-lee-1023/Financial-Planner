@@ -39,6 +39,8 @@ A decision tree distinguishes chance events from choices. Work back from the las
 - **Delay.** Compare investing now with keeping the right to invest later. Waiting can prevent a bad commitment if uncertainty will resolve. The cash flows forfeited in the meantime can justify immediate action even under considerable uncertainty. (§23-3.)
 - **Expand or stage.** A pilot can create the opportunity to scale after evidence arrives. The next expenditure remains a choice. Count the extra cost of reserving capacity and the future investment needed to use it. (§§10-3, 23-1–23-2.)
 - **Abandon or pause.** Compare continuation with the value recoverable on exit. Fixed costs to stop and restart can produce different switching thresholds. Between them, continuing an operating asset and keeping an idle asset idle can both be rational. (§23-4, Figure 23.5, p. 677.)
+
+For the outboard project, technology B allows management to sell when demand is sluggish. The weak branch contains $1.5 million of operating cash and $17 million on sale, or $18.5 million in all. Under buoyant demand the continuation payoff is $22.5 million. Adding sale proceeds to continued use in both branches would double-count the asset. Standard equipment with an active resale market can support such an exit. Specialized know-how may have little resale value, and disposal obligations can make the net proceeds negative. (Example 10.2 and Fig. 10.2.)
 - **Switch or cancel.** Flexible production permits a change of inputs or outputs. A cancellable lease lets the lessee retain a favorable rate or leave when alternatives improve. The price premium compensates the party taking the other side of that right. (§§23-5, 26-3.)
 - **Valuation limit.** Option pricing starts with the underlying asset. A traded replicating portfolio can discipline a financial option price. Where the underlying real asset cannot be traded, the arbitrage argument weakens. Applying market-based methods requires assumptions about access to comparable risks. (Ch. 22, §23-6.)
 
@@ -61,6 +63,8 @@ Risk reduction is most valuable when a cash shortfall would cause distress or fo
 ## Worked Example
 
 **Otobai's machine pretest.** A project has an estimated NPV of ¥2.02 billion. A machine problem has a one-in-ten chance of reducing value by ¥2.50 billion, enough to leave NPV at −¥0.48 billion. A ¥0.10 billion pretest would let the firm resolve and correct the problem. The expected loss avoided is ¥0.25 billion, leaving ¥0.15 billion net of the test. This result depends on being able to avert the damage once detected. (§10-1, p. 279.)
+
+The same sensitivity analysis gives little reason to spend heavily refining working capital. Even the pessimistic input leaves the project only slightly below break-even. A large range of plausible inputs matters less here than the loss management could still avert by acting on the result. (§10-1.)
 
 ## Decision Rules & Judgment
 

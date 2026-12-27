@@ -52,9 +52,24 @@ These calculations are the planner's checks on Leimberg et al., pp. 576–584. T
 
 **Cindy Wilson.** Income of $3,618 less $3,486 of listed outflows leaves $132 each month. Card and medical payments of $128 and $120 already appear in those outflows, alongside a $300 Roth contribution. Keeping those allocations intact and redirecting the full margin gives **$380 total** for the three balances. Even before interest, 24 payments total $9,120 against $9,100 on cards and $1,200 in medical debt. Closing the gap would require at least $1,180 more. Verify minimums and the zero-interest payment agreement before prioritizing the higher-rate card. A draw on the $2,850 of checking and savings would reduce the cash available for emergencies.
 
+The medical payment ends after ten installments if the agreement holds. That leaves $260 a month for the cards for ten months and $380 for fourteen. Total card capacity is $7,920, still $1,180 below the $9,100 principal before interest. Adding the two existing payments to the margin a second time would manufacture a surplus.
+
 Separately, the p. 577 liabilities sum to $123,200 against the printed $117,300. With $243,350 of assets this implies $120,150 of net worth against the reported $126,050. Reconcile the $5,900 difference to statements before relying on either balance. The monthly arithmetic can be checked independently.
 
-**Jeff and Sharon Williams.** Under the question's assumptions, $325,000 today plus $5,000 at the start of each of 15 years at 6% accumulates to $902,244.05. Making the deposits at year-end instead reduces the result. For the separate rental proposal, $95,000 growing at 5% for four years sells for $115,473.09. Assume annual payments in arrears. Discount net receipts of $300, $300, $400 and $500 at each year-end and the sale at the fourth year-end at 7%. Subtract $95,000 today. The result is **−$5,655.76** despite appreciation. Check missing costs or tax assumptions before using a similar calculation.
+**Jeff and Sharon Williams.** Under the question's assumptions, $325,000 today plus $5,000 at the start of each of 15 years at 6% accumulates to $902,244.05. Making the deposits at year-end instead gives $895,261.26. The opening assets still compound for fifteen years. Each deposit loses one growth period. For the separate rental proposal, $95,000 growing at 5% for four years sells for $115,473.09. Assume annual payments in arrears. Discount net receipts of $300, $300, $400 and $500 at each year-end and the sale at the fourth year-end at 7%. Subtract $95,000 today. The result is **−$5,655.76** despite appreciation. Check missing costs or tax assumptions before using a similar calculation.
+
+### Two checks on borrowed rules of thumb
+
+**A spending horizon.** The following is an independent reconstruction of the survival illustration in [Die with Zero](die-with-zero.md), rule 8. For a level real withdrawal of $12,000 over 25 years at a constant real return `r`, the starting amount for year-end draws is `12,000 × [1 − (1+r)^−25] / r`. For year-start draws multiply by `1+r`. With no real growth both schedules require $300,000.
+
+| Real return | Year-end draws | Year-start draws | Amount reported in the text |
+|---|---:|---:|---:|
+| 3% | $208,957.77 | $215,226.51 | $213,210.12 |
+| 5% | $169,127.33 | $177,583.70 | $173,426.50 |
+
+Neither annual convention reproduces both printed figures. The text gives an opening-of-year example, but the precise timing behind the other amounts is unresolved. Even the $210,000 shortcut at 3% falls on different sides of the two calculated requirements. Place actual withdrawals on the calendar before comparing plans. A fixed horizon and constant real return leave longevity and investment risk unanswered.
+
+**Debt and a second use of the same dollars.** In [Anderson’s Appendix E](value-of-debt.md), amortizing $300,000 for 360 months at 3% nominal with monthly payments takes $1,264.81 per month. A $2,500 budget then leaves $1,235.19 to invest. Using $1,250 for investment alongside that exact payment would give the scheduled plan an extra $14.81 every month. The interest-only path leaves $1,750 but still owes the principal. Align outlays and terminal liabilities before comparing results. The 4% boundary in the student-loan example belongs to a different decision from a 4% retirement draw.
 
 ## Worked comparisons — planner-created illustrations
 

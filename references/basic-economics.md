@@ -17,6 +17,8 @@ Waiting creates exposure to events that no one can fully anticipate. A transfer 
 - **Cost of delay.** Interest can keep accruing while construction stands still. Someone who can delay a decision cheaply may induce costly concessions from someone else. When a policy changes future rewards or costs, those affected may change their conduct before it takes effect. (Ch. 14, “Time and Money,” “Time and Foresight.”)
 - **Inventory and speculation.** An inventory absorbs mistakes about future needs at the cost of carrying supplies. A guaranteed crop price transfers an existing price risk. A speculator with a wider set of exposures can lose on one crop and still survive. A favorable harvest price seen afterward reveals little about the value of protection when planting. (Ch. 12, “Inventories,” “Speculation,” ch. 14, “Economic Adjustments.”)
 
+A cook who knew exactly what each guest would eat could avoid leftovers. Holding extra inventory substitutes for some of that missing knowledge. A firm that economizes on stocks trades carrying cost against sales lost when demand surprises it. Frequent parts deliveries let an assembly line work with less on hand. The condition that makes the small stock viable is the arrival of the next shipment in time. (Ch. 12, “Inventories.”)
+
 ### What is fixed and what remains at risk — chapter 13
 
 A fixed nominal claim has priority over residual ownership. Its purchasing power still depends on prices when it is paid. Relative safety changes with the holding period and inflation regime. A volatile exposure can reduce total risk if its movements offset losses elsewhere. The historical rankings in “Risk and Time” vary across periods. (“Bonds,” “Stocks versus Bonds,” “Risk and Diversification.”)
@@ -27,7 +29,7 @@ A fixed nominal claim has priority over residual ownership. Its purchasing power
 |---|---|---|
 | Death earlier than dependants can afford | Survivors exchange uncertainty about the timing of a breadwinner's death for a contractual payment | With a known date of death, the problem would resemble funding a dated obligation. (Ch. 13, “Insurance.”) |
 | Savings exhausted before death | A lifetime annuity converts capital into payments contingent on survival | A single private counterparty faces one unpredictable lifespan and may die first. Many lifetimes make average payments more predictable. (Ch. 12, “Prices and Present Values.”) |
-| Repeated property losses | A carrier spreads losses and can require precautions or reward safer behavior | An owner with a sufficiently large, spread-out fleet may already pool the losses efficiently. Administration and profit can then outweigh any remaining benefit of transfer. (Ch. 13, “Insurance.”) |
+| Repeated property losses | A carrier spreads losses and can require precautions or reward safer behavior | In the Hertz illustration a large fleet already spreads the exposure. The operator can estimate losses and include them in rental prices. Administration and profit can then outweigh any remaining benefit of transfer. (Ch. 13, “Insurance.”) |
 
 ### Why yesterday's loss rate can misprice tomorrow's coverage — chapter 13
 

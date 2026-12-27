@@ -196,7 +196,11 @@ Source modules identify the reasoning, examples and limits behind a decision. Th
 
 Built in the multi-source skill-library pattern (see [Books-to-Skill-Refs](https://github.com/ariel-lee-1023/Books-to-Skill-Refs)). The nine source books remain the property of their respective rights holders.
 
-The 2026-12-26 revision follows this repository’s existing descriptive module paths. Original source books and extraction files are not included. See [the source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) for retained and excluded material and [evaluation](fidelity-ledger/evaluation.md) for what was actually checked. The [source audit](fidelity-ledger/coverage-audit.md) details the chapter review, checks against original tables, conflicting figures and exclusions. The [validation record](fidelity-ledger/validation.json) distinguishes generic and native checks. Controlled behavioral acceptance remains unrun.
+The 2026-12-27 revision follows this repository’s existing descriptive module paths. Original source books and extraction files are not included. See [the source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) for retained and excluded material and [evaluation](fidelity-ledger/evaluation.md) for what was actually checked. The [source audit](fidelity-ledger/coverage-audit.md) details the chapter review, checks against original tables, conflicting figures and exclusions. The [validation record](fidelity-ledger/validation.json) distinguishes generic and native checks. Controlled behavioral acceptance remains unrun.
+
+The nine source records now include the texts by Anderson and Perkins. The review distinguishes target from actual balance sheets, a loan example from a withdrawal assumption and printed figures from reconstructions. When neither payment convention reproduces a published result, the difference remains visible.
+
+See the [source review](fidelity-ledger/source-review-2026-12-27.md) for passage locations and the [allocation table](fidelity-ledger/allocation-2026-12-27.md) for body lengths, complete file sizes and the reasons for each allocation.
 
 ## Limits
 

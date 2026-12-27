@@ -1,0 +1,2482 @@
+{
+  "date": "2026-12-27",
+  "coordinate_method": "One-based source lines or PDF leaves. Rejoin the closed window with one space between words, then take normalized_start inclusive to normalized_end exclusive in Unicode characters. The start and end fields identify the first and last line touched. A touched page or interval is not a claim to have read it in full. Token counts cover these text probes only. Empty scans, search listings, visual inspection and planning costs are separate.",
+  "sources": {
+    "10": {
+      "file": "Basic Economics A Common Sense Guide to the Economy 4th Edition (Thomas Sowell).epub",
+      "sha256": "8b0d09ef0ef1adcf1d2fc6fb1d906f9cc1314a432274492610703a62887da7f2",
+      "relation": "match",
+      "lines": 7553,
+      "output_budget": 1900,
+      "target": "references/basic-economics.md"
+    },
+    "11": {
+      "file": "ISE-EBook-Online-Access-for-Principles-of-Corporate-Finance-etc.md",
+      "sha256": "b1310a9d5a47b49a8f680b7697b5515eb5bb24083efaf94af39e52ba8b8f7766",
+      "relation": "match",
+      "lines": 31230,
+      "output_budget": 3600,
+      "target": "references/corporate-finance.md"
+    },
+    "12": {
+      "file": "Die-with-Zero-Bill-Perkins.md",
+      "sha256": "31ae91787b33a48c27527af82bc1fde11ccf7ce8af089031ed05b159b348b55d",
+      "relation": "not listed",
+      "lines": 1345,
+      "output_budget": 2650,
+      "target": "references/die-with-zero.md"
+    },
+    "13": {
+      "file": "The tools  techniques of financial planning (Leimberg, Stephan R).pdf",
+      "sha256": "666afb7b3b0d4564422a51b2357308882b4f32f0c9579ae5c87995a8cf35c5d8",
+      "relation": "match",
+      "pages": 668,
+      "lines": 668,
+      "output_budget": 8200,
+      "target": "references/financial-planning-process.md"
+    },
+    "14": {
+      "file": "Games and Information (Rasmusen E.).pdf",
+      "sha256": "c149a64ad50ee75ea4eed14b1725730672c5dc3aa0d00b678aa6534c09c78ae6",
+      "relation": "match",
+      "pages": 563,
+      "lines": 563,
+      "output_budget": 2350,
+      "target": "references/games-and-information.md"
+    },
+    "15": {
+      "file": "Just-Keep-Buying-Proven-ways-to-save-money-and-build-your-wealth-Nick-Maggiulli.md",
+      "sha256": "32bd705349a62a6f966e76f0e8907a6f80268604ff5da955bb3a1d061db90693",
+      "relation": "match",
+      "lines": 4722,
+      "output_budget": 5700,
+      "target": "references/just-keep-buying.md"
+    },
+    "16": {
+      "file": "Superforecasting The Art and Science of Prediction (Philip E. Tetlock, Dan Gardner).md",
+      "sha256": "3de3be9ea73c7306d65dbafa485508fef21a29eeba0cfddf193aa2f9b4783387",
+      "relation": "match",
+      "lines": 3624,
+      "output_budget": 2600,
+      "target": "references/superforecasting.md"
+    },
+    "18": {
+      "file": "The-value-of-debt-in-building-wealth-creating-your-glide-path-to-a-healthy-finan.md",
+      "sha256": "6b3489a613c2492c38d2429b3f2d05950a5a5ed10feeed426a08778b59c9165d",
+      "relation": "not listed",
+      "lines": 4853,
+      "output_budget": 3200,
+      "target": "references/value-of-debt.md"
+    },
+    "19": {
+      "file": "The-Wealth-Ladder-Proven-Strategies-for-Every-Step-of-Your-Financial-Life-Nick-M.md",
+      "sha256": "cb560bc0c4ce6a03ff63d9ddde83e6fccd5dacd19a9fcd6bd0f8dd85653a3e71",
+      "relation": "match",
+      "lines": 1797,
+      "output_budget": 4400,
+      "target": "references/wealth-ladder.md"
+    }
+  },
+  "reads": [
+    {
+      "source": "10",
+      "start": 2782,
+      "end": 2784,
+      "tokens": 210,
+      "reason": "source audit",
+      "question": "Which loss assumption changes when the car is insured?",
+      "normalized_start": 14,
+      "normalized_end": 854,
+      "slice_sha256": "8b761430701eb4d57b36692e051d812ee8228e6f280a286da41dc35d941327ae",
+      "window": [
+        2782,
+        2788
+      ],
+      "resolution": "Disposition in references/basic-economics.md and the corresponding source review. Restored what inventory substitutes for and why a fleet may already pool its own losses. Verified $0.10 versus $0.20 per car."
+    },
+    {
+      "source": "10",
+      "start": 2766,
+      "end": 2768,
+      "tokens": 217,
+      "reason": "source audit",
+      "question": "Does insurance transfer carry a cost and can a fleet already pool it?",
+      "normalized_start": 1640,
+      "normalized_end": 2510,
+      "slice_sha256": "901d044a3ee2f90f7612df46a546435f113522c000735acf56afef09861c0ab2",
+      "window": [
+        2763,
+        2777
+      ],
+      "resolution": "Disposition in references/basic-economics.md and the corresponding source review. Restored what inventory substitutes for and why a fleet may already pool its own losses. Verified $0.10 versus $0.20 per car."
+    },
+    {
+      "source": "10",
+      "start": 2884,
+      "end": 2884,
+      "tokens": 183,
+      "reason": "source audit",
+      "question": "Who pays for postponement and who controls it?",
+      "normalized_start": 21,
+      "normalized_end": 756,
+      "slice_sha256": "677f9b181186ab3f488dfee1f6edd2b2a8b79807823820cc09fcd45b43c356fa",
+      "window": [
+        2884,
+        2894
+      ],
+      "resolution": "Disposition in references/basic-economics.md and the corresponding source review. Restored what inventory substitutes for and why a fleet may already pool its own losses. Verified $0.10 versus $0.20 per car."
+    },
+    {
+      "source": "10",
+      "start": 2784,
+      "end": 2784,
+      "tokens": 161,
+      "reason": "source audit",
+      "question": "Which pair of loss rates leads to the two expected costs?",
+      "normalized_start": 199,
+      "normalized_end": 844,
+      "slice_sha256": "a2a64a71e8b62cdc028ae7d5a8d56e7c2f2342fce6be177fc0c37bb35e983bb3",
+      "window": [
+        2784,
+        2785
+      ],
+      "resolution": "Disposition in references/basic-economics.md and the corresponding source review. Restored what inventory substitutes for and why a fleet may already pool its own losses. Verified $0.10 versus $0.20 per car."
+    },
+    {
+      "source": "10",
+      "start": 2778,
+      "end": 2780,
+      "tokens": 170,
+      "reason": "source audit",
+      "question": "How does the distinction between bearing and lowering risk work?",
+      "normalized_start": 2490,
+      "normalized_end": 3170,
+      "slice_sha256": "a73fa5170f2276f3335db9bd16a754997077f21c3228b9f3d016d07d1ea325d2",
+      "window": [
+        2771,
+        2780
+      ],
+      "resolution": "Disposition in references/basic-economics.md and the corresponding source review. Restored what inventory substitutes for and why a fleet may already pool its own losses. Verified $0.10 versus $0.20 per car."
+    },
+    {
+      "source": "10",
+      "start": 2514,
+      "end": 2514,
+      "tokens": 194,
+      "reason": "source audit",
+      "question": "What makes extra inventory worth its carrying cost?",
+      "normalized_start": 0,
+      "normalized_end": 777,
+      "slice_sha256": "849d4057eae907fa53ab3432f851331aabd2835ce48218a3697e24b92dfc9443",
+      "window": [
+        2514,
+        2519
+      ],
+      "resolution": "Disposition in references/basic-economics.md and the corresponding source review. Restored what inventory substitutes for and why a fleet may already pool its own losses. Verified $0.10 versus $0.20 per car."
+    },
+    {
+      "source": "11",
+      "start": 10196,
+      "end": 10198,
+      "tokens": 240,
+      "reason": "source audit",
+      "question": "Does the machine pretest provide a real remedy or just information?",
+      "normalized_start": 547,
+      "normalized_end": 1507,
+      "slice_sha256": "18686743edf9d9d1693ea6b289745a11463e9e40b8eb3cf4e52bcd904e6ac3d8",
+      "window": [
+        10196,
+        10199
+      ],
+      "resolution": "Disposition in references/corporate-finance.md and the corresponding source review. Contrasted two information purchases and added the contingent sale calculation, including the possibility of negative disposal value."
+    },
+    {
+      "source": "11",
+      "start": 30444,
+      "end": 30444,
+      "tokens": 175,
+      "reason": "source audit",
+      "question": "When is borrowing capacity invisible to a current ratio?",
+      "normalized_start": 976,
+      "normalized_end": 1676,
+      "slice_sha256": "59f10c17b9ca87ec184f39e425f1f2efa45cb59a653fa93860eaf172f92dbe2f",
+      "window": [
+        30443,
+        30445
+      ],
+      "resolution": "Disposition in references/corporate-finance.md and the corresponding source review. Contrasted two information purchases and added the contingent sale calculation, including the possibility of negative disposal value."
+    },
+    {
+      "source": "11",
+      "start": 10352,
+      "end": 10352,
+      "tokens": 192,
+      "reason": "source audit",
+      "question": "When can a negative project outcome justify exit?",
+      "normalized_start": 59,
+      "normalized_end": 829,
+      "slice_sha256": "be6c9b2dad0a522115f2a4c885692061c618f0e7dfbe6f4010609b64b81bf12d",
+      "window": [
+        10352,
+        10357
+      ],
+      "resolution": "Disposition in references/corporate-finance.md and the corresponding source review. Contrasted two information purchases and added the contingent sale calculation, including the possibility of negative disposal value."
+    },
+    {
+      "source": "11",
+      "start": 10352,
+      "end": 10352,
+      "tokens": 173,
+      "reason": "source audit",
+      "question": "Can disposing of an asset cost money?",
+      "normalized_start": 353,
+      "normalized_end": 1048,
+      "slice_sha256": "f0ea3126d1e0759689acc006f23919d7b761ee37e952f745f52a9dcf567c411b",
+      "window": [
+        10352,
+        10353
+      ],
+      "resolution": "Disposition in references/corporate-finance.md and the corresponding source review. Contrasted two information purchases and added the contingent sale calculation, including the possibility of negative disposal value."
+    },
+    {
+      "source": "11",
+      "start": 10389,
+      "end": 10395,
+      "tokens": 155,
+      "reason": "source audit",
+      "question": "When is the available exit value an alternative to continued operation?",
+      "normalized_start": 0,
+      "normalized_end": 620,
+      "slice_sha256": "8c24484fc849150c5ecd357a2dd01cf8c935a783d56ba17c4124c0b3558816a6",
+      "window": [
+        10388,
+        10395
+      ],
+      "resolution": "Disposition in references/corporate-finance.md and the corresponding source review. Contrasted two information purchases and added the contingent sale calculation, including the possibility of negative disposal value."
+    },
+    {
+      "source": "12",
+      "start": 855,
+      "end": 859,
+      "tokens": 307,
+      "reason": "source audit",
+      "question": "What cash-flow illustration motivates the threshold?",
+      "normalized_start": 1459,
+      "normalized_end": 2689,
+      "slice_sha256": "0e6b5df4bdd205f514af6deed9b210144c23a42e66647c7ec0214b7ae3b9dfdf",
+      "window": [
+        855,
+        865
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 867,
+      "end": 875,
+      "tokens": 357,
+      "reason": "source audit",
+      "question": "What shortens the modeled horizon or breaks the 70% shortcut?",
+      "normalized_start": 928,
+      "normalized_end": 2358,
+      "slice_sha256": "5a38b7b1b3ddfab14f4fa9cd739f509ccf8fdc19573f7acceb7506324133f371",
+      "window": [
+        867,
+        881
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 389,
+      "end": 389,
+      "tokens": 247,
+      "reason": "source audit",
+      "question": "What does the four percent actually refer to?",
+      "normalized_start": 1276,
+      "normalized_end": 2266,
+      "slice_sha256": "0a6cd4d04ec078c2baea9fe00f147582093a26f7d7e44d658a2faf8a9e710e9c",
+      "window": [
+        387,
+        393
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 865,
+      "end": 867,
+      "tokens": 262,
+      "reason": "source audit",
+      "question": "How are withdrawals and returns timed?",
+      "normalized_start": 0,
+      "normalized_end": 1050,
+      "slice_sha256": "41c851f824ace5546444a1b228530ec9f4d907baea11d5adb2bfa177117e048f",
+      "window": [
+        865,
+        867
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 987,
+      "end": 987,
+      "tokens": 215,
+      "reason": "source audit",
+      "question": "Does a high payoff fix the timing when the downside is not small?",
+      "normalized_start": 356,
+      "normalized_end": 1216,
+      "slice_sha256": "cb039f19c8e559e9bae89724b2a4ff3cd2884ba506f2002787e981ab64c7b430",
+      "window": [
+        987,
+        1001
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 863,
+      "end": 863,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "Which withdrawal comes first in the illustration?",
+      "normalized_start": 347,
+      "normalized_end": 1107,
+      "slice_sha256": "98b2c91d6834d30d9aee418fab94a5a047eaa21756212d59be7a2d7072bb3f07",
+      "window": [
+        861,
+        864
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 703,
+      "end": 703,
+      "tokens": 162,
+      "reason": "source audit",
+      "question": "What sets the personal interest rate?",
+      "normalized_start": 0,
+      "normalized_end": 650,
+      "slice_sha256": "7a4219a098672c7d433fbdad94d10aa5463947871120e1797918173e9dc4e998",
+      "window": [
+        703,
+        707
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 497,
+      "end": 497,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "Is the gift age fixed?",
+      "normalized_start": 0,
+      "normalized_end": 740,
+      "slice_sha256": "891ed27dca4896f98be6e46dc70f3528006ac54e444c975a110523ac803fe635",
+      "window": [
+        497,
+        502
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 875,
+      "end": 879,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "How does the source treat home equity?",
+      "normalized_start": 105,
+      "normalized_end": 845,
+      "slice_sha256": "a02f71e26922a58ef3c22369cc2b9e6b2c56c2f3b9d39d536ca91ec9391110b5",
+      "window": [
+        875,
+        880
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 421,
+      "end": 421,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "Does the app itself calculate required capital?",
+      "normalized_start": 765,
+      "normalized_end": 1505,
+      "slice_sha256": "c10b8a13f2e94ffedd12fcde3367e175e4d6a70931894b2b36142ce36b9f6b50",
+      "window": [
+        421,
+        423
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 863,
+      "end": 863,
+      "tokens": 174,
+      "reason": "source audit",
+      "question": "Does the first cash balance use a beginning-of-year withdrawal?",
+      "normalized_start": 0,
+      "normalized_end": 697,
+      "slice_sha256": "f9cb44abcaf496256212b685abc9418b9b4ca057f9629dddace4d88d59e05220",
+      "window": [
+        863,
+        864
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 863,
+      "end": 865,
+      "tokens": 196,
+      "reason": "source audit",
+      "question": "How do the two annual timing conventions compare to the printed figure?",
+      "normalized_start": 819,
+      "normalized_end": 1604,
+      "slice_sha256": "add4981318150785656998730aba68061f199c1cf72227f44a55c4f8d51563d9",
+      "window": [
+        863,
+        866
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 775,
+      "end": 775,
+      "tokens": 195,
+      "reason": "source audit",
+      "question": "Can a chosen event be moved between windows?",
+      "normalized_start": 0,
+      "normalized_end": 780,
+      "slice_sha256": "b83e4f978f3df2cc954523c18e0435c9f572b25caa6b8c35044f351689b6fa68",
+      "window": [
+        774,
+        793
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 501,
+      "end": 501,
+      "tokens": 153,
+      "reason": "source audit",
+      "question": "What changes the recipient age choice?",
+      "normalized_start": 476,
+      "normalized_end": 1091,
+      "slice_sha256": "a51d0a26f8ff0358356266b652c7ce5cf539a43d57b3bb13ba7ebaa244b18f05",
+      "window": [
+        501,
+        505
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 137,
+      "end": 149,
+      "tokens": 195,
+      "reason": "source audit",
+      "question": "Which experience paid a later memory dividend?",
+      "normalized_start": 292,
+      "normalized_end": 1072,
+      "slice_sha256": "df5b8f9551a6ec6365d335156be2a1ed3035993bea2090c73beac23f3910c043",
+      "window": [
+        133,
+        155
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 153,
+      "end": 153,
+      "tokens": 125,
+      "reason": "source audit",
+      "question": "What could not be recreated by waiting?",
+      "normalized_start": 0,
+      "normalized_end": 503,
+      "slice_sha256": "a4b7f20026a6281b12cd428587abe66a0db25db538a6278867c5804215c408a2",
+      "window": [
+        153,
+        155
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 153,
+      "end": 153,
+      "tokens": 165,
+      "reason": "source audit",
+      "question": "What changed between the two trips?",
+      "normalized_start": 989,
+      "normalized_end": 1649,
+      "slice_sha256": "e85fefb49f92f61c32b2ce606190baa4e9e7016e7edb26f8376795928ad00b66",
+      "window": [
+        153,
+        153
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 195,
+      "end": 195,
+      "tokens": 125,
+      "reason": "source audit",
+      "question": "How do recollection and repetition change the initial return?",
+      "normalized_start": 1617,
+      "normalized_end": 2117,
+      "slice_sha256": "4a946cbc8e692d0032f8226d245935c52c7f3de3914345e681ea234021c45c03",
+      "window": [
+        195,
+        197
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 591,
+      "end": 595,
+      "tokens": 163,
+      "reason": "source audit",
+      "question": "Is saving a fixed percentage always endorsed?",
+      "normalized_start": 328,
+      "normalized_end": 981,
+      "slice_sha256": "d32872804e9bc083783362fce9eb491ed71934cdd0637a3818ee4ad0e37f2596",
+      "window": [
+        591,
+        598
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 587,
+      "end": 587,
+      "tokens": 179,
+      "reason": "source audit",
+      "question": "What was wrong with extrapolating Joe Farrell’s advice?",
+      "normalized_start": 0,
+      "normalized_end": 716,
+      "slice_sha256": "b27be67e106822e187583e4615272b4ebfe65ecb611956f6deea0fbf62c2c2d1",
+      "window": [
+        587,
+        589
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 493,
+      "end": 493,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "What recipient window is illustrative?",
+      "normalized_start": 156,
+      "normalized_end": 896,
+      "slice_sha256": "7a57406e022606fe9c49ab3237e5b0a900ed7adc9b8981f9da1f04791d7fd93d",
+      "window": [
+        493,
+        495
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 279,
+      "end": 283,
+      "tokens": 170,
+      "reason": "source audit",
+      "question": "How does the lifecycle benchmark move from certainty to uncertainty?",
+      "normalized_start": 1645,
+      "normalized_end": 2325,
+      "slice_sha256": "dff55b4818930c804c02f2c13fac0c6dd9a3e1b3a75f94c13028b9d10e0cff5c",
+      "window": [
+        279,
+        283
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 97,
+      "end": 99,
+      "tokens": 118,
+      "reason": "source audit",
+      "question": "What quantity does life energy measure?",
+      "normalized_start": 236,
+      "normalized_end": 709,
+      "slice_sha256": "c9a03a248ac100448c844f29d26f80125d8e7e5fd7c61e960b2e527150a45fd0",
+      "window": [
+        97,
+        99
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 283,
+      "end": 283,
+      "tokens": 144,
+      "reason": "source audit",
+      "question": "What does uncertain length of life add to the benchmark?",
+      "normalized_start": 24,
+      "normalized_end": 600,
+      "slice_sha256": "1432928a2bd92275664fec6d2f99d622c0c2762a453d0c7af70a9198da063c3c",
+      "window": [
+        283,
+        284
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 531,
+      "end": 531,
+      "tokens": 5,
+      "reason": "source audit",
+      "question": "Which opportunity does lifetime charitable giving preserve?",
+      "normalized_start": 0,
+      "normalized_end": 22,
+      "slice_sha256": "0d18295a7091591da18f4de49af086adeab73c15af02fbee51e7ebfd60aebdbe",
+      "window": [
+        531,
+        531
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 533,
+      "end": 533,
+      "tokens": 193,
+      "reason": "source audit",
+      "question": "What is the timing argument beyond a family transfer?",
+      "normalized_start": 0,
+      "normalized_end": 775,
+      "slice_sha256": "faac478ca8beeae1ef265efece27bdccdc3cbd4ec0b1bfa8dd95a15fcd3922b2",
+      "window": [
+        533,
+        537
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "12",
+      "start": 327,
+      "end": 327,
+      "tokens": 154,
+      "reason": "source audit",
+      "question": "Do the retirement stages describe need or inclination?",
+      "normalized_start": 911,
+      "normalized_end": 1527,
+      "slice_sha256": "dfca6b4b60fb193aabe2952c784794897abf00b25335c4a91c21248ffb3a8b4c",
+      "window": [
+        327,
+        327
+      ],
+      "resolution": "Disposition in references/die-with-zero.md and the corresponding source review. Removed a debt cutoff mistakenly attributed to a retirement passage. Restored the source’s $12,000 case and flagged the unresolved payment-timing discrepancy."
+    },
+    {
+      "source": "13",
+      "start": 429,
+      "end": 429,
+      "tokens": 202,
+      "reason": "source audit",
+      "question": "Is the denominator the policy limit or the required insurance?",
+      "normalized_start": 2044,
+      "normalized_end": 2854,
+      "slice_sha256": "6ae16f476bc6c55f69dd7fc1d32f77a7499be19a73358744e2ee14014d17ee6b",
+      "window": [
+        429,
+        429
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 521,
+      "end": 521,
+      "tokens": 215,
+      "reason": "source audit",
+      "question": "Is the disability percentage applied to earnings or the benefit?",
+      "normalized_start": 2453,
+      "normalized_end": 3316,
+      "slice_sha256": "a8b324306f81b65ec0e25b2621fee2d408635467bc71b32fe3bb352f292a1e6e",
+      "window": [
+        521,
+        521
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 595,
+      "end": 595,
+      "tokens": 247,
+      "reason": "source audit",
+      "question": "Which ledger items explain the reported liabilities?",
+      "normalized_start": 685,
+      "normalized_end": 1675,
+      "slice_sha256": "a2c37a1ad8906c2dfbc997ffac9a51235d7f68f541a5fe424272adb1efcf7be5",
+      "window": [
+        595,
+        595
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 602,
+      "end": 602,
+      "tokens": 218,
+      "reason": "source audit",
+      "question": "Do deposits and withdrawals start at the same point?",
+      "normalized_start": 252,
+      "normalized_end": 1127,
+      "slice_sha256": "b26681b6501b69a775ae98635692eda8ed24a81dfd025b266586a1779a6f264e",
+      "window": [
+        602,
+        602
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 601,
+      "end": 601,
+      "tokens": 220,
+      "reason": "source audit",
+      "question": "Which case dates are explicitly at the beginning?",
+      "normalized_start": 0,
+      "normalized_end": 880,
+      "slice_sha256": "10cef5c409d2fb9043e9a875c7489aa7ed782581bd6a282255585cf436ecb41e",
+      "window": [
+        601,
+        601
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 595,
+      "end": 595,
+      "tokens": 241,
+      "reason": "source audit",
+      "question": "Which figures follow the third liability?",
+      "normalized_start": 1605,
+      "normalized_end": 2570,
+      "slice_sha256": "b5c547a5cfb8e69fc347a99397607c12429d3055f3e95901cf708d0ed4725832",
+      "window": [
+        595,
+        595
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 521,
+      "end": 521,
+      "tokens": 179,
+      "reason": "source audit",
+      "question": "Does a return to disability restart the waiting period?",
+      "normalized_start": 2954,
+      "normalized_end": 3671,
+      "slice_sha256": "da47441b6335a483cfd919d6744eda272f5165ce6ede2395c75bec070ee3b267",
+      "window": [
+        521,
+        521
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 600,
+      "end": 600,
+      "tokens": 140,
+      "reason": "source audit",
+      "question": "When do the 15 annual payments enter the account?",
+      "normalized_start": 0,
+      "normalized_end": 561,
+      "slice_sha256": "34d7cc0db2e23dd5785e0d2ca66dfb0dda03505c8898664af5c2e5024de30b9c",
+      "window": [
+        600,
+        600
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 599,
+      "end": 599,
+      "tokens": 162,
+      "reason": "source audit",
+      "question": "How many years to her retirement?",
+      "normalized_start": 850,
+      "normalized_end": 1500,
+      "slice_sha256": "9245ede31b60eb4d2358de1add5589c71ac1c920344dc7e41b7b50f54906aab2",
+      "window": [
+        599,
+        599
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 594,
+      "end": 594,
+      "tokens": 165,
+      "reason": "source audit",
+      "question": "Are minimum and medical payments included?",
+      "normalized_start": 113,
+      "normalized_end": 775,
+      "slice_sha256": "d47e2589cb9fcc5ec290d98b154344b484eab2b9c6bf383f79e7d95246c824b9",
+      "window": [
+        594,
+        594
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 594,
+      "end": 594,
+      "tokens": 260,
+      "reason": "source audit",
+      "question": "Which entries are in monthly outflows?",
+      "normalized_start": 1999,
+      "normalized_end": 3039,
+      "slice_sha256": "7e0be0083f333c791805c2558510ce8478a9cd0e695aa2266f4a548254c94f1d",
+      "window": [
+        594,
+        594
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 599,
+      "end": 599,
+      "tokens": 105,
+      "reason": "source audit",
+      "question": "How old is Sharon at the projection date?",
+      "normalized_start": 0,
+      "normalized_end": 422,
+      "slice_sha256": "cee6e70c83e91104cc36d2f24e3fc2d9b321a2879e37270b707e562e817daaf3",
+      "window": [
+        599,
+        599
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "13",
+      "start": 521,
+      "end": 521,
+      "tokens": 250,
+      "reason": "source audit",
+      "question": "Are lost earnings of 60 percent from the first $8,000 to $5,000 illustration or a second case?",
+      "normalized_start": 1971,
+      "normalized_end": 2971,
+      "slice_sha256": "92b974e8a5dfbb38d345530da0bec7f44cd30b87615a272eef88f988b8721426",
+      "window": [
+        521,
+        521
+      ],
+      "resolution": "Disposition in references/financial-planning-process.md and the corresponding source review. Contrasted three residual benefit formulas. Rechecked the $5,900 inconsistency against the printed page and independently reconciled the monthly margin."
+    },
+    {
+      "source": "14",
+      "start": 297,
+      "end": 297,
+      "tokens": 198,
+      "reason": "source audit",
+      "question": "How does the retained loss change incentives?",
+      "normalized_start": 0,
+      "normalized_end": 795,
+      "slice_sha256": "b53078bcc02d6c4b6b09db0163c4352d92e108110ad843d1c2186470e46c16be",
+      "window": [
+        297,
+        297
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "14",
+      "start": 325,
+      "end": 325,
+      "tokens": 217,
+      "reason": "source audit",
+      "question": "Which type undermines pooling and why?",
+      "normalized_start": 0,
+      "normalized_end": 868,
+      "slice_sha256": "93a285bf7c2c52ebd043e2a0328c112f46a9435f0f2b2ecb3691667fa0480fe9",
+      "window": [
+        325,
+        325
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "14",
+      "start": 327,
+      "end": 327,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "Does the no-equilibrium conclusion require enough safe types?",
+      "normalized_start": 356,
+      "normalized_end": 1117,
+      "slice_sha256": "e7a7aefa8235867aef09a04c81d67225244a88c82b27977fd85a3390b8769571",
+      "window": [
+        327,
+        327
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "14",
+      "start": 297,
+      "end": 297,
+      "tokens": 188,
+      "reason": "source audit",
+      "question": "Why does the partial contract leave room for entry?",
+      "normalized_start": 816,
+      "normalized_end": 1569,
+      "slice_sha256": "a2c5b4cd8a31644ea5eb9d6d7beb353c2e466be7722cdcbd016535bebce24ee4",
+      "window": [
+        297,
+        297
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "14",
+      "start": 324,
+      "end": 324,
+      "tokens": 166,
+      "reason": "source audit",
+      "question": "Is type independent of conduct?",
+      "normalized_start": 0,
+      "normalized_end": 665,
+      "slice_sha256": "074e0f54200a74b3650d10e360ced1694ff486a313edc86a90581fd988f07c6a",
+      "window": [
+        324,
+        324
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "14",
+      "start": 326,
+      "end": 326,
+      "tokens": 171,
+      "reason": "source audit",
+      "question": "What would a profitable deviation do to the buyer mix?",
+      "normalized_start": 0,
+      "normalized_end": 687,
+      "slice_sha256": "877b3de9d6a5a349867f0ee204614df1a5973eafbcc1a3c151f4b53ee2975094",
+      "window": [
+        326,
+        326
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "14",
+      "start": 298,
+      "end": 298,
+      "tokens": 113,
+      "reason": "source audit",
+      "question": "Which part of risk sharing remains inefficient?",
+      "normalized_start": 26,
+      "normalized_end": 478,
+      "slice_sha256": "df554c09e84e8c591f6fcb8fb721efeeb28b95d9caa09a0989d95736cc79dc47",
+      "window": [
+        298,
+        298
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "14",
+      "start": 8,
+      "end": 8,
+      "tokens": 104,
+      "reason": "source audit",
+      "question": "How many chapters are in the working edition and what follows?",
+      "normalized_start": 0,
+      "normalized_end": 418,
+      "slice_sha256": "e035008f774d74bdcec2cb419e60172b6ee05ab8b60695c0289c5784e6555a59",
+      "window": [
+        8,
+        8
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "14",
+      "start": 11,
+      "end": 11,
+      "tokens": 357,
+      "reason": "source audit",
+      "question": "Which old chapter has been redistributed in this edition?",
+      "normalized_start": 0,
+      "normalized_end": 1430,
+      "slice_sha256": "b1610c93295de838ddae2d4ca585587fac5abef9de8a7a764520c846abe82faa",
+      "window": [
+        11,
+        11
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "14",
+      "start": 6,
+      "end": 6,
+      "tokens": 220,
+      "reason": "source audit",
+      "question": "Is the separately numbered 9a a separate top-level chapter?",
+      "normalized_start": 0,
+      "normalized_end": 880,
+      "slice_sha256": "3a420144b6441f52f9f576979ba490c1149900762f9d11a39c6f6d4debdfc098",
+      "window": [
+        6,
+        6
+      ],
+      "resolution": "Disposition in references/games-and-information.md and the corresponding source review. Computed C3’s positive margin and contrasted repricing a changed pool with a change in effort. Fig. 8.3 is numbered differently in the embedded plate."
+    },
+    {
+      "source": "15",
+      "start": 1019,
+      "end": 1025,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "Which example actually uses a 50% raise-saving share?",
+      "normalized_start": 0,
+      "normalized_end": 760,
+      "slice_sha256": "f31cf00bb6c8b714f54cbabd3d737abbe355a4c1a7c472614d894fc5a573fa5e",
+      "window": [
+        1018,
+        1035
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1041,
+      "end": 1051,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "Are the table and single-raise examples interchangeable?",
+      "normalized_start": 0,
+      "normalized_end": 760,
+      "slice_sha256": "1c6be2370bebea3ed921f578ae2187df58ccbe17e1908e5c790ba98f4179cf45",
+      "window": [
+        1041,
+        1056
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 2817,
+      "end": 2825,
+      "tokens": 173,
+      "reason": "source audit",
+      "question": "What is the period and difference being averaged?",
+      "normalized_start": 0,
+      "normalized_end": 693,
+      "slice_sha256": "f9334b171d16108b4a35c5f43f849c5074cbd14f5853a3798ca7a1d5c83b6c9d",
+      "window": [
+        2817,
+        2825
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 3002,
+      "end": 3010,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "When can the dip rule win?",
+      "normalized_start": 83,
+      "normalized_end": 843,
+      "slice_sha256": "3cf62c6a45fe226b09afe0a2debc9ed583b79e5301c33a9b4f684217e01239af",
+      "window": [
+        2999,
+        3013
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1029,
+      "end": 1031,
+      "tokens": 166,
+      "reason": "source audit",
+      "question": "What fraction belongs to Annie in the one-off raise example?",
+      "normalized_start": 0,
+      "normalized_end": 665,
+      "slice_sha256": "cbc761230f1a328e93cc60f3c27d928def0b79add3d88bfcf8089c2c95915f36",
+      "window": [
+        1029,
+        1035
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1055,
+      "end": 1076,
+      "tokens": 226,
+      "reason": "source audit",
+      "question": "Which assumptions underlie saving half of raises?",
+      "normalized_start": 0,
+      "normalized_end": 904,
+      "slice_sha256": "53e78d3a291e815fe62015a44e17350a7a86483b733a950f2b7219c7deb85bfb",
+      "window": [
+        1055,
+        1076
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 3622,
+      "end": 3632,
+      "tokens": 172,
+      "reason": "source audit",
+      "question": "Which historical counterexample changes the recovery date?",
+      "normalized_start": 0,
+      "normalized_end": 690,
+      "slice_sha256": "185a1bef025eb05c7af98830ab93af4daf853746e1cea435986d48b05d9a1b6c",
+      "window": [
+        3622,
+        3633
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1051,
+      "end": 1053,
+      "tokens": 135,
+      "reason": "source audit",
+      "question": "What real-income and return assumptions define the table?",
+      "normalized_start": 0,
+      "normalized_end": 543,
+      "slice_sha256": "fce3b5e524c4c75d2ff668bfb9de189cbdabb4f25bca2c22709963071f733c75",
+      "window": [
+        1051,
+        1054
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1614,
+      "end": 1618,
+      "tokens": 187,
+      "reason": "source audit",
+      "question": "Does the shortest mean time imply the most reliable target date?",
+      "normalized_start": 290,
+      "normalized_end": 1040,
+      "slice_sha256": "e93f09269de61e03482b4aab642a2d785eec84eb9f7b7d048e5acd928f648983",
+      "window": [
+        1607,
+        1619
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1642,
+      "end": 1644,
+      "tokens": 173,
+      "reason": "source audit",
+      "question": "Which five-year alternative is actually specified?",
+      "normalized_start": 328,
+      "normalized_end": 1022,
+      "slice_sha256": "acf6beced1616d83fe855757bceb9313354015e14ddfdfc986af1335073f0136",
+      "window": [
+        1637,
+        1645
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1480,
+      "end": 1488,
+      "tokens": 171,
+      "reason": "source audit",
+      "question": "Which purchase does the ten-year cost comparison favor?",
+      "normalized_start": 156,
+      "normalized_end": 842,
+      "slice_sha256": "2538959b5e73f9bc02d68430b57ced8c8eca5d539f106746528c866303ed53c4",
+      "window": [
+        1480,
+        1491
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1630,
+      "end": 1638,
+      "tokens": 118,
+      "reason": "source audit",
+      "question": "How often could a saver reach the five-year target late?",
+      "normalized_start": 0,
+      "normalized_end": 474,
+      "slice_sha256": "bad9d3ecd6109f7a607895b2114d46c62103a78464ec97d40337a721e3a244d9",
+      "window": [
+        1630,
+        1638
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 3868,
+      "end": 3872,
+      "tokens": 171,
+      "reason": "source audit",
+      "question": "Is the recommendation about regret or expected return?",
+      "normalized_start": 267,
+      "normalized_end": 953,
+      "slice_sha256": "e05a14178c093e11935ba624b079b437a2c187c0e9b62b5c9584bfd066256f59",
+      "window": [
+        3868,
+        3875
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 2669,
+      "end": 2671,
+      "tokens": 145,
+      "reason": "source audit",
+      "question": "Why allow a small exception to the default?",
+      "normalized_start": 0,
+      "normalized_end": 581,
+      "slice_sha256": "8b3c3225e3798b88d2742b609bd065a05ab3d008416f3da83551f4860e5dc42e",
+      "window": [
+        2669,
+        2672
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 2833,
+      "end": 2833,
+      "tokens": 135,
+      "reason": "source audit",
+      "question": "How does the longer sample change the deployment comparison?",
+      "normalized_start": 0,
+      "normalized_end": 542,
+      "slice_sha256": "83a5e495030ffaddc9ce80879896a1ab8e437381ac9f7fea7ff5ca0c181f44d6",
+      "window": [
+        2833,
+        2837
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 2900,
+      "end": 2908,
+      "tokens": 180,
+      "reason": "source audit",
+      "question": "Does earning interest during deployment eliminate the gap?",
+      "normalized_start": 0,
+      "normalized_end": 721,
+      "slice_sha256": "0bbce50117f7d758e530fda35cf3ec5430b31fa8d8cb8957cc1d2db077d3f19e",
+      "window": [
+        2900,
+        2914
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 2833,
+      "end": 2833,
+      "tokens": 135,
+      "reason": "source audit",
+      "question": "What does the 1920 comparison report?",
+      "normalized_start": 392,
+      "normalized_end": 934,
+      "slice_sha256": "e92187053cb95342d9f89352c5d7c45d63af285e5be17779fd656bd2f82457be",
+      "window": [
+        2833,
+        2833
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 2917,
+      "end": 2924,
+      "tokens": 150,
+      "reason": "source audit",
+      "question": "Which samples and gap use a return on idle cash?",
+      "normalized_start": 229,
+      "normalized_end": 830,
+      "slice_sha256": "874f24bdd63cc1acb020ed62d84e54f9ad94f7f618258f5953c044d24c087c24",
+      "window": [
+        2911,
+        2925
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1007,
+      "end": 1015,
+      "tokens": 155,
+      "reason": "source audit",
+      "question": "When did the larger raise occur and what was already saved?",
+      "normalized_start": 204,
+      "normalized_end": 824,
+      "slice_sha256": "1ea4927baf259d05014325bed8b52c80a242febfdee6c3e1224770ca717f1281",
+      "window": [
+        1007,
+        1017
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 3636,
+      "end": 3638,
+      "tokens": 105,
+      "reason": "source audit",
+      "question": "What exactly is the endpoint in the international loss study?",
+      "normalized_start": 0,
+      "normalized_end": 423,
+      "slice_sha256": "b87c60cce05c477489eb1a4a96b8be949ea7d740c8c7e8c1e56f7430e56be594",
+      "window": [
+        3636,
+        3638
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 1003,
+      "end": 1009,
+      "tokens": 281,
+      "reason": "source audit",
+      "question": "Which after-tax and real-return premises set the starting horizon for Annie?",
+      "normalized_start": 0,
+      "normalized_end": 1127,
+      "slice_sha256": "71bf395ba7728feb798d5764f2a3d540f9fba28ac88cd854828246fdffe05e11",
+      "window": [
+        1003,
+        1009
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 3570,
+      "end": 3578,
+      "tokens": 121,
+      "reason": "source audit",
+      "question": "What nonzero recovery period and remaining price does the annualized gain illustration assume?",
+      "normalized_start": 0,
+      "normalized_end": 487,
+      "slice_sha256": "137d7edbcd6e9376c1cf10a6a6bd91813582b8052280dbfe9e2b3288155c5af8",
+      "window": [
+        3570,
+        3578
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "15",
+      "start": 3538,
+      "end": 3538,
+      "tokens": 56,
+      "reason": "source audit",
+      "question": "How do the examples distinguish the loss percentage from the gain required to regain the old price?",
+      "normalized_start": 0,
+      "normalized_end": 224,
+      "slice_sha256": "855e7585718362be15355f59aa7de84706fee6b526103d3a3cab2e735912006b",
+      "window": [
+        3538,
+        3538
+      ],
+      "resolution": "Disposition in references/just-keep-buying.md and the corresponding source review. Separated a one-time raise from the recurring table. Added a missed-deadline counterexample, cash-return comparator and the rationale for waiting to buy a house."
+    },
+    {
+      "source": "16",
+      "start": 1455,
+      "end": 1455,
+      "tokens": 230,
+      "reason": "source audit",
+      "question": "Which likelihoods were assumptions?",
+      "normalized_start": 0,
+      "normalized_end": 920,
+      "slice_sha256": "70cfdfa542da2749a799c383c6f10673a2687b6d9e141ac7df04d7707235cdf6",
+      "window": [
+        1455,
+        1466
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "16",
+      "start": 764,
+      "end": 764,
+      "tokens": 201,
+      "reason": "source audit",
+      "question": "How do daily scores feed a question score?",
+      "normalized_start": 863,
+      "normalized_end": 1668,
+      "slice_sha256": "b4a993c99fd35bca0dc090dfcd77564b62bfe6d60217605281a351b91e70edad",
+      "window": [
+        761,
+        765
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "16",
+      "start": 598,
+      "end": 600,
+      "tokens": 172,
+      "reason": "source audit",
+      "question": "Why compare forecasters on identical questions?",
+      "normalized_start": 1702,
+      "normalized_end": 2391,
+      "slice_sha256": "9c3eca9eb43d8b3f6670cf15c73e8b42a694396d3c0bfb34e2ae80d2e43e86e9",
+      "window": [
+        596,
+        602
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "16",
+      "start": 1465,
+      "end": 1467,
+      "tokens": 173,
+      "reason": "source audit",
+      "question": "Is an unfavorable hearing sufficient to erase the prior?",
+      "normalized_start": 1182,
+      "normalized_end": 1876,
+      "slice_sha256": "4ac44b01200cddfd51e8268c77770cd094222418ac54b9d1f28e28e27b562104",
+      "window": [
+        1461,
+        1467
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "16",
+      "start": 2170,
+      "end": 2172,
+      "tokens": 174,
+      "reason": "source audit",
+      "question": "Which sign of escalation is independently observable?",
+      "normalized_start": 0,
+      "normalized_end": 698,
+      "slice_sha256": "cfcbc1f6e52779c7d0809296b8a61ce402dcba14f0cb7526e8ff8cecaa966061",
+      "window": [
+        2169,
+        2173
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "16",
+      "start": 1455,
+      "end": 1455,
+      "tokens": 252,
+      "reason": "source audit",
+      "question": "What are the numerical likelihoods and ex ante odds?",
+      "normalized_start": 0,
+      "normalized_end": 1010,
+      "slice_sha256": "938e3fcb40f533d1b573f087c730d5c269c13867a4638f5296d7a0e1887d6b61",
+      "window": [
+        1455,
+        1460
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "16",
+      "start": 1467,
+      "end": 1467,
+      "tokens": 174,
+      "reason": "source audit",
+      "question": "Which information makes a reset better than a small adjustment?",
+      "normalized_start": 0,
+      "normalized_end": 697,
+      "slice_sha256": "d970663d7af38642c7dfed87516aa5f119f867560216942bcd8a165980b97b15",
+      "window": [
+        1467,
+        1471
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "16",
+      "start": 2163,
+      "end": 2163,
+      "tokens": 164,
+      "reason": "source audit",
+      "question": "What narrower event would make broader concern more credible?",
+      "normalized_start": 0,
+      "normalized_end": 657,
+      "slice_sha256": "a9357a88fe4e26f4d4303b80a7630d9c3921f040168041baaea028bd7a031bf9",
+      "window": [
+        2162,
+        2168
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "16",
+      "start": 1457,
+      "end": 1461,
+      "tokens": 347,
+      "reason": "source audit",
+      "question": "What diagnostic weights were posited and was the posterior 83%?",
+      "normalized_start": 1270,
+      "normalized_end": 2659,
+      "slice_sha256": "74053b4d398de7e68d60b2f7ab6b2eb76176cbab22f454c939960c0c395030ed",
+      "window": [
+        1455,
+        1463
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "16",
+      "start": 1467,
+      "end": 1469,
+      "tokens": 74,
+      "reason": "source audit",
+      "question": "What happened after returning to the opening estimate?",
+      "normalized_start": 634,
+      "normalized_end": 932,
+      "slice_sha256": "23882cd940e615d96f628305dd3b464270f796692aad7a907c265743599e7e2d",
+      "window": [
+        1467,
+        1470
+      ],
+      "resolution": "Disposition in references/superforecasting.md and the corresponding source review. Recovered the reset from 95% to 55% and then 15%. Verified that the hearing likelihoods were deliberately assumed and the clustered indicators remained a proposal."
+    },
+    {
+      "source": "18",
+      "start": 1567,
+      "end": 1571,
+      "tokens": 287,
+      "reason": "source audit",
+      "question": "What phase and alternative uses qualify the four percent comparison?",
+      "normalized_start": 32,
+      "normalized_end": 1182,
+      "slice_sha256": "5968f1f46685f2bd2a3260f599e9e55c23fbbb93c19c077e8dddea8355b92924",
+      "window": [
+        1565,
+        1572
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2055,
+      "end": 2055,
+      "tokens": 7,
+      "reason": "source audit",
+      "question": "How do the actual three buckets differ in function?",
+      "normalized_start": 0,
+      "normalized_end": 28,
+      "slice_sha256": "1e4b515935b5dfc77b69d0de3262414fa5306137016ae5400aad849aa46a5f6a",
+      "window": [
+        2055,
+        2055
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2057,
+      "end": 2067,
+      "tokens": 307,
+      "reason": "source audit",
+      "question": "What is in each bucket and which costs depend on timing?",
+      "normalized_start": 0,
+      "normalized_end": 1230,
+      "slice_sha256": "3eb240cadd00433a6902124ba211714047ed095361f2e5bce6d00710d3132298",
+      "window": [
+        2057,
+        2071
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3074,
+      "end": 3079,
+      "tokens": 267,
+      "reason": "source audit",
+      "question": "What conditions are attached to the portfolio guideline?",
+      "normalized_start": 583,
+      "normalized_end": 1653,
+      "slice_sha256": "bfdd7b3355459869e9417c3fac47c11c1e7402a3f6368e6e6e7e2fbfb227a7f3",
+      "window": [
+        3068,
+        3081
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1456,
+      "end": 1456,
+      "tokens": 197,
+      "reason": "source audit",
+      "question": "How is the exposure in the ratio measured?",
+      "normalized_start": 811,
+      "normalized_end": 1601,
+      "slice_sha256": "8e3b61a4f56f81c5ffa483289dd15267508eb0b61449730732ba6c85703f9e16",
+      "window": [
+        1454,
+        1467
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1482,
+      "end": 1484,
+      "tokens": 242,
+      "reason": "source audit",
+      "question": "What is the debt unit used to diagnose in this case?",
+      "normalized_start": 0,
+      "normalized_end": 970,
+      "slice_sha256": "fa59e8a9d88c8edbc4a540a07f47b7a830c00f87268a3b249bab7c4ce1f1f5d1",
+      "window": [
+        1482,
+        1497
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1856,
+      "end": 1860,
+      "tokens": 152,
+      "reason": "source audit",
+      "question": "How does the exact target return differ from a forecast?",
+      "normalized_start": 0,
+      "normalized_end": 610,
+      "slice_sha256": "f9fded0eda454092924a9f7ec1f32a129adea6864d65204b36a2e2fcc8cf8a55",
+      "window": [
+        1856,
+        1863
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 558,
+      "end": 562,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "What makes debt enriching even on the same terms?",
+      "normalized_start": 0,
+      "normalized_end": 740,
+      "slice_sha256": "c89edeacc042e21ff3820876114c15bc7904d76c721c9fce55d04b06ec6741c6",
+      "window": [
+        558,
+        570
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 812,
+      "end": 815,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "What denominator locates a household?",
+      "normalized_start": 0,
+      "normalized_end": 740,
+      "slice_sha256": "126683e45d564e7b79b4c5ba0eb6ccea0a75eab71b9912ae411248a487a2f3a0",
+      "window": [
+        812,
+        815
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1662,
+      "end": 1674,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "What ratio belongs to equilibrium?",
+      "normalized_start": 1706,
+      "normalized_end": 2446,
+      "slice_sha256": "e57533100d4bf4ee05d27481444c26ebfbabd9e4db3af8eae39e8e075734e649",
+      "window": [
+        1658,
+        1674
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2071,
+      "end": 2077,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "Which bucket is optional?",
+      "normalized_start": 0,
+      "normalized_end": 740,
+      "slice_sha256": "7ca0d8fa205920d0562f6432d6b03c73de5f6a506b28490421a8727b8742d499",
+      "window": [
+        2071,
+        2098
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1087,
+      "end": 1089,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "What is lost on early repayment?",
+      "normalized_start": 0,
+      "normalized_end": 740,
+      "slice_sha256": "dddf4307432baf432361a57812e93ea4d2b9c1b020f58839391253deccdc7606",
+      "window": [
+        1087,
+        1095
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1498,
+      "end": 1508,
+      "tokens": 185,
+      "reason": "source audit",
+      "question": "How do assets map to the unit?",
+      "normalized_start": 0,
+      "normalized_end": 740,
+      "slice_sha256": "f8501aa8e9a6383e006c92494980cac7b961e0a4a5fa80433ba6872bc4ac6341",
+      "window": [
+        1497,
+        1510
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2089,
+      "end": 2091,
+      "tokens": 140,
+      "reason": "source audit",
+      "question": "What is the core supposed to hold?",
+      "normalized_start": 0,
+      "normalized_end": 560,
+      "slice_sha256": "0cd7e087325488686498ab48037d86084a8cd7a257fe4c2356d6f6a0e480c6b4",
+      "window": [
+        2089,
+        2096
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2103,
+      "end": 2105,
+      "tokens": 170,
+      "reason": "source audit",
+      "question": "What is optional about the aggressive bucket?",
+      "normalized_start": 0,
+      "normalized_end": 680,
+      "slice_sha256": "4a27a32f7583a403eed7ce1b18a073c1c155f4cfe8c463f5643d64874afec6eb",
+      "window": [
+        2103,
+        2113
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1658,
+      "end": 1658,
+      "tokens": 182,
+      "reason": "source audit",
+      "question": "What is the actual debt ratio at equilibrium?",
+      "normalized_start": 308,
+      "normalized_end": 1038,
+      "slice_sha256": "52ad48a30c89e4af385263bd6619c6b2fabf75a087622dc517c2301ad06e1f04",
+      "window": [
+        1658,
+        1665
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1757,
+      "end": 1761,
+      "tokens": 197,
+      "reason": "source audit",
+      "question": "Which situations change the case for having no debt?",
+      "normalized_start": 0,
+      "normalized_end": 790,
+      "slice_sha256": "18c91ff13ace7c526e93a098baf2934b56705a9706589211c14238b70ff0368e",
+      "window": [
+        1757,
+        1766
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2346,
+      "end": 2353,
+      "tokens": 192,
+      "reason": "source audit",
+      "question": "What saving path did the study hold fixed?",
+      "normalized_start": 656,
+      "normalized_end": 1426,
+      "slice_sha256": "f6901b9c752831467cf2ec9eb5cd35871d8386ba03a8db70731ed9346245a580",
+      "window": [
+        2346,
+        2357
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3073,
+      "end": 3074,
+      "tokens": 139,
+      "reason": "source audit",
+      "question": "What is the minimum reserve source when the loan is 25%?",
+      "normalized_start": 422,
+      "normalized_end": 978,
+      "slice_sha256": "9a84872e1a8bf3ca4e50c64643218b71456258edf3c0b9905d60ce281be7fa79",
+      "window": [
+        3069,
+        3075
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1687,
+      "end": 1697,
+      "tokens": 207,
+      "reason": "source audit",
+      "question": "Which side of the balance sheet does the late phase scale?",
+      "normalized_start": 680,
+      "normalized_end": 1510,
+      "slice_sha256": "d40ff9e289ce01bd24d0653048def5575d8b6557a4e9bc7db39036201b4dfade",
+      "window": [
+        1675,
+        1699
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 568,
+      "end": 568,
+      "tokens": 165,
+      "reason": "source audit",
+      "question": "Which terms make a working loan different from elective debt?",
+      "normalized_start": 170,
+      "normalized_end": 830,
+      "slice_sha256": "03a1c5da1a821869e2133676bcabe8b4117c37746ab1727df63718230487b6dd",
+      "window": [
+        567,
+        573
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 580,
+      "end": 580,
+      "tokens": 142,
+      "reason": "source audit",
+      "question": "How is tax benefit factored into an avoided cost?",
+      "normalized_start": 0,
+      "normalized_end": 570,
+      "slice_sha256": "6edd5875ea63a1899f71905dfec7c094db39d05d9c89ae5efe3f8071a9973289",
+      "window": [
+        580,
+        583
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2111,
+      "end": 2111,
+      "tokens": 212,
+      "reason": "source audit",
+      "question": "Who is included in the aggressive-investment exception?",
+      "normalized_start": 0,
+      "normalized_end": 848,
+      "slice_sha256": "1d651c18bc344dcec14f22f9237aee316189a2907d668c320905108dc24b1d29",
+      "window": [
+        2111,
+        2112
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3480,
+      "end": 3505,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "What assumptions drive the three illustrations?",
+      "normalized_start": 0,
+      "normalized_end": 762,
+      "slice_sha256": "9874d90d9ec0c1db0067b685a1f981622530caf3e8137be5d51a10c91286b94b",
+      "window": [
+        3480,
+        3506
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2111,
+      "end": 2111,
+      "tokens": 172,
+      "reason": "source audit",
+      "question": "Which two investors can justify the extra risk?",
+      "normalized_start": 1179,
+      "normalized_end": 1869,
+      "slice_sha256": "407c5ea201c13ad74b2a3fbef25de8038ddfed937a349450641d4cc4150a5fc1",
+      "window": [
+        2111,
+        2111
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3507,
+      "end": 3528,
+      "tokens": 168,
+      "reason": "source audit",
+      "question": "What decision separates the three families?",
+      "normalized_start": 0,
+      "normalized_end": 675,
+      "slice_sha256": "f556cf4c4a583ee33561e26ae8658969321efaff403d26e22d0cb32efe463a06",
+      "window": [
+        3506,
+        3528
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2360,
+      "end": 2366,
+      "tokens": 172,
+      "reason": "source audit",
+      "question": "How does a rising rate change the result?",
+      "normalized_start": 113,
+      "normalized_end": 803,
+      "slice_sha256": "18e7f870e4907252e707f04f4e0c299aa5a477151dcb2d1884407d8251f43ba9",
+      "window": [
+        2359,
+        2370
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3577,
+      "end": 3601,
+      "tokens": 226,
+      "reason": "source audit",
+      "question": "Which payment and saving alternatives did the appendix compare?",
+      "normalized_start": 0,
+      "normalized_end": 906,
+      "slice_sha256": "55108f178a18b9936a0ad21b5af42ab9fbce8e2cb24e9a8823ad01902c2fed8c",
+      "window": [
+        3577,
+        3601
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3616,
+      "end": 3621,
+      "tokens": 87,
+      "reason": "source audit",
+      "question": "Does an interest-only path amortize?",
+      "normalized_start": 0,
+      "normalized_end": 351,
+      "slice_sha256": "dfd6d7fe32f089b34a928faa90430c87280fdac092b82d3fe844050012ec1056",
+      "window": [
+        3616,
+        3621
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3540,
+      "end": 3554,
+      "tokens": 154,
+      "reason": "source audit",
+      "question": "How are the contributions redirected after payment in full?",
+      "normalized_start": 167,
+      "normalized_end": 785,
+      "slice_sha256": "e8216dea62381e96f3d521fb90425d8506fd62214c4c066f85cdc7117c1d97a0",
+      "window": [
+        3534,
+        3554
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 568,
+      "end": 568,
+      "tokens": 178,
+      "reason": "source audit",
+      "question": "Which loans may fall into either working or enriching categories?",
+      "normalized_start": 557,
+      "normalized_end": 1271,
+      "slice_sha256": "a1da902ae2e0dd9f47c0b671dccf104292834e641c3d6789a0c58eb957933684",
+      "window": [
+        568,
+        573
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2105,
+      "end": 2105,
+      "tokens": 143,
+      "reason": "source audit",
+      "question": "What makes a high return assumption attractive but fragile?",
+      "normalized_start": 0,
+      "normalized_end": 575,
+      "slice_sha256": "2556f9baabe4413ac082f1659a1159c5e105fd300a3feb52b9c6914200dbb8a1",
+      "window": [
+        2105,
+        2107
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3199,
+      "end": 3199,
+      "tokens": 157,
+      "reason": "source audit",
+      "question": "What cost does a fixed fifteen-year term impose?",
+      "normalized_start": 0,
+      "normalized_end": 630,
+      "slice_sha256": "f93d70d874f12a8f190d25d3a2ed7d0a24e8771fcf70c9957b9b5ab44dc48cd7",
+      "window": [
+        3199,
+        3205
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 769,
+      "end": 771,
+      "tokens": 168,
+      "reason": "source audit",
+      "question": "Which common payment can be misleading?",
+      "normalized_start": 52,
+      "normalized_end": 725,
+      "slice_sha256": "7daa689cf7cdfd0a6ab51f72ee15ad81a88987ce387c6f0fc341edfba1fe6cbe",
+      "window": [
+        769,
+        780
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3305,
+      "end": 3309,
+      "tokens": 35,
+      "reason": "source audit",
+      "question": "What savings rule is presented in the young-borrower guide?",
+      "normalized_start": 0,
+      "normalized_end": 142,
+      "slice_sha256": "eda03cae4caed9c43ebfbb6352566d4e00f5af6e9d9d6713d7d15c2d41015958",
+      "window": [
+        3305,
+        3309
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 2536,
+      "end": 2546,
+      "tokens": 121,
+      "reason": "source audit",
+      "question": "How does the conclusion reconcile bad debt with starting a reserve?",
+      "normalized_start": 0,
+      "normalized_end": 486,
+      "slice_sha256": "061a13135aa0bbcfb80e6dab23bc0c61ac4b694cd54110cf5fbb93aa5976bdb9",
+      "window": [
+        2536,
+        2546
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 3199,
+      "end": 3203,
+      "tokens": 162,
+      "reason": "source audit",
+      "question": "Does the 15-year mortgage comparison include a counterexample?",
+      "normalized_start": 244,
+      "normalized_end": 894,
+      "slice_sha256": "d32397e8004311e9f4d2a88ad459a0fc9be517fbddd83248d9b27d7d7ac05683",
+      "window": [
+        3199,
+        3203
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 835,
+      "end": 838,
+      "tokens": 141,
+      "reason": "source audit",
+      "question": "How is the debt ratio defined?",
+      "normalized_start": 0,
+      "normalized_end": 564,
+      "slice_sha256": "59f0d826d0f26036706ae9ff3333f537d6c4748d5768167fc927590b260e1027",
+      "window": [
+        835,
+        852
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "18",
+      "start": 1668,
+      "end": 1685,
+      "tokens": 225,
+      "reason": "source audit",
+      "question": "Which target, current balance and asset base appear in Table 4.7?",
+      "normalized_start": 0,
+      "normalized_end": 900,
+      "slice_sha256": "bfb7b7614d859b5b534a454298373ab4c949c288316a5f0c7db21b9f0d26ff3b",
+      "window": [
+        1668,
+        1685
+      ],
+      "resolution": "Disposition in references/value-of-debt.md and the corresponding source review. Corrected all three bucket names and functions. Replaced mandatory leverage limits with the original calculation and restored the context of the rate bands."
+    },
+    {
+      "source": "19",
+      "start": 193,
+      "end": 197,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "What assets enter the spending example?",
+      "normalized_start": 1387,
+      "normalized_end": 2147,
+      "slice_sha256": "c186c1028eeebe55d9269f3e6228249b20e81112f99d7d68827994162622fc00",
+      "window": [
+        191,
+        203
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 257,
+      "end": 257,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "What does the opportunity filter screen?",
+      "normalized_start": 557,
+      "normalized_end": 1317,
+      "slice_sha256": "de44297076ac86eee97522e06d0ea975991195645626fc52cf6c7342c0a9852e",
+      "window": [
+        257,
+        276
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 708,
+      "end": 710,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "What is required for the stopping example?",
+      "normalized_start": 0,
+      "normalized_end": 760,
+      "slice_sha256": "653fee564044aa8cc5f0af6203c58d93565a0febf42553741c61b7d9e97eabb0",
+      "window": [
+        707,
+        717
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 1168,
+      "end": 1168,
+      "tokens": 190,
+      "reason": "source audit",
+      "question": "Which periods, households and limits matter?",
+      "normalized_start": 0,
+      "normalized_end": 760,
+      "slice_sha256": "d1fdfd79255341a854d754d85cce03ce77b7eb1f49fa0b38041f2b9588bb8fb0",
+      "window": [
+        1168,
+        1187
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 203,
+      "end": 205,
+      "tokens": 210,
+      "reason": "source audit",
+      "question": "Is the liquid figure all brokerage assets?",
+      "normalized_start": 0,
+      "normalized_end": 841,
+      "slice_sha256": "ab55f8400ab0ed66ffea3f664683f6a4d760ad92e8f098797a7d1ef8413a23e4",
+      "window": [
+        203,
+        211
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 726,
+      "end": 728,
+      "tokens": 245,
+      "reason": "source audit",
+      "question": "What did a falling and rising Level 3 group actually look like?",
+      "normalized_start": 946,
+      "normalized_end": 1927,
+      "slice_sha256": "003a744eaf6a440cddb13debde792c5c50d7195f758d3d6cff0dbc758b412bb0",
+      "window": [
+        726,
+        733
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 1140,
+      "end": 1140,
+      "tokens": 230,
+      "reason": "source audit",
+      "question": "Which levels and periods are absent in the panel?",
+      "normalized_start": 689,
+      "normalized_end": 1612,
+      "slice_sha256": "bd2d9679a1994c273fbeda194a9d84394db9c11f78611c4ea3b93f2504073a38",
+      "window": [
+        1140,
+        1145
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 259,
+      "end": 263,
+      "tokens": 32,
+      "reason": "source audit",
+      "question": "Is the amount in the screen gross earnings or a net-worth gain?",
+      "normalized_start": 0,
+      "normalized_end": 131,
+      "slice_sha256": "34707e8461e463f982156fa3758acc5378e507df645714956d0a68ee49a777f2",
+      "window": [
+        259,
+        263
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 257,
+      "end": 257,
+      "tokens": 160,
+      "reason": "source audit",
+      "question": "Does the screen depend on the size of net worth?",
+      "normalized_start": 1019,
+      "normalized_end": 1662,
+      "slice_sha256": "b1d4a80fab3a15436ebda51333539bea5a90e4de795a02ca7db919e96318c6f4",
+      "window": [
+        257,
+        258
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 732,
+      "end": 732,
+      "tokens": 165,
+      "reason": "source audit",
+      "question": "Which household comparison shows expenditure distinctions?",
+      "normalized_start": 0,
+      "normalized_end": 662,
+      "slice_sha256": "a8452feaf01830b8af1af46a465ac7ddbba44f4d90413be5cf9603d2e6f354b9",
+      "window": [
+        732,
+        733
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 1168,
+      "end": 1168,
+      "tokens": 162,
+      "reason": "source audit",
+      "question": "What high-end exception survives the longer window?",
+      "normalized_start": 448,
+      "normalized_end": 1097,
+      "slice_sha256": "6053b72f2abf82345b187f04e70efef3b64e202d9735a1165c7799477f2e955b",
+      "window": [
+        1168,
+        1171
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 528,
+      "end": 534,
+      "tokens": 175,
+      "reason": "source audit",
+      "question": "Which obstacle changed the rebuilding challenge?",
+      "normalized_start": 1671,
+      "normalized_end": 2371,
+      "slice_sha256": "e64cf11b98db1dc3c2c287b66068d28a8233d06f076cb6200f5f358b1c1d8860",
+      "window": [
+        528,
+        535
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 1144,
+      "end": 1144,
+      "tokens": 171,
+      "reason": "source audit",
+      "question": "What does the transition sample exclude?",
+      "normalized_start": 45,
+      "normalized_end": 731,
+      "slice_sha256": "20ac44a7bcd9241598b174b9e827b7e01487f9df643cae2eaaf203f758139d3f",
+      "window": [
+        1144,
+        1145
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 1144,
+      "end": 1144,
+      "tokens": 122,
+      "reason": "source audit",
+      "question": "Which group provides the denominator in a ten-year transition?",
+      "normalized_start": 529,
+      "normalized_end": 1019,
+      "slice_sha256": "2716e6cfa29fe88941ff3a4dbd990a4fe174e999e7494adaeba46a9d4788a5bd",
+      "window": [
+        1144,
+        1144
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 161,
+      "end": 161,
+      "tokens": 187,
+      "reason": "source audit",
+      "question": "What spending freedoms do the labels signify?",
+      "normalized_start": 0,
+      "normalized_end": 748,
+      "slice_sha256": "e5bdeeae1f2e8a0838e02fc012fbb16883a13837c30c97ff0c5a7c4e12539cc0",
+      "window": [
+        161,
+        165
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 205,
+      "end": 205,
+      "tokens": 139,
+      "reason": "source audit",
+      "question": "How does the author resolve the ambiguity in immediately available wealth?",
+      "normalized_start": 548,
+      "normalized_end": 1105,
+      "slice_sha256": "74d5d55037ce32496e6a994fea06bda302521668c287813ce5e9ac452719b95f",
+      "window": [
+        205,
+        206
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    },
+    {
+      "source": "19",
+      "start": 806,
+      "end": 810,
+      "tokens": 175,
+      "reason": "source audit",
+      "question": "Which founders were in the age comparison?",
+      "normalized_start": 0,
+      "normalized_end": 702,
+      "slice_sha256": "855361240a3973f334171f796d057290bd039b607f79175dce0d599ea8fd9860",
+      "window": [
+        806,
+        811
+      ],
+      "resolution": "Disposition in references/wealth-ladder.md and the corresponding source review. Recovered the panel dates, denominator and missing sixth level. Distinguished the 1984–94 income comparison from 1999–2021 spending and the two classifications of a single household."
+    }
+  ]
+}

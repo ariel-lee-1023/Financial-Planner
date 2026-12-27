@@ -1,5 +1,7 @@
 # Household risk, uncertainty and implementation · 2026-12-26
 
+> For the [27 December review](source-review-2026-12-27.md) and [current sizes](allocation-2026-12-27.md), follow these links. The later review includes both Anderson and Perkins and revisits the numerical examples. The earlier record follows.
+
 ## Scope and provenance
 
 Nine sources feed the existing descriptive modules and the separate synthesis. Three new books supply economic risk bearing, insurance incentives and forecast calibration. Two existing references were rebuilt from the original sources. The September review of two accumulation sources is preserved below. Anderson and Perkins were retained as existing material without a new source pass.

@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-26",
+  "revision": "2026-12-27",
   "source_language": "English",
   "default_language_basis": "All represented source modules are English; explicit user language overrides remain supported.",
   "sources": [
@@ -151,8 +151,36 @@
         64596
       ],
       "target": "references/financial-planning-process.md"
+    },
+    {
+      "id": "die-with-zero",
+      "title": "Die with Zero",
+      "author": "Bill Perkins",
+      "edition_year": 2020,
+      "language": "English",
+      "filename": "Die-with-Zero-Bill-Perkins.md",
+      "sha256": "31ae91787b33a48c27527af82bc1fde11ccf7ce8af089031ed05b159b348b55d",
+      "format": "Markdown",
+      "estimated_full_source_tokens": 91108,
+      "chapters_from_toc": 9,
+      "target": "references/die-with-zero.md"
+    },
+    {
+      "id": "value-of-debt",
+      "title": "The Value of Debt in Building Wealth",
+      "author": "Thomas J. Anderson",
+      "edition_year": 2017,
+      "language": "English",
+      "filename": "The-value-of-debt-in-building-wealth-creating-your-glide-path-to-a-healthy-finan.md",
+      "sha256": "6b3489a613c2492c38d2429b3f2d05950a5a5ed10feeed426a08778b59c9165d",
+      "format": "Markdown",
+      "estimated_full_source_tokens": 120630,
+      "chapters_from_toc": 7,
+      "target": "references/value-of-debt.md"
     }
   ],
   "extraction": "Books-to-Skill-Refs. Separate extraction coordinates by run. The Leimberg reading ledger uses one line per original PDF leaf. See coverage-audit.md for reconstruction and display limits.",
-  "scope": "Seven reviewed source records across the September and December revisions. Two legacy modules, Anderson and Perkins, are carried forward without a new source review."
+  "scope": "Nine books and one separate synthesis. The present review recovers two source texts absent from the earlier seven records. Earlier extraction coordinates remain local to their original runs.",
+  "review_file": "review-2026-12-27/inputs.json",
+  "writing_language": "English"
 }

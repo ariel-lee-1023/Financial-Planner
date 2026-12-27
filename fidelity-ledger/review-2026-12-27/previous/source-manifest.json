@@ -1,0 +1,158 @@
+{
+  "revision": "2026-12-26",
+  "source_language": "English",
+  "default_language_basis": "All represented source modules are English; explicit user language overrides remain supported.",
+  "sources": [
+    {
+      "id": "just-keep-buying",
+      "title": "Just Keep Buying: Proven Ways to Save Money and Build Your Wealth",
+      "author": "Nick Maggiulli",
+      "edition_year": 2022,
+      "filename": "Just-Keep-Buying-Proven-ways-to-save-money-and-build-your-wealth-Nick-Maggiulli.md",
+      "sha256": "32bd705349a62a6f966e76f0e8907a6f80268604ff5da955bb3a1d061db90693",
+      "format": "Markdown",
+      "estimated_full_source_tokens": 91377,
+      "estimated_pages": 203,
+      "page_count_is_estimate": true,
+      "chapters_from_toc": 21,
+      "extraction_detected_chapters": 0,
+      "source_span_in_extraction": [
+        4,
+        4733
+      ],
+      "target": "references/just-keep-buying.md"
+    },
+    {
+      "id": "wealth-ladder",
+      "title": "The Wealth Ladder: Proven Strategies for Every Step of Your Financial Life",
+      "author": "Nick Maggiulli",
+      "edition_year": 2025,
+      "filename": "The-Wealth-Ladder-Proven-Strategies-for-Every-Step-of-Your-Financial-Life-Nick-M.md",
+      "sha256": "cb560bc0c4ce6a03ff63d9ddde83e6fccd5dacd19a9fcd6bd0f8dd85653a3e71",
+      "format": "Markdown",
+      "estimated_full_source_tokens": 87112,
+      "estimated_pages": 194,
+      "page_count_is_estimate": true,
+      "chapters_from_toc": 13,
+      "extraction_detected_chapters": 1,
+      "source_span_in_extraction": [
+        4737,
+        6533
+      ],
+      "target": "references/wealth-ladder.md"
+    },
+    {
+      "id": "sowell",
+      "filename": "Basic Economics A Common Sense Guide to the Economy 4th Edition (Thomas Sowell).epub",
+      "format": "epub",
+      "sha256": "8b0d09ef0ef1adcf1d2fc6fb1d906f9cc1314a432274492610703a62887da7f2",
+      "bytes": 968748,
+      "estimated_full_source_tokens": 415530,
+      "source_span_in_extraction": [
+        4,
+        7556
+      ],
+      "target": "references/basic-economics.md",
+      "original": "Basic Economics A Common Sense Guide to the Economy 4th Edition (Thomas Sowell).epub",
+      "original_sha256": "8b0d09ef0ef1adcf1d2fc6fb1d906f9cc1314a432274492610703a62887da7f2",
+      "title": "Basic Economics: A Common Sense Guide to the Economy",
+      "author": "Thomas Sowell",
+      "edition_year": 2011,
+      "chapters_from_toc": 26,
+      "extraction_detected_chapters": 27,
+      "page_count_is_estimate": true,
+      "estimated_pages": 923,
+      "edition_note": "Fourth edition, copyright 2011, EPUB package date 2010-11-16."
+    },
+    {
+      "id": "tetlock",
+      "filename": "Superforecasting The Art and Science of Prediction (Philip E. Tetlock, Dan Gardner).md",
+      "format": "md",
+      "sha256": "3de3be9ea73c7306d65dbafa485508fef21a29eeba0cfddf193aa2f9b4783387",
+      "bytes": 672312,
+      "estimated_full_source_tokens": 165344,
+      "source_span_in_extraction": [
+        4,
+        3626
+      ],
+      "target": "references/superforecasting.md",
+      "original": "Superforecasting The Art and Science of Prediction (Philip E. Tetlock, Dan Gardner).epub",
+      "original_sha256": "15af4e0b92d59266e465637093a638edb185f9608eeae51180267de6b70e812e",
+      "title": "Superforecasting: The Art and Science of Prediction",
+      "author": "Philip E. Tetlock and Dan Gardner",
+      "edition_year": 2015,
+      "chapters_from_toc": 12,
+      "extraction_detected_chapters": 0,
+      "page_count_is_estimate": true,
+      "estimated_pages": 367
+    },
+    {
+      "id": "brealey",
+      "filename": "ISE-EBook-Online-Access-for-Principles-of-Corporate-Finance-etc.md",
+      "format": "md",
+      "sha256": "b1310a9d5a47b49a8f680b7697b5515eb5bb24083efaf94af39e52ba8b8f7766",
+      "bytes": 3563961,
+      "estimated_full_source_tokens": 881493,
+      "source_span_in_extraction": [
+        4,
+        31233
+      ],
+      "target": "references/corporate-finance.md",
+      "original": "ISE EBook Online Access for Principles of Corporate Finance ( etc.) .pdf",
+      "original_sha256": "e3393d7f323510e1f2e568198fee2407e312ab3fe38f6d7de3a09c552ee12744",
+      "title": "Principles of Corporate Finance",
+      "author": "Richard A. Brealey, Stewart C. Myers, Franklin Allen and Alex Edmans",
+      "edition_year": 2023,
+      "chapters_from_toc": 34,
+      "extraction_detected_chapters": 5,
+      "page_count_is_estimate": false,
+      "estimated_pages": 1057
+    },
+    {
+      "id": "rasmusen",
+      "filename": "Games and Information (Rasmusen E.).pdf",
+      "format": "pdf",
+      "sha256": "c149a64ad50ee75ea4eed14b1725730672c5dc3aa0d00b678aa6534c09c78ae6",
+      "bytes": 6009015,
+      "estimated_full_source_tokens": 274677,
+      "source_span_in_extraction": [
+        4,
+        239155
+      ],
+      "target": "references/games-and-information.md",
+      "original": "Games and Information (Rasmusen E.).pdf",
+      "original_sha256": "c149a64ad50ee75ea4eed14b1725730672c5dc3aa0d00b678aa6534c09c78ae6",
+      "title": "Games and Information: An Introduction to Game Theory",
+      "author": "Eric Rasmusen",
+      "edition_year": 2000,
+      "chapters_from_toc": 15,
+      "extraction_detected_chapters": 3,
+      "page_count_is_estimate": false,
+      "estimated_pages": 563,
+      "edition_note": "Third edition working text, date on contents page. Includes separately numbered 9a in 15 chapters."
+    },
+    {
+      "id": "leimberg",
+      "title": "The Tools & Techniques of Financial Planning",
+      "author": "Stephan R. Leimberg, Michael S. Jackson and Martin J. Satinsky",
+      "edition_year": 2017,
+      "edition_note": "12th edition, The National Underwriter Company, ISBN 978-1-945424-42-7",
+      "filename": "The tools  techniques of financial planning (Leimberg, Stephan R).pdf",
+      "format": "pdf",
+      "sha256": "666afb7b3b0d4564422a51b2357308882b4f32f0c9579ae5c87995a8cf35c5d8",
+      "bytes": 60431867,
+      "estimated_full_source_tokens": 544987,
+      "estimated_pages": 668,
+      "page_count_is_estimate": false,
+      "chapters_from_toc": 31,
+      "extraction_detected_chapters": 39,
+      "source_span_in_extraction": [
+        4,
+        64596
+      ],
+      "target": "references/financial-planning-process.md"
+    }
+  ],
+  "extraction": "Books-to-Skill-Refs. Separate extraction coordinates by run. The Leimberg reading ledger uses one line per original PDF leaf. See coverage-audit.md for reconstruction and display limits.",
+  "scope": "Seven reviewed source records across the September and December revisions. Two legacy modules, Anderson and Perkins, are carried forward without a new source review."
+}

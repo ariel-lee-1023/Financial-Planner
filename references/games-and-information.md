@@ -1,6 +1,6 @@
 # Games and Information: An Introduction to Game Theory — Eric Rasmusen
 
-**Format**: PDF | **Pages**: 563 PDF leaves | **Sections**: 3 selected chapters (7–9) | **Depth**: study
+**Format**: PDF | **Pages**: 563 PDF leaves | **Sections**: 15 chapters including 9a, selected chapters 7–9 | **Depth**: study
 
 **Source**: Third-edition working text, Basil Blackwell, contents dated February 2, 2000. PDF numbers count from the cover. The section numbers follow the chapter text.
 
@@ -38,6 +38,8 @@ If care can be required, full coverage at the careful loss rate is feasible. If 
 
 In Insurance Game III, theft risk is a privately known type. Conduct cannot change it. For a premium x and indemnity y, expected insurer profit is x minus the theft probability among buyers times y. With 60% Safe at a theft probability of 0.50 and 40% Unsafe at 0.75, the average is 0.60 **only if the pool retains that composition**. (Table 9.1.)
 
+For full indemnity of 12, the zero-profit price is 6 with Safe customers only, 9 with Unsafe customers only and 7.2 with both in the stated proportions. If the Safe group leaves, the old pooled price falls short by 1.8 per remaining policy even though nobody’s theft probability changed. This is the arithmetic of Table 9.1 (PDF 324).
+
 1. **Pooling.** A rival can offer terms that attract the safer buyers alone. Their lower claim cost makes the deviation profitable even when the original pool broke even. This is cream skimming. (Figure 9.5.)
 2. **Separation.** In the candidate competitive equilibrium the high-risk type gets full coverage at its own high price. A lower-risk full-coverage contract at its own price attracts both groups and loses money. Partial coverage can give the safer group the most insurance consistent with keeping the higher-risk group in its own contract. (Figure 9.6.)
 3. **Failure of separation.** With sufficiently many safer buyers, a pooled offer can profitably displace the separating pair. That offer remains vulnerable to cream skimming. This version of the competitive game can lack a pure-strategy equilibrium. The conclusion depends on type proportions, available offers and market structure. (Figure 9.7.)
@@ -49,6 +51,8 @@ Selection can also operate without any new random event. In Lemons II, better-qu
 **Smith's car, Insurance Games I and II.** When care is observable, the theft probability is 0.50 and a premium of 6 covers an indemnity of 12. Both wealth outcomes equal 6. Once care is hidden, full protection makes carelessness attractive. At a probability of 0.75 the same contract now costs the insurer an expected 9 in claims. Charging 9 restores break-even but leaves wealth of 3 in either state, which Smith in this illustration prefers to avoid by remaining uninsured.
 
 Contract C3 charges 6 and pays 8. Wealth becomes 6 without theft and 2 with theft. On this single fixed loss of 12, a deductible of 4 and a one-third policyholder share produce the same indemnity. Smith resumes care. C3 illustrates feasibility. Competition then pushes coverage toward C5, retaining only enough exposure to sustain care under the assumed slight preference for carelessness. (§8.5, PDF 292–298, Figures 8.1–8.3.)
+
+Once Smith is careful, C3 costs the insurer 0.50 × 8 = 4 in expected claims against 6 in premium. The surplus of 2 explains why that feasible contract leaves room for competition. C4 illustrates break-even with care. C5 approaches full insurance subject to keeping the incentive. C3’s deductible and percentage share coincide only for the specified loss size. (§8.5, PDF 297–298, text for Figure 8.3.)
 
 ## Decision Rules & Judgment
 

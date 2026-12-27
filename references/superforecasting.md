@@ -31,12 +31,16 @@ For hypothesis H and evidence D, **posterior odds = prior odds × likelihood rat
 
 Preserve earlier information while incorporating fresh evidence. Small pieces of news often call for small updates. A highly diagnostic development can justify a large jump. In Tim Minto's forecast history, the path toward the correct outcome included reversals. Neither the frequency nor the size of his revisions is a prescribed schedule. (Ch. 7, “Captain Minto,” update chart.)
 
+Doug Lorch had raised an Arctic sea-ice forecast from 55% to 95% on one report. New observations and a twelve-year comparison called the report itself into question. He returned to 55%, then went to 15%, and only afterward resumed smaller updates. When the reason for a jump fails, retaining that jump as the starting point gives the discredited evidence continuing weight. (Ch. 7, lines 1467–1471.)
+
 ### Keep score and learn from outcomes — chs. 3–4, 8, 12
 
 - **Calibration** compares the observed event frequency with the probabilities assigned across many forecasts. If events assigned 70% occur about seven times in ten, that part of the record is calibrated. Rare events and changing conditions can leave too few comparable observations. (Ch. 3, pp. 60–62.)
 - **Resolution** distinguishes situations where the event tends to happen from those where it rarely does. A calibrated forecaster who stays between 40% and 60% can discriminate poorly. A forecaster who remains calibrated while accurately distinguishing much higher and lower chances provides more information. (Ch. 3, paired plots, pp. 62–63.)
-- **Brier score.** Lower scores indicate smaller forecast errors. On the book's binary, two-outcome scale, a perfectly correct forecast scores 0, even odds score 0.5 and certainty on the wrong outcome scores 2. Compare like questions over the same periods against a credible benchmark, such as no change or a competing consensus. A simple rule can beat an impressive-looking score on easy questions. (Ch. 3, pp. 64–66, note 17.)
+- **Brier score.** Lower scores indicate smaller forecast errors. On the binary scale that sums the squared errors for both outcomes, a perfectly correct forecast scores 0, even odds score 0.5 and certainty on the wrong outcome scores 2. Compare like questions over the same periods against a credible benchmark, such as no change or a competing consensus. A simple rule can beat an impressive-looking score on easy questions. (Ch. 3, pp. 64–66, note 17.)
 - **Forecast history.** Record the reasons for each estimate when making it. In the tournament, the last forecast stood until updated and the intervening days counted. Reviewing only the last call loses the earlier path. Examine successes for offsetting errors and failures for reasonable judgments that happened to lose. (Ch. 4, tournament scoring, ch. 8, “Analyze and Adjust,” appendix §§8–11.)
+
+- **Difficulty of the questions.** A score of 0.2 means different things for weather in predictable Phoenix and variable Springfield, Missouri. Comparing two records requires establishing what a simple method could achieve on each set of events. (Ch. 3, p. 66.)
 - **Cost of error.** Ordinary Brier scoring treats false alarms and misses symmetrically. The costs of acting on them may be very different. Any change to scoring incentives belongs in the rules announced before forecasting. (Ch. 12, p. 261.)
 
 ### Plan beyond the forecast horizon — chs. 11–12

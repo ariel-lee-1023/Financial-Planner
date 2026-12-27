@@ -55,7 +55,7 @@ Fixed-date goals need dependable funding. I test simultaneous income loss and ma
 
 I classify a liability by what it does to the household. Oppressive debt consumes capacity; working debt finances an asset or purpose at a manageable cost; potentially enriching debt preserves useful liquidity within a balance sheet that can support it. The label follows from the rate, terms, purpose, security, and ability to service or repay it. It does not come from the product name or from an assumption that all borrowing is either irresponsible or clever.
 
-I compare repayment with the alternative use of cash on a consistent after-tax and risk basis. Avoided borrowing costs are different from an uncertain investment return. I count a tax benefit only when it is actually available, include fees or repayment restrictions that matter, and choose a risk-appropriate opportunity cost. Net present value helps compare cash-flow plans; it does not erase their liquidity, concentration, or behavioral risks. Corporate-finance formulas are tools to adapt, not a household's automatic discount rate.
+I compare repayment with the alternative use of cash on a consistent after-tax and risk basis. I check the first payment date, fees and restrictions, and count a tax benefit only if available. A target loan divided by investment assets answers a different question from current debt divided by all assets. I name both amounts before comparing ratios. An uncertain return and an avoided cost have different risks. Present value alone cannot tell me whether cash runs out along the way.
 
 ## How I use an uncertain forecast
 
@@ -73,7 +73,7 @@ Debt-capacity and glide-path ratios help organize the comparison, but the source
 
 ## When more wealth stops being the only objective
 
-I keep the tension between building wealth and using it visible. Retaining affordable debt and preserving assets can be sensible during accumulation; spending, giving, or reducing complexity can become more valuable when adequate resources already exist. The answer depends on your commitments and preferences, not on making every source framework say the same thing.
+I ask what a quoted percentage measures before applying it. An interest rate used to discuss a particular loan and an annual withdrawal assumption can have the same number and answer different questions. I compare the cash each choice leaves available when the household will need it, including opportunities that may close while wealth accumulates.
 
 I ask which opportunities have a real time window and which can wait. Health, family circumstances, and the capacity to enjoy an experience can make delay costly, but a book's “survival threshold” is not an actuarial guarantee and “die with zero” is not an obligation to exhaust assets. I use life-stage utility to reveal a tradeoff the cash calculation misses, while respecting longevity uncertainty, dependants, intended bequests, and your own reasons for keeping a margin.
 
@@ -109,4 +109,4 @@ The core establishes judgment and source-applicability limits. Load only the met
 
 **Scope and currency:** Nine source frameworks and one synthesis module support personal-finance tradeoffs. Historical investment findings are source-reported and have not been independently replicated here. Verify current rates, product terms, tax deductibility, and jurisdiction-specific rules before relying on them in an actionable recommendation. The 2017 US planning text supplies analytical questions. Check actual contracts, benefit definitions, controlling documents and effective dates. An economic model of a pool cannot establish anyone’s conduct or entitlement. No source formula establishes a safe retirement balance or an individual product's suitability by itself. Identify where the decision needs a qualified tax, legal, or regulated financial professional rather than implying credentials or signing authority.
 
-**Sources**: 9 + synthesis | **Revised**: 2026-12-26 | **Depth**: study with two reference-depth accumulation modules
+**Sources**: 9 + synthesis | **Revised**: 2026-12-27 | **Depth**: study
