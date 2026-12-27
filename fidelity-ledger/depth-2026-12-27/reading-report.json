@@ -1,0 +1,114 @@
+{
+  "10": {
+    "unique_lines": 59,
+    "repeated_lines": 15,
+    "input_tokens": 5795,
+    "unresolved": [],
+    "coverage_fraction": 0.007811465642790944,
+    "budget_alert": false
+  },
+  "11": {
+    "unique_lines": 29,
+    "repeated_lines": 1,
+    "input_tokens": 918,
+    "unresolved": [],
+    "coverage_fraction": 0.0009285943003522254,
+    "budget_alert": false
+  },
+  "11p": {
+    "unique_lines": 46,
+    "repeated_lines": 18,
+    "input_tokens": 11637,
+    "unresolved": [],
+    "coverage_fraction": 0.043519394512771994,
+    "budget_alert": false
+  },
+  "12": {
+    "unique_lines": 3,
+    "repeated_lines": 1,
+    "input_tokens": 531,
+    "unresolved": [],
+    "coverage_fraction": 0.0022304832713754648,
+    "budget_alert": false
+  },
+  "12p": {
+    "unique_lines": 47,
+    "repeated_lines": 9,
+    "input_tokens": 7236,
+    "unresolved": [],
+    "coverage_fraction": 0.2315270935960591,
+    "budget_alert": false
+  },
+  "13": {
+    "unique_lines": 66,
+    "repeated_lines": 6,
+    "input_tokens": 7956,
+    "unresolved": [],
+    "coverage_fraction": 0.09880239520958084,
+    "budget_alert": false
+  },
+  "14": {
+    "unique_lines": 36,
+    "repeated_lines": 0,
+    "input_tokens": 3936,
+    "unresolved": [],
+    "coverage_fraction": 0.06394316163410302,
+    "budget_alert": false
+  },
+  "15": {
+    "unique_lines": 17,
+    "repeated_lines": 0,
+    "input_tokens": 520,
+    "unresolved": [],
+    "coverage_fraction": 0.003600169419737399,
+    "budget_alert": false
+  },
+  "15p": {
+    "unique_lines": 81,
+    "repeated_lines": 15,
+    "input_tokens": 10489,
+    "unresolved": [],
+    "coverage_fraction": 0.26384364820846906,
+    "budget_alert": false
+  },
+  "16": {
+    "unique_lines": 259,
+    "repeated_lines": 68,
+    "input_tokens": 14944,
+    "unresolved": [],
+    "coverage_fraction": 0.07146799116997793,
+    "budget_alert": false
+  },
+  "18": {
+    "unique_lines": 25,
+    "repeated_lines": 2,
+    "input_tokens": 1017,
+    "unresolved": [],
+    "coverage_fraction": 0.005151452709664125,
+    "budget_alert": false
+  },
+  "18p": {
+    "unique_lines": 115,
+    "repeated_lines": 36,
+    "input_tokens": 25706,
+    "unresolved": [],
+    "coverage_fraction": 0.41818181818181815,
+    "budget_alert": false
+  },
+  "19": {
+    "unique_lines": 13,
+    "repeated_lines": 2,
+    "input_tokens": 706,
+    "unresolved": [],
+    "coverage_fraction": 0.007234279354479688,
+    "budget_alert": false
+  },
+  "19p": {
+    "unique_lines": 106,
+    "repeated_lines": 22,
+    "input_tokens": 20923,
+    "unresolved": [],
+    "coverage_fraction": 0.48847926267281105,
+    "budget_alert": false
+  }
+}

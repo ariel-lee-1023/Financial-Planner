@@ -27,7 +27,7 @@
           "Copyright (c) 2026 Ariel Lee"
         ]
       },
-      "master_body_tokens": 4293,
+      "master_body_tokens": 4112,
       "master_budget": 4700,
       "master_capabilities": 10,
       "master_guideline": 4500,
@@ -44,14 +44,14 @@
     "errors": [],
     "warnings": [],
     "facts": {
-      "master_body_tokens": 4293,
+      "master_body_tokens": 4112,
       "master_budget": 5375,
       "master_capabilities": 10,
       "master_guideline": 4500,
       "budget_kind": "advisory",
       "references": {
         "basic-economics.md": {
-          "tokens": 1626,
+          "tokens": 4255,
           "guideline": 14000,
           "cap": 14000,
           "budget_kind": "advisory",
@@ -61,17 +61,17 @@
           "budget": 10949
         },
         "corporate-finance.md": {
-          "tokens": 3062,
-          "guideline": 14000,
-          "cap": 14000,
+          "tokens": 6421,
+          "guideline": 19500,
+          "cap": 19500,
           "budget_kind": "advisory",
           "depth": "study",
-          "type": "text",
+          "type": "technical",
           "sections": 34,
-          "budget": 12046
+          "budget": 16455
         },
         "die-with-zero.md": {
-          "tokens": 1957,
+          "tokens": 3813,
           "guideline": 14000,
           "cap": 14000,
           "budget_kind": "advisory",
@@ -81,7 +81,7 @@
           "budget": 7800
         },
         "financial-planning-process.md": {
-          "tokens": 8341,
+          "tokens": 8317,
           "guideline": 19500,
           "cap": 19500,
           "budget_kind": "advisory",
@@ -91,17 +91,17 @@
           "budget": 15882
         },
         "games-and-information.md": {
-          "tokens": 2067,
-          "guideline": 14000,
-          "cap": 14000,
+          "tokens": 4981,
+          "guideline": 19500,
+          "cap": 19500,
           "budget_kind": "advisory",
           "depth": "study",
-          "type": "text",
+          "type": "technical",
           "sections": 15,
-          "budget": 9109
+          "budget": 12196
         },
         "just-keep-buying.md": {
-          "tokens": 5018,
+          "tokens": 7621,
           "guideline": 14000,
           "cap": 14000,
           "budget_kind": "advisory",
@@ -111,7 +111,7 @@
           "budget": 10174
         },
         "superforecasting.md": {
-          "tokens": 2205,
+          "tokens": 4271,
           "guideline": 14000,
           "cap": 14000,
           "budget_kind": "advisory",
@@ -121,17 +121,17 @@
           "budget": 8496
         },
         "value-of-debt.md": {
-          "tokens": 2638,
-          "guideline": 14000,
-          "cap": 14000,
+          "tokens": 6573,
+          "guideline": 19500,
+          "cap": 19500,
           "budget_kind": "advisory",
           "depth": "study",
-          "type": "text",
+          "type": "technical",
           "sections": 7,
-          "budget": 7269
+          "budget": 9527
         },
         "wealth-ladder.md": {
-          "tokens": 3967,
+          "tokens": 7885,
           "guideline": 19500,
           "cap": 19500,
           "budget_kind": "advisory",
@@ -141,7 +141,7 @@
           "budget": 11615
         }
       },
-      "synthesis_tokens": 5005
+      "synthesis_tokens": 6421
     }
   },
   "injection_scans": {
@@ -158,17 +158,17 @@
   "relative_links": "pass",
   "behavioral_acceptance": "unrun",
   "runtime_sha256": {
-    "SKILL.md": "b510e54d84c1d6d3a7c2e234d7ba149631efdfb7cac2a5a643b5a4dd35fe8195",
-    "references/basic-economics.md": "ef22a1948d56029fdb892562fec51d40fb5d80e653cd9a978e1e5ab98fc89271",
-    "references/corporate-finance.md": "aa1fa6d0309fc034c36a5aac99dcdfae48b224581a421be427694c59d8a75074",
-    "references/die-with-zero.md": "c01fc4e123d0aa9c6c01412f933ab143481fda45ef5d08b0fbc5aa9787dd029c",
-    "references/financial-planning-process.md": "3027bc2d5b8368e5a2c64c92b0d8122ccceffa3173aacb3c249754b1718c5e99",
-    "references/games-and-information.md": "b1acdf0e76bfffb063e3ae8c6bc52efab4d47dff0648b95560032a174cf6ae45",
-    "references/just-keep-buying.md": "34081fe7c43bfa106e1365e9e540fc3469aa237fcda7c4cb29837047e391a0df",
-    "references/superforecasting.md": "6b4e4a364cf12ef076270c997976cf5ebac8f5b8b36a013de2464eecce5d6577",
-    "references/synthesis-and-examples.md": "90d683d4660b393d36519fecb428781a3d5272a2127d529789371c6416bfe798",
-    "references/value-of-debt.md": "23eef795b492cb7577106e0311fec47a3423351986b40bd09afc77bfc8ad8a8f",
-    "references/wealth-ladder.md": "88617d5313b1735fe57213e9c5db2e5661583da40fef3b23ded71f525fa87d77"
+    "SKILL.md": "8719f930c50b1a1cef9f22b5b57f43ec3c06c5effa2a03421e27050924cd8292",
+    "references/basic-economics.md": "c030f333413d3db0da5eb1a54916adbd77462dc01f66415a012cba42ab93babd",
+    "references/corporate-finance.md": "acbea20c26850eeace48d3f7c255a800dcca320b9147e7f9776ae997af555fd5",
+    "references/die-with-zero.md": "1c8b4ac42f991a5c20f8a21bf8960cb3a206cfb2ef6ad7d87137cd76589ff1e8",
+    "references/financial-planning-process.md": "b788f731638b16a4da739f36302712f56e0bcf0c5d1cd62fc92215308bbeb59a",
+    "references/games-and-information.md": "59f7639e95ed2cf8a0da4d98833d08cf38055c4719bfbfd22c1a8ec64d44b7b3",
+    "references/just-keep-buying.md": "c239a4d25e102d880e3bcb59e594708ab9524edd1ce1ae7f712abadd5d3a494d",
+    "references/superforecasting.md": "085fe29e7d05acbd576e1743984a9e24c497972e7dbf55924e0e4e996109febd",
+    "references/synthesis-and-examples.md": "d02438f4ea84eae38e00d6f78456413cff6bba7fcff2f6f3c6fd1e7b998e7e91",
+    "references/value-of-debt.md": "5bbd3015ad19f1a10bf236d5d85260b2e02b1e5d16c5e759165816cc5d9aebcd",
+    "references/wealth-ladder.md": "91d0a6e25967aed817121526b4bfb0e9b636a5ccad5c6530e3c2b248535346a6"
   },
   "validator_sha256": "a04303addb84d98491b9e09f10b69560de1160d8a9174054ad74ca8d24e4a022"
 }

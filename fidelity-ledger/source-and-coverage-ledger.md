@@ -1,6 +1,6 @@
 # Household risk, uncertainty and implementation · 2026-12-26
 
-> For the [27 December review](source-review-2026-12-27.md) and [current sizes](allocation-2026-12-27.md), follow these links. The later review includes both Anderson and Perkins and revisits the numerical examples. The earlier record follows.
+> The [second review](depth-review-2026-12-27.md) and [updated allocation](depth-allocation-2026-12-27.md) supersede the source ranges and measurements below. The [first review](source-review-2026-12-27.md) remains a historical checkpoint.
 
 ## Scope and provenance
 

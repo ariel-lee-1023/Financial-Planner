@@ -181,6 +181,7 @@
   ],
   "extraction": "Books-to-Skill-Refs. Separate extraction coordinates by run. The Leimberg reading ledger uses one line per original PDF leaf. See coverage-audit.md for reconstruction and display limits.",
   "scope": "Nine books and one separate synthesis. The present review recovers two source texts absent from the earlier seven records. Earlier extraction coordinates remain local to their original runs.",
-  "review_file": "review-2026-12-27/inputs.json",
-  "writing_language": "English"
+  "review_file": "depth-2026-12-27/inputs.json",
+  "writing_language": "English",
+  "first_review_file": "review-2026-12-27/inputs.json"
 }

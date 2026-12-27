@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-27",
+  "basis": "Second review. Source keys resolve in reading-ledger.json. Digests on the works describe the revised references.",
+  "works": [
+    {
+      "item": 1,
+      "work": "Thomas Sowell — Basic Economics (4th ed., 2011)",
+      "sources": [
+        "10"
+      ],
+      "reference": "references/basic-economics.md",
+      "sha256": "c030f333413d3db0da5eb1a54916adbd77462dc01f66415a012cba42ab93babd",
+      "whole_tokens": 4255
+    },
+    {
+      "item": 2,
+      "work": "Richard A. Brealey, Stewart C. Myers, Franklin Allen and Alex Edmans — Principles of Corporate Finance (14th ed., 2023)",
+      "sources": [
+        "11",
+        "11p"
+      ],
+      "reference": "references/corporate-finance.md",
+      "sha256": "acbea20c26850eeace48d3f7c255a800dcca320b9147e7f9776ae997af555fd5",
+      "whole_tokens": 6421
+    },
+    {
+      "item": 3,
+      "work": "Bill Perkins — Die with Zero (2020)",
+      "sources": [
+        "12",
+        "12p"
+      ],
+      "reference": "references/die-with-zero.md",
+      "sha256": "1c8b4ac42f991a5c20f8a21bf8960cb3a206cfb2ef6ad7d87137cd76589ff1e8",
+      "whole_tokens": 3813
+    },
+    {
+      "item": 4,
+      "work": "Stephan R. Leimberg, Michael S. Jackson and Martin J. Satinsky — The Tools & Techniques of Financial Planning (12th ed., 2017)",
+      "sources": [
+        "13"
+      ],
+      "reference": "references/financial-planning-process.md",
+      "sha256": "b788f731638b16a4da739f36302712f56e0bcf0c5d1cd62fc92215308bbeb59a",
+      "whole_tokens": 8317
+    },
+    {
+      "item": 5,
+      "work": "Eric Rasmusen — Games and Information (third-edition working text, 2000)",
+      "sources": [
+        "14"
+      ],
+      "reference": "references/games-and-information.md",
+      "sha256": "59f7639e95ed2cf8a0da4d98833d08cf38055c4719bfbfd22c1a8ec64d44b7b3",
+      "whole_tokens": 4981
+    },
+    {
+      "item": 6,
+      "work": "Nick Maggiulli — Just Keep Buying (2022)",
+      "sources": [
+        "15",
+        "15p"
+      ],
+      "reference": "references/just-keep-buying.md",
+      "sha256": "c239a4d25e102d880e3bcb59e594708ab9524edd1ce1ae7f712abadd5d3a494d",
+      "whole_tokens": 7621
+    },
+    {
+      "item": 7,
+      "work": "Philip E. Tetlock and Dan Gardner — Superforecasting (2015)",
+      "sources": [
+        "16"
+      ],
+      "reference": "references/superforecasting.md",
+      "sha256": "085fe29e7d05acbd576e1743984a9e24c497972e7dbf55924e0e4e996109febd",
+      "whole_tokens": 4271
+    },
+    {
+      "item": 8,
+      "work": "Thomas J. Anderson — The Value of Debt in Building Wealth (2017)",
+      "sources": [
+        "18",
+        "18p"
+      ],
+      "reference": "references/value-of-debt.md",
+      "sha256": "5bbd3015ad19f1a10bf236d5d85260b2e02b1e5d16c5e759165816cc5d9aebcd",
+      "whole_tokens": 6573
+    },
+    {
+      "item": 9,
+      "work": "Nick Maggiulli — The Wealth Ladder (2025)",
+      "sources": [
+        "19",
+        "19p"
+      ],
+      "reference": "references/wealth-ladder.md",
+      "sha256": "91d0a6e25967aed817121526b4bfb0e9b636a5ccad5c6530e3c2b248535346a6",
+      "whole_tokens": 7885
+    }
+  ]
+}

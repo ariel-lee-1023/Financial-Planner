@@ -1,6 +1,6 @@
 # Source and exception audit · 2026-12-26
 
-> For the [27 December review](source-review-2026-12-27.md) and [current sizes](allocation-2026-12-27.md), follow these links. The later review includes both Anderson and Perkins and revisits the numerical examples. The earlier record follows.
+> For the second 27 December review, see the [work-by-work evidence](depth-review-2026-12-27.md) and [revised sizes](depth-allocation-2026-12-27.md). Earlier evidence and measurements describe the versions then reviewed. The later review includes both Anderson and Perkins and revisits the numerical examples. The earlier record follows.
 
 ## The Tools & Techniques of Financial Planning
 

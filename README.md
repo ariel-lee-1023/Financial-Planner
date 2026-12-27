@@ -179,8 +179,8 @@ Connections show primary contributions, not a required reading order or agreemen
 | **The Value of Debt in Building Wealth** — Thomas J. Anderson | Debt taxonomy, after-tax return equivalence, liquidity as insurance, glide-path D/A ratios by net-worth-to-income |
 | **Principles of Corporate Finance** — Brealey, Myers, Allen & Edmans (14th ed.) | Incremental value, risk and diversification, scenarios, real options and financing flexibility, adapted to household constraints |
 | **The Tools & Techniques of Financial Planning** — Leimberg et al. (12th ed., 2017) | Cash-flow review, goal funding, risk transfer, portfolio policy, health and income gaps, fiduciaries and seven cases |
-| **Basic Economics** — Thomas Sowell (4th ed., chs. 12–14) | Timing, risk bearing, pooling and incentives |
-| **Games and Information** — Eric Rasmusen (chs. 7–9) | Participation, incentives, adverse selection, moral hazard and insurance design |
+| **Basic Economics** — Thomas Sowell (4th ed., centered on chs. 12–14) | Timing, opportunity costs, earnings, liquidity, risk bearing and incentives |
+| **Games and Information** — Eric Rasmusen (selected models, especially chs. 7–10 and 9a) | Participation, incentives, adverse selection, moral hazard, reporting and contract design |
 | **Superforecasting** — Philip E. Tetlock & Dan Gardner | Base rates, update size, scoring, calibration, resolution and surprise |
 | **Die with Zero** — Bill Perkins | Objective function = lifetime fulfillment; memory dividend; age-rising personal interest rate; survival threshold; net-worth peak |
 | **The Wealth Ladder: Proven Strategies for Every Step of Your Financial Life** — Nick Maggiulli (2025) | Strategic routing: changing constraints, dominant levers, preservation, spending freedom, and purpose |
@@ -198,9 +198,9 @@ Built in the multi-source skill-library pattern (see [Books-to-Skill-Refs](https
 
 The 2026-12-27 revision follows this repository’s existing descriptive module paths. Original source books and extraction files are not included. See [the source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) for retained and excluded material and [evaluation](fidelity-ledger/evaluation.md) for what was actually checked. The [source audit](fidelity-ledger/coverage-audit.md) details the chapter review, checks against original tables, conflicting figures and exclusions. The [validation record](fidelity-ledger/validation.json) distinguishes generic and native checks. Controlled behavioral acceptance remains unrun.
 
-The nine source records now include the texts by Anderson and Perkins. The review distinguishes target from actual balance sheets, a loan example from a withdrawal assumption and printed figures from reconstructions. When neither payment convention reproduces a published result, the difference remains visible.
+The [household examples](references/synthesis-and-examples.md) show how the answer can change when twelve college bills are paid on their own dates, an insurer pays only after a loss, or monthly interest continues after retirement. The [calculation checks](fidelity-ledger/calculation-checks.md) reproduce the arithmetic and preserve differences from the printed examples. The readings use nine works. A matching PDF and Markdown count as two representations of one work.
 
-See the [source review](fidelity-ledger/source-review-2026-12-27.md) for passage locations and the [allocation table](fidelity-ledger/allocation-2026-12-27.md) for body lengths, complete file sizes and the reasons for each allocation.
+The [second review](fidelity-ledger/depth-review-2026-12-27.md) gives a question, a map of the work, decisive passages and limits for every title. The [updated allocation](fidelity-ledger/depth-allocation-2026-12-27.md) compares both versions. The [first review](fidelity-ledger/source-review-2026-12-27.md) and [earlier figures](fidelity-ledger/allocation-2026-12-27.md) remain available.
 
 ## Limits
 
