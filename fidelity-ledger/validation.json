@@ -51,7 +51,7 @@
       "budget_kind": "advisory",
       "references": {
         "basic-economics.md": {
-          "tokens": 4255,
+          "tokens": 4391,
           "guideline": 14000,
           "cap": 14000,
           "budget_kind": "advisory",
@@ -61,7 +61,7 @@
           "budget": 10949
         },
         "corporate-finance.md": {
-          "tokens": 6421,
+          "tokens": 6982,
           "guideline": 19500,
           "cap": 19500,
           "budget_kind": "advisory",
@@ -81,7 +81,7 @@
           "budget": 7800
         },
         "financial-planning-process.md": {
-          "tokens": 8317,
+          "tokens": 8370,
           "guideline": 19500,
           "cap": 19500,
           "budget_kind": "advisory",
@@ -91,7 +91,7 @@
           "budget": 15882
         },
         "games-and-information.md": {
-          "tokens": 4981,
+          "tokens": 5101,
           "guideline": 19500,
           "cap": 19500,
           "budget_kind": "advisory",
@@ -101,7 +101,7 @@
           "budget": 12196
         },
         "just-keep-buying.md": {
-          "tokens": 7621,
+          "tokens": 7626,
           "guideline": 14000,
           "cap": 14000,
           "budget_kind": "advisory",
@@ -111,7 +111,7 @@
           "budget": 10174
         },
         "superforecasting.md": {
-          "tokens": 4271,
+          "tokens": 4500,
           "guideline": 14000,
           "cap": 14000,
           "budget_kind": "advisory",
@@ -121,7 +121,7 @@
           "budget": 8496
         },
         "value-of-debt.md": {
-          "tokens": 6573,
+          "tokens": 6627,
           "guideline": 19500,
           "cap": 19500,
           "budget_kind": "advisory",
@@ -159,15 +159,15 @@
   "behavioral_acceptance": "unrun",
   "runtime_sha256": {
     "SKILL.md": "8719f930c50b1a1cef9f22b5b57f43ec3c06c5effa2a03421e27050924cd8292",
-    "references/basic-economics.md": "c030f333413d3db0da5eb1a54916adbd77462dc01f66415a012cba42ab93babd",
-    "references/corporate-finance.md": "acbea20c26850eeace48d3f7c255a800dcca320b9147e7f9776ae997af555fd5",
+    "references/basic-economics.md": "02debebc303743a09e0b1f80b3f3b4e68febb4fe764a89e0af2b1ee8aa6adc35",
+    "references/corporate-finance.md": "a043191b281889efb8bd56f3acdf820665efed51bf2487ef996fb5387635e3eb",
     "references/die-with-zero.md": "1c8b4ac42f991a5c20f8a21bf8960cb3a206cfb2ef6ad7d87137cd76589ff1e8",
-    "references/financial-planning-process.md": "b788f731638b16a4da739f36302712f56e0bcf0c5d1cd62fc92215308bbeb59a",
-    "references/games-and-information.md": "59f7639e95ed2cf8a0da4d98833d08cf38055c4719bfbfd22c1a8ec64d44b7b3",
-    "references/just-keep-buying.md": "c239a4d25e102d880e3bcb59e594708ab9524edd1ce1ae7f712abadd5d3a494d",
-    "references/superforecasting.md": "085fe29e7d05acbd576e1743984a9e24c497972e7dbf55924e0e4e996109febd",
+    "references/financial-planning-process.md": "6e629d10059c62458e525048ffd800ef546548e40b43bc9e554a8db3737e81dc",
+    "references/games-and-information.md": "bdd42bfcd13881e1ed3b4709fc5fe4cedb09b69c7ca32289421157515261b92d",
+    "references/just-keep-buying.md": "976b19ed79558cbb5c716ac3945577719c931d2cddec9c0f52bc82b2c2934e55",
+    "references/superforecasting.md": "2037ba7f0e9db35c71c28ecedcc41d940e06906a61c36baa2417e7f2317b64f6",
     "references/synthesis-and-examples.md": "d02438f4ea84eae38e00d6f78456413cff6bba7fcff2f6f3c6fd1e7b998e7e91",
-    "references/value-of-debt.md": "5bbd3015ad19f1a10bf236d5d85260b2e02b1e5d16c5e759165816cc5d9aebcd",
+    "references/value-of-debt.md": "2a6172e09ff83cc9a1a03aa52a011eda695c8f0c898d2fa77126de1e23095533",
     "references/wealth-ladder.md": "91d0a6e25967aed817121526b4bfb0e9b636a5ccad5c6530e3c2b248535346a6"
   },
   "validator_sha256": "a04303addb84d98491b9e09f10b69560de1160d8a9174054ad74ca8d24e4a022"

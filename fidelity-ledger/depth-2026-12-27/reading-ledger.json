@@ -1072,6 +1072,42 @@
       "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
+      "source": "10",
+      "start": 2770,
+      "end": 2774,
+      "tokens": 430,
+      "question": "Why can payouts exceed collected premiums without an overall loss?",
+      "reason": "Coverage review",
+      "window": [
+        2770,
+        2776
+      ],
+      "offset": [
+        0,
+        1720
+      ],
+      "sha256": "2f88118831518ef9e28cf83523e2813a9c73ccab7f993c30e969ea6bfe3eba95",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "10",
+      "start": 2774,
+      "end": 2776,
+      "tokens": 255,
+      "question": "What can competition among carriers transmit to the price?",
+      "reason": "Coverage review",
+      "window": [
+        2774,
+        2776
+      ],
+      "offset": [
+        0,
+        1020
+      ],
+      "sha256": "57cdbf1ec28ef7d3c0c18e874c3b97224f11d1a715a3ea34c8009c61f962c43d",
+      "resolution": "See review item 1 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
       "source": "11",
       "start": 13396,
       "end": 13396,
@@ -1177,6 +1213,60 @@
         1524
       ],
       "sha256": "baba40c3c7c30295276f7637d361749c1124baa1f54ab29e1f1a8b394dee49e5",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11",
+      "start": 27077,
+      "end": 27078,
+      "tokens": 187,
+      "question": "Verify separate limits in the cash-budget assumptions.",
+      "reason": "Coverage review",
+      "window": [
+        27077,
+        27079
+      ],
+      "offset": [
+        0,
+        750
+      ],
+      "sha256": "776d286d32ff00a265db430cbf1b328a24520faff0c6c68ecdaae91b9687d8f7",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11",
+      "start": 27131,
+      "end": 27134,
+      "tokens": 80,
+      "question": "Cross-check imposed change in Self-Test 30.3.",
+      "reason": "Coverage review",
+      "window": [
+        27131,
+        27134
+      ],
+      "offset": [
+        0,
+        321
+      ],
+      "sha256": "b9fdf8e19f2a96ad1dbd380955bcb4027d48dfa7e21085f6a6c3ffb23c6ec226",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11",
+      "start": 27756,
+      "end": 27765,
+      "tokens": 151,
+      "question": "Cross-check the worked answer against the financing limits.",
+      "reason": "Coverage review",
+      "window": [
+        27756,
+        27765
+      ],
+      "offset": [
+        0,
+        604
+      ],
+      "sha256": "834df7ad746771171affcdaaf9fb9f66868edd75de45afd881b99f80f21fc375",
       "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
@@ -2329,6 +2419,204 @@
         1664
       ],
       "sha256": "f74d8607e9b6907ae9ce37b35363173f3b8bed5b242ed891d051c5c466e4b34a",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 897,
+      "end": 897,
+      "tokens": 522,
+      "question": "How far can the firm stretch suppliers and for how long?",
+      "reason": "Coverage review",
+      "window": [
+        897,
+        897
+      ],
+      "offset": [
+        955,
+        3045
+      ],
+      "sha256": "4f63bca488ac5873d3217c65babe8a64bf4134e522ee2b53307be76f7af99573",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 899,
+      "end": 899,
+      "tokens": 295,
+      "question": "Which limits does the question change when the credit line is reduced?",
+      "reason": "Coverage review",
+      "window": [
+        899,
+        899
+      ],
+      "offset": [
+        0,
+        1180
+      ],
+      "sha256": "3c7ef1b9850939a0ed7acbd007cb99f47a135b881688f30417694230baff5dab",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 917,
+      "end": 917,
+      "tokens": 400,
+      "question": "Does the answer observe the original deferral capacity?",
+      "reason": "Coverage review",
+      "window": [
+        917,
+        917
+      ],
+      "offset": [
+        688,
+        2288
+      ],
+      "sha256": "e69309f158e0680aadb293e6ca696cfb0758d579ff26273ca4485e6f1e2816a9",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 761,
+      "end": 761,
+      "tokens": 400,
+      "question": "Which breach requires an affirmative act? What response is optional?",
+      "reason": "Coverage review",
+      "window": [
+        761,
+        761
+      ],
+      "offset": [
+        2315,
+        3915
+      ],
+      "sha256": "595d08ccc109eac0b1c1712513177a23e00b47bc0380a65805359073f13d1374",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 762,
+      "end": 762,
+      "tokens": 337,
+      "question": "What reduces proceeds retained on a sale?",
+      "reason": "Coverage review",
+      "window": [
+        762,
+        762
+      ],
+      "offset": [
+        17,
+        1367
+      ],
+      "sha256": "6e1329684c8f7602b171879f39047724a0904485d8d51db717d4e7df6bec564e",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 529,
+      "end": 529,
+      "tokens": 447,
+      "question": "Who benefits when the firm risks existing funds?",
+      "reason": "Coverage review",
+      "window": [
+        529,
+        529
+      ],
+      "offset": [
+        0,
+        1790
+      ],
+      "sha256": "98214c810e45d003833353c618a2f6aee6de79dd71b4f8d80b0452366c6315f4",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 530,
+      "end": 530,
+      "tokens": 337,
+      "question": "What is assumed about the loss on debt? Which values are stipulated?",
+      "reason": "Coverage review",
+      "window": [
+        530,
+        530
+      ],
+      "offset": [
+        0,
+        1350
+      ],
+      "sha256": "7ee0b46265477e8d478cbdf4d53115caa988d526975d2553264869469027571f",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 528,
+      "end": 528,
+      "tokens": 355,
+      "question": "Which firm value and control assumptions precede the alternative investments?",
+      "reason": "Coverage review",
+      "window": [
+        528,
+        528
+      ],
+      "offset": [
+        1218,
+        2638
+      ],
+      "sha256": "796f2fc4bc4b0414a9bf2cd543d06f90a330ad4bc273eab1926c1f9d9e7a7289",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 917,
+      "end": 917,
+      "tokens": 155,
+      "question": "Confirm the printed page of the answer and the explanation for the difference in cash.",
+      "reason": "Coverage review",
+      "window": [
+        917,
+        917
+      ],
+      "offset": [
+        0,
+        620
+      ],
+      "sha256": "3d58999f0d1d7a6af982fe7f6cf4b4b159f41f44d0a6170f2529effaa5435111",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 896,
+      "end": 896,
+      "tokens": 245,
+      "question": "Does the original plan assume a voluntary minimum reserve or a contractual condition?",
+      "reason": "Coverage review",
+      "window": [
+        896,
+        896
+      ],
+      "offset": [
+        420,
+        1400
+      ],
+      "sha256": "73241e48af3702c48a641378b53472905298be93f378681134577614c768d49c",
+      "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "11p",
+      "start": 896,
+      "end": 896,
+      "tokens": 320,
+      "question": "What makes a cash balance below 25 inadequate in the example?",
+      "reason": "Coverage review",
+      "window": [
+        896,
+        896
+      ],
+      "offset": [
+        1375,
+        2655
+      ],
+      "sha256": "3f9f6d5e36b24ae89cd7131bca6ca75f5b1d76f21a111ff69c99cd1f9f2da9b9",
       "resolution": "See review item 2 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
@@ -4708,6 +4996,24 @@
       "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
+      "source": "13",
+      "start": 527,
+      "end": 527,
+      "tokens": 420,
+      "question": "Which triggers and certification conditions does this edition describe?",
+      "reason": "Coverage review",
+      "window": [
+        527,
+        527
+      ],
+      "offset": [
+        1136,
+        2816
+      ],
+      "sha256": "e4fd83840b6902e5c65958941da4702a82f295e9c284f0d1178dbf769f084ae4",
+      "resolution": "See review item 4 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
       "source": "14",
       "start": 2,
       "end": 2,
@@ -5356,6 +5662,42 @@
       "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
+      "source": "14",
+      "start": 289,
+      "end": 289,
+      "tokens": 560,
+      "question": "Which two choices can leave the borrower indifferent? What tie rule sustains repayment?",
+      "reason": "Coverage review",
+      "window": [
+        289,
+        289
+      ],
+      "offset": [
+        0,
+        2240
+      ],
+      "sha256": "e15306242ff71fb861eadb193c490704e7b4cf2d07920ea7b47528dba07576d4",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "14",
+      "start": 290,
+      "end": 290,
+      "tokens": 287,
+      "question": "Which default histories make collection preferable to repossession?",
+      "reason": "Coverage review",
+      "window": [
+        290,
+        290
+      ],
+      "offset": [
+        0,
+        1150
+      ],
+      "sha256": "be7471bae59be2653890bed13dc620cb80cb508ddd3067cad108186d8392bea8",
+      "resolution": "See review item 5 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
       "source": "15",
       "start": 1033,
       "end": 1039,
@@ -5407,6 +5749,42 @@
         950
       ],
       "sha256": "a4a0c77b26c01469ad95b298fcfc05ab01307cfce328f067415f2c5ecf763389",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "15",
+      "start": 3012,
+      "end": 3012,
+      "tokens": 45,
+      "question": "Does the timing miss have a sign?",
+      "reason": "Coverage review",
+      "window": [
+        3012,
+        3012
+      ],
+      "offset": [
+        0,
+        183
+      ],
+      "sha256": "c7b3318de074878d3db336f85b5819085d2059efb20dcf7cd3397c293e4b743f",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "15",
+      "start": 3106,
+      "end": 3106,
+      "tokens": 84,
+      "question": "Does this restatement fix the direction of the timing error?",
+      "reason": "Coverage review",
+      "window": [
+        3106,
+        3106
+      ],
+      "offset": [
+        0,
+        336
+      ],
+      "sha256": "841572e72a76545fada8264a137cc6311008fd05c7b4382322fb996c800b9d0f",
       "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
@@ -7138,6 +7516,24 @@
       "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
+      "source": "15p",
+      "start": 196,
+      "end": 196,
+      "tokens": 300,
+      "question": "How does the printed account describe missing the bottom?",
+      "reason": "Coverage review",
+      "window": [
+        196,
+        196
+      ],
+      "offset": [
+        0,
+        1200
+      ],
+      "sha256": "95144e3d2db59733f1e96006caed8415f79984feac2e912cdb3a29f0b8ba58e7",
+      "resolution": "See review item 6 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
       "source": "16",
       "start": 194,
       "end": 194,
@@ -8593,6 +8989,42 @@
         6502
       ],
       "sha256": "5194fe62d7795c856ad716a4ebba9213dacc799ac9e060a28f9f512669b42144",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "16",
+      "start": 1455,
+      "end": 1457,
+      "tokens": 317,
+      "question": "What numerical hearing likelihoods were used?",
+      "reason": "Coverage review",
+      "window": [
+        1455,
+        1457
+      ],
+      "offset": [
+        0,
+        1270
+      ],
+      "sha256": "969268953aedfefd2d6f3c748ac8846373e5673475b2cdb52617be6d470df333",
+      "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "16",
+      "start": 3092,
+      "end": 3092,
+      "tokens": 195,
+      "question": "When is a hearing part of the reference class?",
+      "reason": "Coverage review",
+      "window": [
+        3092,
+        3092
+      ],
+      "offset": [
+        0,
+        780
+      ],
+      "sha256": "3e29b3c4fc7e8177314726fa170fcf9e71a161a465f7d9576475fe7bd4d6a76e",
       "resolution": "See review item 7 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {
@@ -11437,6 +11869,42 @@
         358
       ],
       "sha256": "b58d402f4461d9be9bde55032d501e3613a10fcf3156ef6b006dd0e85adf3fcb",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "18p",
+      "start": 189,
+      "end": 189,
+      "tokens": 240,
+      "question": "Can collateral be called even without missing payments?",
+      "reason": "Coverage review",
+      "window": [
+        189,
+        189
+      ],
+      "offset": [
+        198,
+        1158
+      ],
+      "sha256": "71c888797aef7d9e1fe72838b5b2d34a17e48a93f83d4ff8ce98cf9f0c3ae0e0",
+      "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
+    },
+    {
+      "source": "18p",
+      "start": 191,
+      "end": 191,
+      "tokens": 282,
+      "question": "How large a cash reserve is specified in the example?",
+      "reason": "Coverage review",
+      "window": [
+        191,
+        191
+      ],
+      "offset": [
+        0,
+        1130
+      ],
+      "sha256": "14b205f8c2fcf0a52ae238a97b6aed7e703939cf5695ba9a8e3b6b925c64007f",
       "resolution": "See review item 8 for the resulting scope and limits. Locator checks may be superseded by the more specific evidence there."
     },
     {

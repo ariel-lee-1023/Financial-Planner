@@ -75,10 +75,13 @@ The repeated quality model needs customers able to learn about poor work, react 
 | Outcome | Borrower payoff | Bank payoff |
 |---|---:|---:|
 | Work and repay | 15 + 12 − 12 − 5 = 10 | 12 − 11 = 1 |
+| Work and surrender the car | 15 − 5 = 10 | 7 − 11 = −4 |
 | Choose leisure and lose the car | 8 | 7 − 11 = −4 |
 | Choose leisure and settle for 8 | 8 + 12 − 8 = 12 | 8 − 11 = −3 |
 
-With a fixed sanction, 10 beats 8. Once default has occurred, settling for 8 beats taking back a car worth 7. Knowing that, the borrower prefers 12 to 10. The bank anticipates the loss and withholds the loan. Increasing the face promise leaves the settlement incentive in place. The useful concession after default can eliminate funding beforehand. These calculations use the worked payoffs on PDF 289–290, treating effort cost as a deduction. The definition on PDF 288 uses a conflicting sign and the passages give different outside payoffs for the borrower. The comparison needs neither disputed outside value.
+With repossession fixed, work beats leisure, 10 to 8. **Repayment is a separate choice.** After working, the borrower can pay 12 to keep a car worth exactly 12 or surrender it and keep the cash. Both leave 10. The stated equilibrium selects repayment at the tie. Surrender would leave the bank down 4 even after the borrower worked. Footnote 1 on PDF 289 sketches a change in bargaining that could make repayment strictly preferable.
+
+Allow renegotiation. After leisure and default, settling for 8 beats taking back a car worth 7. Knowing that, the borrower prefers 12 to 10. The bank anticipates the loss and withholds the loan. Increasing the face promise leaves the settlement incentive in place. The useful concession after default can eliminate funding beforehand. These calculations use the worked payoffs on PDF 289–290, treating effort cost as a deduction. The definition on PDF 288 uses a conflicting sign and the passages give different outside payoffs for the borrower. The comparison needs neither disputed outside value.
 
 ### Truth after acceptance — §§9a.1–9a.2
 

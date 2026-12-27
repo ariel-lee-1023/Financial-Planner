@@ -2,13 +2,15 @@
 
 The [source review](depth-review-2026-12-27.md) identifies each book. The [worked comparisons](../references/synthesis-and-examples.md) separate hypothetical household decisions from the examples in the books.
 
-Run the following block as ordinary Python 3, using the standard library only. In the reviewed version the result was **77 arithmetic comparisons passed**. Every comparison is an arithmetic identity, a rounded result or a boundary check under stated assumptions. These are not tests of the empirical validity of the assumptions, actual market returns or the quality of an answer to a client.
+Run the following block as ordinary Python 3, using the standard library only. In the reviewed version the result was **91 arithmetic comparisons passed**. Every comparison is an arithmetic identity, a rounded result or a boundary check under stated assumptions. These are not tests of the empirical validity of the assumptions, actual market returns or the quality of an answer to a client.
 
 ## What to check when an amount differs
 
 - Identify the owner, account, date, rate period and any payment still due. For the retirement comparison in [Appendix E](../references/value-of-debt.md) the second calculation begins with the printed investment balance at age 65. Carrying the extra cents from accumulation instead changes the terminal figures by less than $4.
 - In the [MBA example](../references/just-keep-buying.md) move both the increase in earnings and the lost salaries to enrollment. In the [school funding case](../references/financial-planning-process.md) simulate every balance after charging each bill on its own date.
 - If an earlier choice changes the balance, start the next period with the changed balance. The [cash budget](../references/corporate-finance.md) uses millions. The [time to tenfold growth](../references/wealth-ladder.md) uses millions in constant purchasing power.
+- Self-Test 30.3 cuts the bank line alone. The second quarter starts with 25 in cash, no unused line and 30.6 of deferred bills to settle. Leaving the manager’s estimate of supplier capacity at 100 produces the gap below. A larger deferral, a lower reserve or a different payment calendar would change the conclusion.
+- The bank in the [car example](../references/games-and-information.md) receives 12 under repayment and 7 after repossession. The borrower can be indifferent between those two outcomes even though the bank has a strict preference.
 - A [daily forecast score](../references/superforecasting.md) and an average over the days a revision was filed can disagree. Different outcomes and weights are distinct from rounding differences.
 
 ```python
@@ -49,6 +51,35 @@ check("grant difference at printed prices", 100_000 * (7.40 - 5.26), 214_000)
 check("distressed owner", 15 - (35 - 27) - 10, -3)
 check("Q2 unfinanced need", 25 - (30.4 - 141 - 72.6), 208.2)
 check("Q2 incremental requirement", 72.6 + 100*.025 + 10.6*1.05 + 25*.02, 86.73)
+
+# The timing of the claim and the repayment tie.
+check("claim versus premiums only", 9_000 - 10_000, -1_000)
+check("claim after investment", 9_000 + 3_000 - 10_000, 2_000)
+check("borrower indifferent after work", 15 + 12 - 12 - 5, 15 - 5)
+check("bank on repossession after work", 7 - 11, -4)
+check("bank on repayment", 12 - 11, 1)
+check("borrower after leisure and settlement", 8 + 12 - 8, 12)
+check("bank on settlement", 8 - 11, -3)
+
+# Circular File, two market-value balance sheets. The loss of 5 is stipulated.
+check("owner gain on risky investment", ((30 - 2) - (27 - 5)) - (30 - 27), 3)
+
+# Self-Test 30.3. Figures in millions. Only the bank line changes.
+line = 80
+supplier_capacity = 100
+sold = 25
+floor = 25
+deferred_q1 = floor - (30.4 - 141 + sold + line)
+required_q2 = 72.6 + line * .025 + deferred_q1 * 1.05 + sold * .02
+check("new deferral in Q1", deferred_q1, 30.6)
+check("reduced line, Q2", required_q2, 107.23)
+check("published deferral, one decimal", round(required_q2, 1), 107.2)
+check("unmet at the original supplier estimate", required_q2 - supplier_capacity, 7.23)
+check("reserve with 100 of new bills deferred", floor + supplier_capacity - required_q2, 17.77)
+
+# Chapter 7 endnote sensitivity. Assume a distinct hearing.
+prior = .80
+check("new hearing after selection", prior*.20 / (prior*.20 + (1-prior)*.95), 16/35)
 
 # Score each day with both outcomes.
 def binary_loss(p, outcome):

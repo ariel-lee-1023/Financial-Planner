@@ -83,6 +83,10 @@ Surprise has a time dimension. The seizure of the Bastille on one day and the si
 
 **A difficult confirmation hearing.** One of 24 earlier official nominees for US secretary of defense had been rejected, and none had withdrawn. Jay Ulfelder started from odds of roughly 23 to 1 for confirmation. To give the adverse evidence considerable weight, he assumed a poor hearing for 20% of successful nominees and 95% of failures. Those were assumptions for the comparison. Updated odds were about 4.84 to 1, yielding about 83% for confirmation. The hearing substantially reduced the initial estimate of roughly 96% while leaving confirmation much more likely than rejection. (Ch. 7, pp. 170–171.)
 
+**Which nominations belong in the comparison?** Chapter 7, note 18 (pp. 313–314) reopens the question. Among nominations already in the news for being in trouble, the author guesses that 60–70% might succeed and proposes a blended starting estimate near 80%. The examples have different denominators. One includes every official nomination. The other selects on signs of trouble.
+
+A sensitivity calculation makes the difference visible. Starting from 80%, the odds are 4 to 1. If a subsequent hearing supplies fresh evidence with the same assumed likelihoods, the new probability is (4 × 0.20) / (4 × 0.20 + 0.95), about 46%. That figure is a reconstruction. The comparison needs two checks. Would those likelihoods still describe the selected group? If the poor hearing itself made the nomination newsworthy, has it already gone into the starting odds? Applying its full weight a second time would count it twice.
+
 ## Decision Rules & Judgment
 
 - If the event or deadline cannot be stated clearly, refine the question before scoring it. (Ch. 3.)

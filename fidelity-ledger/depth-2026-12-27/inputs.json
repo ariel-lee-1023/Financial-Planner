@@ -9,8 +9,8 @@
         "10"
       ],
       "reference": "references/basic-economics.md",
-      "sha256": "c030f333413d3db0da5eb1a54916adbd77462dc01f66415a012cba42ab93babd",
-      "whole_tokens": 4255
+      "sha256": "02debebc303743a09e0b1f80b3f3b4e68febb4fe764a89e0af2b1ee8aa6adc35",
+      "whole_tokens": 4391
     },
     {
       "item": 2,
@@ -20,8 +20,8 @@
         "11p"
       ],
       "reference": "references/corporate-finance.md",
-      "sha256": "acbea20c26850eeace48d3f7c255a800dcca320b9147e7f9776ae997af555fd5",
-      "whole_tokens": 6421
+      "sha256": "a043191b281889efb8bd56f3acdf820665efed51bf2487ef996fb5387635e3eb",
+      "whole_tokens": 6982
     },
     {
       "item": 3,
@@ -41,8 +41,8 @@
         "13"
       ],
       "reference": "references/financial-planning-process.md",
-      "sha256": "b788f731638b16a4da739f36302712f56e0bcf0c5d1cd62fc92215308bbeb59a",
-      "whole_tokens": 8317
+      "sha256": "6e629d10059c62458e525048ffd800ef546548e40b43bc9e554a8db3737e81dc",
+      "whole_tokens": 8370
     },
     {
       "item": 5,
@@ -51,8 +51,8 @@
         "14"
       ],
       "reference": "references/games-and-information.md",
-      "sha256": "59f7639e95ed2cf8a0da4d98833d08cf38055c4719bfbfd22c1a8ec64d44b7b3",
-      "whole_tokens": 4981
+      "sha256": "bdd42bfcd13881e1ed3b4709fc5fe4cedb09b69c7ca32289421157515261b92d",
+      "whole_tokens": 5101
     },
     {
       "item": 6,
@@ -62,8 +62,8 @@
         "15p"
       ],
       "reference": "references/just-keep-buying.md",
-      "sha256": "c239a4d25e102d880e3bcb59e594708ab9524edd1ce1ae7f712abadd5d3a494d",
-      "whole_tokens": 7621
+      "sha256": "976b19ed79558cbb5c716ac3945577719c931d2cddec9c0f52bc82b2c2934e55",
+      "whole_tokens": 7626
     },
     {
       "item": 7,
@@ -72,8 +72,8 @@
         "16"
       ],
       "reference": "references/superforecasting.md",
-      "sha256": "085fe29e7d05acbd576e1743984a9e24c497972e7dbf55924e0e4e996109febd",
-      "whole_tokens": 4271
+      "sha256": "2037ba7f0e9db35c71c28ecedcc41d940e06906a61c36baa2417e7f2317b64f6",
+      "whole_tokens": 4500
     },
     {
       "item": 8,
@@ -83,8 +83,8 @@
         "18p"
       ],
       "reference": "references/value-of-debt.md",
-      "sha256": "5bbd3015ad19f1a10bf236d5d85260b2e02b1e5d16c5e759165816cc5d9aebcd",
-      "whole_tokens": 6573
+      "sha256": "2a6172e09ff83cc9a1a03aa52a011eda695c8f0c898d2fa77126de1e23095533",
+      "whole_tokens": 6627
     },
     {
       "item": 9,

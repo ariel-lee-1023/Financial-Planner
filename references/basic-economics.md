@@ -65,6 +65,8 @@ A fixed nominal claim has priority over residual ownership. Its purchasing power
 | Savings exhausted before death | A lifetime annuity converts capital into payments contingent on survival | A single private counterparty faces one unpredictable lifespan and may die first. Many lifetimes make average payments more predictable. (Ch. 12, “Prices and Present Values.”) |
 | Repeated property losses | A carrier spreads losses and can require precautions or reward safer behavior | In the Hertz illustration a large fleet already spreads the exposure. The operator can estimate losses and include them in rental prices. Administration and profit can then outweigh any remaining benefit of transfer. (Ch. 13, “Insurance.”) |
 
+**How can claims exceed premiums?** Over ten years the policyholder pays $9,000. A $10,000 loss leaves a $1,000 shortfall against those premiums alone. If the insurer has $12,000 by the time the claim falls due, investment earnings of $3,000 leave $2,000 after payment, before other costs. An earlier loss would shorten the time available to earn that income. In the competitive account, an insurer expecting to earn more on the funds it holds can face pressure to quote a lower premium even with the same pool of risks. (Ch. 13, “Insurance.”)
+
 ### Why yesterday's loss rate can misprice tomorrow's coverage — chapter 13
 
 **Moral hazard** changes the probability of loss when protection changes the incentive to take care. **Adverse selection** changes the composition of buyers when people who know they face more risk disproportionately choose coverage. The incidence of an illness among all workers can understate its incidence among voluntary buyers in more exposed occupations. Both effects can occur. (“Moral Hazard” and “Adverse Selection.”)

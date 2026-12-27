@@ -202,6 +202,8 @@ The [household examples](references/synthesis-and-examples.md) show how the answ
 
 The [second review](fidelity-ledger/depth-review-2026-12-27.md) gives a question, a map of the work, decisive passages and limits for every title. The [updated allocation](fidelity-ledger/depth-allocation-2026-12-27.md) compares both versions. The [first review](fidelity-ledger/source-review-2026-12-27.md) and [earlier figures](fidelity-ledger/allocation-2026-12-27.md) remain available.
 
+The [cash budget](references/corporate-finance.md) shows how a financing plan can balance on paper and still miss its cash floor. Under the manager’s original estimate of supplier credit, the reduced bank line leaves a gap of 7.23 million. The [arithmetic checks](fidelity-ledger/calculation-checks.md) let a reader change the assumptions.
+
 ## Limits
 
 ### Scope and limitations
