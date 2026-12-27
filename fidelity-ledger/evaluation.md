@@ -1,8 +1,14 @@
-# Evaluation · 2026-12-26
+# Evaluation of the household planner
 
-## What was checked
+## What changed on 27 December
 
-The [native report](validation.json) captures the preserved descriptive layout, budget estimates, scanner results, arithmetic checks and runtime hashes. The general published-repository profile expects a different naming convention and returns one error for absent reference-prefixed files. The native adapter preserves that report, exempts only the known filename error and checks each actual target, including the separate synthesis. It enforces the repository's 8,500-token ceiling on all ten reference files. The core is checked against the tool's advisory guideline.
+The [inventory](published-layout.json) records nine source books and one synthesis guide by their existing names. The shared validator now accepts all ten routes without a filename exception. The [current report](validation.json) contains the shared result, local arithmetic and link checks, the 8,500-token check for each file and the hashes of the core and ten modules.
+
+A [separate exercise](chapter-2026-12-27/development/README.md) compared three responses to each of four prompts. Only the response with the relevant book recovered the cash shortfall in the reduced-credit example. The earlier suite remains unrun. The [additional calculations](chapter-2026-12-27/calculation-checks.py) cover the three books in the chapter review.
+
+## Checks on 26 December
+
+The [report for the prior layout](https://github.com/ariel-lee-1023/Financial-Planner/blob/b69c471157389acdec84733613d0bddcf4097e02/fidelity-ledger/validation.json) captures the preserved descriptive layout, budget estimates, scanner results, arithmetic checks and runtime hashes. The general published-repository profile expects a different naming convention and returns one error for absent reference-prefixed files. The native adapter preserves that report, exempts only the known filename error and checks each actual target, including the separate synthesis. It enforces the repository's 8,500-token ceiling on all ten reference files. The core is checked against the tool's advisory guideline.
 
 | Check | Observed result |
 |---|---|
@@ -27,7 +33,7 @@ python3 "$BOOKS_TO_SKILL_REFS/tools/reading_audit.py" fidelity-ledger/reading-le
 
 > Historical record from 2026-09-27. The counts and assessment below describe that revision.
 
-# Evaluation — 2026-09-27
+## Checks on 27 September
 
 ## Status
 
@@ -54,7 +60,7 @@ The final scenarios were not executed as a held-out model test. Discussion of co
 
 ## Structural validation and architecture exception
 
-The required unmodified `validate_library.py PROJECT --layout published-repo --json` was run. Its generic naming contract reports no `reference-*.md` books because this existing repository uses descriptive names such as `value-of-debt.md`. This is an intentional existing-architecture exception, not a missing source library. The generic report is preserved in validation.json.
+The required unmodified `validate_library.py PROJECT --layout published-repo --json` was run. Its generic naming contract reports no `reference-*.md` books because this existing repository uses descriptive names such as `value-of-debt.md`. This is an intentional existing-architecture exception, not a missing source library. The [September validation record](history/2026-09-27/validation.json) preserves those results.
 
 The accompanying validate_existing_layout.py handles only that exact prefix mismatch, then applies the same unmodified frontmatter, router, token-budget, and reference checks to every actual module. It checks all seven routing targets, all six source modules, synthesis size, root layout/discovery, MIT text/author, relative links, language declaration, and separate injection scans. Other generic errors remain failures. Legacy source headers with nonnumeric section descriptions can produce budget warnings; hard caps still apply. No metatool files were changed.
 

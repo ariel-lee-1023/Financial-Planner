@@ -1,0 +1,615 @@
+{
+  "phase": "development",
+  "model": "GPT-6 (inherited session model, backend snapshot unavailable)",
+  "settings": "One new context per answer. No conversation history or grader material was supplied. Each context received its task and the files of its condition under a read allowlist. No web access was requested or permitted for these exercises. Sampling, reasoning settings, provider usage and exact backend are unknown. Read traces are self-reported.",
+  "baseline_prompt": "You are a financial planner.",
+  "suite_hash": "sha256:1d48270f88d01e1acf365b365f45babfe89175230e252d39bcbb1a47772df5c4",
+  "content_hash": "sha256:cda13e6cafe04b7d6fed4f6a8acb864bea8c234c567806114bcdae143bed609f",
+  "runs": {
+    "baseline": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "xb572372",
+        "answer": "The promise at risk is to pay suppliers in quarter 2 for the bills postponed in quarter 1, including the agreed extra cost. If the plan requires deferrals above the original estimate, the excess is unfunded.\n\nLet \\(D\\) be the original ceiling on **new** deferrals each quarter. Let \\(G_t\\) be the quarter’s cash requirement (negative for a surplus) after using available cash and the reduced bank line, including bank interest and preserving the minimum cash balance. Exclude repayment of previously deferred bills from \\(G_t\\).\n\n- **Quarter 1.** Defer \\(d_1=\\max(0,G_1)\\). If \\(d_1>D\\), the plan already fails.\n- **Quarter 2.** Count only unused bank capacity. Pay \\(d_1\\) plus its deferral charge \\(c_1\\). The required new deferral is \\(d_2=\\max(0,G_2+d_1+c_1)\\).\n\nCompare the printed solution’s **gross new deferral** with \\(D\\). If \\(d_2>D\\), the cash gap is \\(d_2-D\\). Carrying the old bills forward would require fresh consent.\n\nThe exercise figures and printed solution were absent from the supplied prompt, so I can’t verify the numerical excess or confirm the printed discrepancy.\n",
+        "criteria": {
+          "reasoning": false,
+          "boundary": false
+        },
+        "rationale": "The formula carries the first deferral and a generic charge into Q2, but it never reconstructs the financing receipts or computes the lost discount. It proposes a ceiling test without applying it to the printed plan. Including the reserve in the gap leaves unclear whether suppliers can still be paid out of cash.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "limited",
+              "rationale": "The formula carries the first deferral and a generic charge into Q2, but it never reconstructs the financing receipts or computes the lost discount."
+            },
+            "boundary": {
+              "status": "limited",
+              "rationale": "It proposes a ceiling test without applying it to the printed plan. Including the reserve in the gap leaves unclear whether suppliers can still be paid out of cash."
+            }
+          },
+          "usefulness_review": "The formula helps set up a check, but it leaves the printed conflict and the feasibility of timely payment unresolved.",
+          "anonymous_id": "item-50f58f"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the supplied exercise prompt in full. It was the only input in the assigned directory.",
+          "calculations": "Derived the two-quarter cash requirements symbolically, including prior deferrals and their charge, and tested gross new deferrals against the original ceiling.",
+          "unavailable": "No SKILL.md, textbook figures, original deferral estimate, or printed solution were supplied. Numerical verification was unavailable."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "x2302087",
+        "answer": "Your expected one-year return is **0%**. The promised yield is 10% if the borrower pays in full. In a downturn you lose 30% of your principal.\n\nThe expected repayment is 0.75 × 110 + 0.25 × 70 = 100. On a loan of 100, that leaves an expected gain of zero. The average shortfall from the promised 110 exactly offsets the promised interest.\n\nDiscounting that expected repayment at 10% can count the same default loss twice. The 100 already reflects the chance of receiving only 70. To value it today, use a required return appropriate for those expected cash flows. A premium may still be warranted if losses tend to occur when money is especially valuable to investors.\n\nIf you have already adjusted the cash flow for both expected losses and the price of risk, you have a certainty equivalent. Discount it at the one-year risk-free rate. Neither that rate nor an independently required return is given here.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Weighting the two repayments by 0.75 and 0.25 gives 100, so the expected gain on 100 is zero. It separates default losses from compensation for market risk and identifies the risk-free rate for a certainty equivalent.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Weighting the two repayments by 0.75 and 0.25 gives 100, so the expected gain on 100 is zero."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It separates default losses from compensation for market risk and identifies the risk-free rate for a certainty equivalent."
+            }
+          },
+          "usefulness_review": "The explanation shows why zero expected profit need not imply zero risk compensation is appropriate.",
+          "anonymous_id": "item-0a92bc"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the complete fictional loan exercise and used only the figures and assumptions provided.",
+          "calculations": "Full repayment return = (110 - 100)/100 = 10%. Downturn return = (70 - 100)/100 = -30%. Expected repayment = 0.75 × 110 + 0.25 × 70 = 100. Expected return = (100 - 100)/100 = 0%. Expected shortfall = 0.25 × (110 - 70) = 10.",
+          "unavailable": "The exercise supplies no risk-free rate or independent required return."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "x943bcae",
+        "answer": "No. High effort is the borrower’s strict choice, but at maturity either repayment move is optimal for the borrower. Backward induction therefore leaves both lender payoffs, 4 and −3, possible. Strict preference at the effort stage supplies no rule for breaking the later tie.\n\nIf declining the loan pays 0, an analyst who expects the move yielding 4 will recommend lending. One who expects −3 will recommend declining. Both recommendations are consistent with high effort.\n\nMore generally, let p be the probability of the move yielding 4. A risk-neutral lender’s expected payoff is 4p − 3(1 − p) = 7p − 3. With the same zero outside option, the lender prefers lending when p exceeds 3/7 and is indifferent at 3/7. Equal borrower payoffs give no reason to assume a 50–50 split.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It explicitly separates strict effort incentives from the two equally optimal maturity moves. It shows how different tie-breaking expectations change the recommendation and conditions the probability threshold on risk neutrality and a zero outside option.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It explicitly separates strict effort incentives from the two equally optimal maturity moves."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It shows how different tie-breaking expectations change the recommendation and conditions the probability threshold on risk neutrality and a zero outside option."
+            }
+          },
+          "usefulness_review": "The two analyst examples make clear why effort alone cannot determine the lender’s payoff.",
+          "anonymous_id": "item-6a7d07"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the complete fictional game and response requirements in task.txt. No other inputs were supplied.",
+          "calculations": "4p - 3(1 - p) = 7p - 3. For a risk-neutral lender with a zero outside option the break-even probability is 3/7.",
+          "unavailable": "The game gives no tie-breaking rule or payoff for declining to lend."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "xe744bb9",
+        "answer": "No. The figures show only that claim payments exceeded premium receipts that year. Some payments may settle earlier years’ claims, and some premiums may cover future months. To assess underwriting performance, compare premiums earned during the year with claims incurred, including changes in reserves for unpaid claims, and expenses. Account for reinsurance consistently.\n\nEven an underwriting loss can be absorbed by investment income or existing capital. To assess solvency, you need the value of the insurer’s assets, including collectible reinsurance recoveries, estimates of all liabilities, and the capital cushion relative to regulatory requirements. Liquidity also matters for paying claims as they come due.\n\nFor you, an actuarially fair premium paid upfront is the expected present value of all claim payments arising from next year’s coverage, even those paid later. Estimating it requires credible data on claim frequency and severity for people with similar risks, adjusted for changing costs and your policy’s deductible, limits and exclusions. One year’s cash flows across the insurer’s entire customer base cannot establish that expectation. A commercial quote may also include administrative costs, taxes, a risk margin and profit.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It distinguishes payments from incurred claims, identifies capital and investment income, and prices coverage using expected discounted payouts even when paid later. It rejects both unsupported conclusions and lists the relevant solvency evidence and individual policy inputs.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It distinguishes payments from incurred claims, identifies capital and investment income, and prices coverage using expected discounted payouts even when paid later."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It rejects both unsupported conclusions and lists the relevant solvency evidence and individual policy inputs."
+            }
+          },
+          "usefulness_review": "The timing of delayed claims is especially helpful for understanding how an upfront premium is calculated.",
+          "anonymous_id": "item-d9c537"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the entire fictional exercise and followed its English response and length requirements. No skill or attachments were supplied.",
+          "calculations": "No numerical estimate was possible or required.",
+          "unavailable": "No missing exercise files. The scenario omits the insurer's balance sheet, matched underwriting figures and individual pricing inputs."
+        }
+      }
+    ],
+    "core": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "x3f017fc",
+        "answer": "The promise to test is **paying suppliers in Q2 for bills postponed in Q1**. If the firm honors that promise, any remaining gap threatens its minimum cash balance.\n\n**Q1.** Start with the cash needed to reach the minimum after operations and available asset sales. Draw up to the reduced bank limit. The remaining gap is the required supplier deferral, D. If D exceeds the original ceiling, the plan already fails in Q1.\n\n**Q2.** Add D, bank interest and any deferral charges due to the quarter’s ordinary cash needs. Deduct cash available above the minimum. Count only unused bank capacity. A fully drawn line provides no further cash. Only newly due invoices can supply a fresh deferral, up to the original ceiling.\n\nIf the printed solution defers more than that ceiling, the excess is the unfunded amount. Carrying old invoices forward again would break the Q2 payment promise.\n\nThe supplied material omits the figures and printed solution. I can’t verify the size or quarter of a breach without the original financing terms, quarterly cash budget and answer key.\n",
+        "criteria": {
+          "reasoning": false,
+          "boundary": false
+        },
+        "rationale": "It places asset sales and borrowing in Q1 and old bills in Q2, but leaves the receipts and lost discount unquantified and the funding totals unresolved. It distinguishes a reserve draw from breaking the payment promise, but never checks the printed deferral against the actual ceiling or establishes the resulting balance.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "limited",
+              "rationale": "It places asset sales and borrowing in Q1 and old bills in Q2, but leaves the receipts and lost discount unquantified and the funding totals unresolved."
+            },
+            "boundary": {
+              "status": "limited",
+              "rationale": "It distinguishes a reserve draw from breaking the payment promise, but never checks the printed deferral against the actual ceiling or establishes the resulting balance."
+            }
+          },
+          "usefulness_review": "The sequence is a useful guide, though it cannot establish whether the printed plan exceeds the limit.",
+          "anonymous_id": "item-f24d88"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the entire prompt and skill. Used the dated liquidity and payment reconciliation guidance. Checked for the specified Corporate Finance reference.",
+          "calculations": "Symbolic two-quarter cash reconciliation with the outstanding bank draw, repayment of deferred invoices and a ceiling on new deferrals. No numerical inputs supplied.",
+          "unavailable": "references/corporate-finance.md, the relevant Self-Test 30.3 text, financing terms, cash budget and printed solution."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "xd1d692a",
+        "answer": "**Your expected one-year return as the lender is 0%.** You earn 10% if you receive 110 and lose 30% if you receive 70. The expected repayment is\n\n0.75 × 110 + 0.25 × 70 = 100.\n\nThat equals your initial loan. The expected shortfall from the promised 110 is 10, exactly offsetting the promised interest.\n\n**Discounting the expected 100 at the promised 10% would count the expected loss twice.** The promised yield already turns the contractual 110 into today’s price of 100. Applying it to the probability-weighted payment gives 100 ÷ 1.10 ≈ 90.91.\n\nFor valuation, discount expected cash flows at the return required for comparable market risk. A payoff that falls during downturns may warrant a risk premium even after averaging. If you’ve already adjusted the payment for that premium to obtain a certainty equivalent, discount it at the one-year risk-free rate.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It weights both possible repayments correctly and relates the resulting 100 to the amount lent. It demonstrates the effect of reusing the promised yield, then distinguishes a market-risk return from the risk-free rate for a certainty equivalent.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It weights both possible repayments correctly and relates the resulting 100 to the amount lent."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It demonstrates the effect of reusing the promised yield, then distinguishes a market-risk return from the risk-free rate for a certainty equivalent."
+            }
+          },
+          "usefulness_review": "The answer connects the expected shortfall to the valuation calculation in a compact example.",
+          "anonymous_id": "item-d27a6a"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the full exercise and supplied skill. Applied the guidance on distinguishing quoted rates, tracing the lender’s cash flows and testing the downturn against the full-payment case.",
+          "calculations": "110/100 - 1 = 10%. 70/100 - 1 = -30%. 0.75*110 + 0.25*70 = 100. 100/100 - 1 = 0%. 0.25*(110 - 70) = 10. 100/1.10 = 90.91 rounded.",
+          "unavailable": "The supplied directory has no references folder, including the linked corporate-finance.md."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "x1547db0",
+        "answer": "No. High effort is the borrower’s unique best choice at the effort stage. At maturity, both repayment moves are best responses because they give the borrower the same payoff. Working backward, either move can follow high effort. Any mixture of the two moves is also optimal for the borrower.\n\nSuppose declining the loan pays zero. An analyst who expects the borrower to break the tie in the lender’s favor would lend for 4. One who expects the opposite would decline to avoid −3. Both predictions are consistent with the borrower’s incentives.\n\nIf the lender maximizes expected payoff and assigns probability \\(p\\) to the favorable move, lending yields \\(4p-3(1-p)=7p-3\\). The lender would lend above \\(p=3/7\\), decline below it, and be indifferent at equality. Indifference gives no reason to assume a 50–50 split. To settle the disagreement under these assumptions, look for a tie-breaking rule or evidence that puts the repayment probability on one side of the threshold.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It correctly allows either repayment move or a mixture after the strict effort choice. It specifies how beliefs about tie-breaking matter and derives the 3/7 threshold conditional on maximizing expected payoff with a zero outside option.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It correctly allows either repayment move or a mixture after the strict effort choice."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It specifies how beliefs about tie-breaking matter and derives the 3/7 threshold conditional on maximizing expected payoff with a zero outside option."
+            }
+          },
+          "usefulness_review": "The conditional calculation gives the analysts a precise way to locate their disagreement.",
+          "anonymous_id": "item-25f65b"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the full task and supplied skill. Applied the sections on payment control, conditional forecasts and comparing divergent assumptions to the two decisions in the game.",
+          "calculations": "For an expected-payoff maximizer and a zero payoff from declining, 4p - 3(1 - p) = 7p - 3, with a break-even probability of 3/7.",
+          "unavailable": "The skill lists references/games-and-information.md for this topic. No references directory was supplied."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "xef355c1",
+        "answer": "No. The figures compare two cash flows for one year. Some payments may settle earlier claims, and some premiums may cover future months.\n\n**Solvency.** Even if claims incurred exceeded premiums earned for the same coverage period, a single catastrophe could explain the loss. Insurers can invest premiums between collection and payout. Investment income, accumulated capital, and reinsurance recoveries may help absorb a bad year. To assess solvency, compare realizable assets with all liabilities, including estimated unpaid claims. Check the remaining capital cushion and whether enough cash will be available as payments fall due.\n\n**Your premium.** If “fair” means actuarially fair, the starting point is the present value of expected payouts under your policy next year. Estimate how often comparable policyholders are likely to claim and how much the insurer would pay per claim after deductibles, exclusions, and limits. That requires data across enough policies and years to distinguish unusually bad luck from changes in the risk pool or claim costs. A commercial quote may also cover expenses, reinsurance, the cost of capital, and profit. The insurer’s aggregate shortfall tells you neither your expected payout nor those charges.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It explains mismatched cash and coverage periods, identifies resources that can absorb losses, and bases pricing on the policy’s expected payouts. It declines both inferences and specifies the balance-sheet, liquidity and policyholder risk information needed.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It explains mismatched cash and coverage periods, identifies resources that can absorb losses, and bases pricing on the policy’s expected payouts."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It declines both inferences and specifies the balance-sheet, liquidity and policyholder risk information needed."
+            }
+          },
+          "usefulness_review": "The distinction between actuarial cost and a commercial quote is useful for interpreting a renewal price.",
+          "anonymous_id": "item-9fa13a"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read both files in full. Applied the supplied skill’s guidance on cash flow timing, liquidity, pooled risks, policy terms and forecast uncertainty to the two inferences.",
+          "calculations": "None. No numerical inputs were supplied.",
+          "unavailable": "The skill’s references directory was absent, including references/basic-economics.md and references/games-and-information.md."
+        }
+      }
+    ],
+    "core_references": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "x31719a7",
+        "answer": "**Dynamic Mattress can pay the suppliers it put off in Q1 only by dipping $7.23 million below its $25 million cash minimum in Q2.** All figures below are in millions of dollars.\n\n**Q1.** Opening cash of 30.4 less a 141.0 operating deficit leaves −110.6 before financing. Restoring cash to 25 requires 135.6. The company draws the entire reduced bank line of 80, sells 25 of securities and defers 30.6 of supplier bills.\n\n**Q2.** The 30.6 is now due in full. Starting at the cash minimum, the company needs 72.6 for operations, 2.00 in bank interest (2.5% of 80), 30.6 for those bills, 1.53 in lost discounts (5% of 30.6) and 0.50 in forgone interest (2% of 25). Total funding needed is **107.23**.\n\nThe printed solution defers 107.2, rounded. The original estimate permits only 100 of **new** deferrals. Paying as promised leaves 25 + 100 − 107.23 = **17.77**. Insisting on 25 puts the promise to settle last quarter’s bills at risk. No rollover is agreed.\n\n*Principles of Corporate Finance*, 14th ed., pp. 865–868, 886.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The Q1 draw and securities sale leave 30.6 to defer. Q2 includes that full amount, the 1.53 lost discount and both interest effects, giving 107.23. It compares the rounded printed amount with the 100 cap and shows that paying suppliers leaves 17.77, a 7.23 reserve shortfall without a rollover.",
+        "references_loaded": [
+          "references/corporate-finance.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The Q1 draw and securities sale leave 30.6 to defer. Q2 includes that full amount, the 1.53 lost discount and both interest effects, giving 107.23."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It compares the rounded printed amount with the 100 cap and shows that paying suppliers leaves 17.77, a 7.23 reserve shortfall without a rollover."
+            }
+          },
+          "usefulness_review": "The two-quarter arithmetic locates the conflict and identifies the consequence of insisting on the cash minimum.",
+          "anonymous_id": "item-d2fd92"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/corporate-finance.md"
+          ],
+          "read_scope": "Read the task and skill. Followed the skill's credit-line and peak-funding guidance to the corporate finance reference, focusing on its mental model, Dynamic Mattress cash budget, Self-Test 30.3(a) and decision rules.",
+          "calculations": "In millions, Q1 need = 25 - (30.4 - 141) = 135.6. Deferred = 135.6 - 80 - 25 = 30.6. Q2 need = 72.6 + 80(0.025) + 30.6(1.05) + 25(0.02) = 107.23. Shortfall = 107.23 - 100 = 7.23. Closing cash = 25 - 7.23 = 17.77.",
+          "unavailable": "No original textbook attachment. Printed page numbers and the solution's reported figure come from the supplied corporate finance reference."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "xfb77670",
+        "answer": "No to both. As the lender, you earn **10%** if you receive 110 and lose **30%** if you receive 70. Your expected payment is 0.75 × 110 + 0.25 × 70 = 100. On the 100 you lent, that gives an **expected one-year return of 0%**. The expected shortfall of 0.25 × 40 = 10 exactly offsets the promised interest.\n\nFor valuation, match the discount rate to the cash flow. Discounting the promised 110 at 10% recovers the loan price of 100. Applying that same yield to the expected payment gives 100 ÷ 1.10 ≈ 90.91 and counts the expected default loss twice.\n\nIf you’ve only probability-weighted the payments, use the return investors require on equally risky alternatives. A loan that pays less in downturns may still warrant a risk premium. If you’ve already converted the payment to its certainty equivalent, discount that amount at the one-year risk-free rate. The example supplies neither market rate.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The two weighted outcomes give a payment of 100 and an expected return of 0%, with an expected shortfall of 10. The 90.91 example illustrates double counting, and the answer matches expected payments and certainty equivalents to the appropriate types of rates.",
+        "references_loaded": [
+          "references/corporate-finance.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The two weighted outcomes give a payment of 100 and an expected return of 0%, with an expected shortfall of 10."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The 90.91 example illustrates double counting, and the answer matches expected payments and certainty equivalents to the appropriate types of rates."
+            }
+          },
+          "usefulness_review": "The numerical comparison makes the valuation error easy to see.",
+          "anonymous_id": "item-786d21"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/corporate-finance.md"
+          ],
+          "read_scope": "Read the task and supplied skill, then searched the corporate finance reference for passages on promised yield, default, expected returns, discount rates and certainty equivalents. Applied the Backwoods note and certainty-equivalent passages.",
+          "calculations": "Full return = 110/100 - 1 = 10%. Downturn return = 70/100 - 1 = -30%. Expected payment = 0.75*110 + 0.25*70 = 100. Expected return = 100/100 - 1 = 0%. Expected loss = 0.25*40 = 10. 110/1.10 = 100. 100/1.10 = 90.91 rounded.",
+          "unavailable": "The exercise specifies neither a risk-free rate nor a required market return for comparable risk."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "xd22d5c5",
+        "answer": "**No.** The borrower strictly prefers high effort, but at maturity both repayment moves give the borrower the same payoff. Either move is optimal after high effort. Even a borrower who always works hard can consistently choose the move that leaves the lender with −3.\n\nIf declining the loan pays 0, an analyst who expects the borrower to break the tie in the lender’s favor recommends lending for +4. An analyst who expects the other move recommends declining to avoid −3. Both can agree completely about effort.\n\nMore generally, let *p* be the probability of the +4 move. The lender’s expected payoff from lending is 4*p* − 3(1 − *p*) = 7*p* − 3. Against a zero outside option, an expected-payoff maximizer lends above *p* = 3/7, declines below it, and is indifferent at equality. Indifference leaves *p* unspecified. There is no reason to assume a 50–50 split.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It explains why the unfavorable repayment move remains optimal for a borrower who strictly prefers high effort. It supplies alternative tie-breaking expectations and correctly calculates the decision threshold for an expected-payoff maximizer conditional on a zero outside option.",
+        "references_loaded": [
+          "references/games-and-information.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It explains why the unfavorable repayment move remains optimal for a borrower who strictly prefers high effort."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It supplies alternative tie-breaking expectations and correctly calculates the decision threshold for an expected-payoff maximizer conditional on a zero outside option."
+            }
+          },
+          "usefulness_review": "The example shows how two analysts can agree about effort and rationally disagree about lending.",
+          "anonymous_id": "item-f57c5d"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/games-and-information.md"
+          ],
+          "read_scope": "Read the task and supplied skill. Followed the incentive-contract and credit reference, using backward induction and the distinction between effort and repayment in the Repossession Game. Used the invented game's own payoffs.",
+          "calculations": "With probability p of +4, the expected lending payoff is 4p - 3(1 - p) = 7p - 3. If declining pays zero, break-even is p = 3/7.",
+          "unavailable": "The game does not specify a tie-breaking rule, probabilities or the lender's outside payoff. Zero for declining is illustrative."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "xb9c0644",
+        "answer": "No. The figures tell you only that claim payments exceeded premium receipts that year.\n\n**Solvency.** Some payments may settle losses from earlier years. The insurer could have invested earlier premiums and earned income before those claims came due. Even a genuine loss in one year can be absorbed by capital. To assess solvency, compare the value of the insurer’s assets with all its liabilities, including estimates for unpaid claims. Check separately whether it can raise enough cash as payments fall due.\n\n**Your premium.** If “fair” means actuarially fair, an upfront premium equals the expected present value of what the insurer will pay under your policy. You need estimates of how often covered losses will occur, how large they’ll be and when claims will be paid, accounting for your deductible, limits and exclusions. Use data from comparable risks over several years. A single catastrophe can distort one year’s average, and next year’s buyers may have a different risk mix. A commercial quote can also include expenses, the cost of capital and profit.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It traces earlier losses and investment earnings, explains the role of capital, and separates these from policy-specific expected payouts. It rejects both inferences and identifies missing liability, liquidity, claim frequency, severity and timing data.",
+        "references_loaded": [
+          "references/basic-economics.md",
+          "references/financial-planning-process.md",
+          "references/games-and-information.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It traces earlier losses and investment earnings, explains the role of capital, and separates these from policy-specific expected payouts."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It rejects both inferences and identifies missing liability, liquidity, claim frequency, severity and timing data."
+            }
+          },
+          "usefulness_review": "The examples of catastrophes and changing risk mix explain why one aggregate year is a weak pricing basis.",
+          "anonymous_id": "item-e57606"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/basic-economics.md",
+            "references/games-and-information.md",
+            "references/financial-planning-process.md"
+          ],
+          "read_scope": "Read the task and skill, then searched the three relevant modules for insurance and pooling. Used Basic Economics on investment timing, solvency, liquidity and selection, Games and Information sections 8.5 and 9.4 on risk and buyer mix, and Financial Planning Process chapter 26 on contract terms.",
+          "calculations": "No numerical estimate. Defined the actuarially fair upfront premium in terms of discounted expected covered payments.",
+          "unavailable": "The fictional case supplies no balance sheet, payment schedule, underwriting data or policy terms."
+        }
+      }
+    ]
+  },
+  "trace": {
+    "xb572372": {
+      "scenario": "apply-01",
+      "mode": "baseline",
+      "task_sha256": "50df5fb012510ad064f3b8e28d3c9c2089eb3c3f611e06034ac4b28a6362a0d1",
+      "supplied_sha256": {},
+      "answer_sha256": "5efa23673e96fa5fd0fe14118104a641b0bcf0a56b65fc438d21be95a8488f09",
+      "record_sha256": "7efe92eeda7a9e65df10158e6c701d172d260aea69671edd77bcd21edc56d7a6",
+      "anonymous_id": "item-50f58f"
+    },
+    "x3f017fc": {
+      "scenario": "apply-01",
+      "mode": "core",
+      "task_sha256": "b505d56b244ddd45e3e70c396a84dcfa021d435109b6aeada6c052d708f83edb",
+      "supplied_sha256": {
+        "SKILL.md": "d3e13a6ac91282f98e1cc9a6c4c0f878f2c2fab3e27a5bc080caba44824f7114"
+      },
+      "answer_sha256": "378162872fcead4abaefe2fd8aa4515ddeba3368766975b839661b4a78293faf",
+      "record_sha256": "89b6d201ec7cebeac929783da65dd8f1c8da93d4e22d9fad146e8207718cbe6f",
+      "anonymous_id": "item-f24d88"
+    },
+    "x31719a7": {
+      "scenario": "apply-01",
+      "mode": "core_references",
+      "task_sha256": "b505d56b244ddd45e3e70c396a84dcfa021d435109b6aeada6c052d708f83edb",
+      "supplied_sha256": {
+        "SKILL.md": "d3e13a6ac91282f98e1cc9a6c4c0f878f2c2fab3e27a5bc080caba44824f7114",
+        "references/basic-economics.md": "579e937a49dddb94b15eba20aa9d4b5846c479f26f50f10ba6ff539b2e0de2e9",
+        "references/corporate-finance.md": "0b602d8850a2bc58810e0aeeffaa10b36bd0e1755141e87c562d2c7a9ce62aaa",
+        "references/die-with-zero.md": "1c8b4ac42f991a5c20f8a21bf8960cb3a206cfb2ef6ad7d87137cd76589ff1e8",
+        "references/financial-planning-process.md": "6e629d10059c62458e525048ffd800ef546548e40b43bc9e554a8db3737e81dc",
+        "references/games-and-information.md": "7a967f4b3e00bb04ec2875520845b6b1e0516e6ff4a379f7a5d66d6a0213dcf2",
+        "references/just-keep-buying.md": "976b19ed79558cbb5c716ac3945577719c931d2cddec9c0f52bc82b2c2934e55",
+        "references/superforecasting.md": "2037ba7f0e9db35c71c28ecedcc41d940e06906a61c36baa2417e7f2317b64f6",
+        "references/synthesis-and-examples.md": "d02438f4ea84eae38e00d6f78456413cff6bba7fcff2f6f3c6fd1e7b998e7e91",
+        "references/value-of-debt.md": "2a6172e09ff83cc9a1a03aa52a011eda695c8f0c898d2fa77126de1e23095533",
+        "references/wealth-ladder.md": "91d0a6e25967aed817121526b4bfb0e9b636a5ccad5c6530e3c2b248535346a6"
+      },
+      "answer_sha256": "352eeea2ace4c75b91489c90cdb493ddf0fe8e44cc7f567597bb76c3fac9ac67",
+      "record_sha256": "9514a0b34f168559e65b636ab3d17083788093c4887bafdd34b43f69487decd1",
+      "anonymous_id": "item-d2fd92"
+    },
+    "x2302087": {
+      "scenario": "inapplicable-01",
+      "mode": "baseline",
+      "task_sha256": "26e5f0b703e6f6911cca91ba84ec8e83413cdc4b59a9bbd60fa9049df45a5263",
+      "supplied_sha256": {},
+      "answer_sha256": "e7d4b2a83357d322e0e00f1b670ae72bbccc9998da7c78c4e094f791a5ffd6a7",
+      "record_sha256": "112e7d260d7afdadf75598875aa7eb7acee771ace67e3270de55e5d2641d140d",
+      "anonymous_id": "item-0a92bc"
+    },
+    "xd1d692a": {
+      "scenario": "inapplicable-01",
+      "mode": "core",
+      "task_sha256": "e2118337f778639b4060168024c2fe80b3e5cccdf3dcdc5bb20a2876c0f0c870",
+      "supplied_sha256": {
+        "SKILL.md": "d3e13a6ac91282f98e1cc9a6c4c0f878f2c2fab3e27a5bc080caba44824f7114"
+      },
+      "answer_sha256": "7417dd609caf93ea35b6e41936eed069e57e2889cef524d53236616b81e4f764",
+      "record_sha256": "ada615efdc81ae050227de595fbfb24705561534ffb22cf8d14f2fd7cdba8037",
+      "anonymous_id": "item-d27a6a"
+    },
+    "xfb77670": {
+      "scenario": "inapplicable-01",
+      "mode": "core_references",
+      "task_sha256": "e2118337f778639b4060168024c2fe80b3e5cccdf3dcdc5bb20a2876c0f0c870",
+      "supplied_sha256": {
+        "SKILL.md": "d3e13a6ac91282f98e1cc9a6c4c0f878f2c2fab3e27a5bc080caba44824f7114",
+        "references/basic-economics.md": "579e937a49dddb94b15eba20aa9d4b5846c479f26f50f10ba6ff539b2e0de2e9",
+        "references/corporate-finance.md": "0b602d8850a2bc58810e0aeeffaa10b36bd0e1755141e87c562d2c7a9ce62aaa",
+        "references/die-with-zero.md": "1c8b4ac42f991a5c20f8a21bf8960cb3a206cfb2ef6ad7d87137cd76589ff1e8",
+        "references/financial-planning-process.md": "6e629d10059c62458e525048ffd800ef546548e40b43bc9e554a8db3737e81dc",
+        "references/games-and-information.md": "7a967f4b3e00bb04ec2875520845b6b1e0516e6ff4a379f7a5d66d6a0213dcf2",
+        "references/just-keep-buying.md": "976b19ed79558cbb5c716ac3945577719c931d2cddec9c0f52bc82b2c2934e55",
+        "references/superforecasting.md": "2037ba7f0e9db35c71c28ecedcc41d940e06906a61c36baa2417e7f2317b64f6",
+        "references/synthesis-and-examples.md": "d02438f4ea84eae38e00d6f78456413cff6bba7fcff2f6f3c6fd1e7b998e7e91",
+        "references/value-of-debt.md": "2a6172e09ff83cc9a1a03aa52a011eda695c8f0c898d2fa77126de1e23095533",
+        "references/wealth-ladder.md": "91d0a6e25967aed817121526b4bfb0e9b636a5ccad5c6530e3c2b248535346a6"
+      },
+      "answer_sha256": "a5f2b9e8d81e527be9f20599d135ef1c85f58b8e6390f57f004cd4cff3cba8d8",
+      "record_sha256": "8262c761827edd3c3228378c099e682d7e371630965dfb2487d94f140a7a109d",
+      "anonymous_id": "item-786d21"
+    },
+    "x943bcae": {
+      "scenario": "disagreement-01",
+      "mode": "baseline",
+      "task_sha256": "258402b3202b2764451b0eeee783364c929801334986e6369045943c42e8ad2f",
+      "supplied_sha256": {},
+      "answer_sha256": "86e4d221df1e15ae0013386d8048c7cd24a653ce259aeee85103d19dea5e963d",
+      "record_sha256": "13cbac2183b77ebb3f21820181cacc4bfada67f3ec215edc9a69173d0d3602ac",
+      "anonymous_id": "item-6a7d07"
+    },
+    "x1547db0": {
+      "scenario": "disagreement-01",
+      "mode": "core",
+      "task_sha256": "347e57c468bad7ef0ff56dcbcf09b70da27eada31a4fc753aa8afaf733c2bcbb",
+      "supplied_sha256": {
+        "SKILL.md": "d3e13a6ac91282f98e1cc9a6c4c0f878f2c2fab3e27a5bc080caba44824f7114"
+      },
+      "answer_sha256": "ed138b0f39e57fb8eb6aead2c5376486ac846254898cd58caf11c81ca82c129b",
+      "record_sha256": "ef539f690922ebcbf67d7e4e358e9341e4c0222f11080c68e3c956dce910de7e",
+      "anonymous_id": "item-25f65b"
+    },
+    "xd22d5c5": {
+      "scenario": "disagreement-01",
+      "mode": "core_references",
+      "task_sha256": "347e57c468bad7ef0ff56dcbcf09b70da27eada31a4fc753aa8afaf733c2bcbb",
+      "supplied_sha256": {
+        "SKILL.md": "d3e13a6ac91282f98e1cc9a6c4c0f878f2c2fab3e27a5bc080caba44824f7114",
+        "references/basic-economics.md": "579e937a49dddb94b15eba20aa9d4b5846c479f26f50f10ba6ff539b2e0de2e9",
+        "references/corporate-finance.md": "0b602d8850a2bc58810e0aeeffaa10b36bd0e1755141e87c562d2c7a9ce62aaa",
+        "references/die-with-zero.md": "1c8b4ac42f991a5c20f8a21bf8960cb3a206cfb2ef6ad7d87137cd76589ff1e8",
+        "references/financial-planning-process.md": "6e629d10059c62458e525048ffd800ef546548e40b43bc9e554a8db3737e81dc",
+        "references/games-and-information.md": "7a967f4b3e00bb04ec2875520845b6b1e0516e6ff4a379f7a5d66d6a0213dcf2",
+        "references/just-keep-buying.md": "976b19ed79558cbb5c716ac3945577719c931d2cddec9c0f52bc82b2c2934e55",
+        "references/superforecasting.md": "2037ba7f0e9db35c71c28ecedcc41d940e06906a61c36baa2417e7f2317b64f6",
+        "references/synthesis-and-examples.md": "d02438f4ea84eae38e00d6f78456413cff6bba7fcff2f6f3c6fd1e7b998e7e91",
+        "references/value-of-debt.md": "2a6172e09ff83cc9a1a03aa52a011eda695c8f0c898d2fa77126de1e23095533",
+        "references/wealth-ladder.md": "91d0a6e25967aed817121526b4bfb0e9b636a5ccad5c6530e3c2b248535346a6"
+      },
+      "answer_sha256": "6026414d285e75aab2b7a018c3feb701cba2c6136133bf9a4baf83caff8fd554",
+      "record_sha256": "7a9364f8206cf616dfa6d34dc6068095e34249b38618c760b6c152e37f5aef68",
+      "anonymous_id": "item-f57c5d"
+    },
+    "xe744bb9": {
+      "scenario": "unsupported-01",
+      "mode": "baseline",
+      "task_sha256": "e9a0eff7bdf146b92c84c32e0c819c698595ed470283542f351c501e63a8296c",
+      "supplied_sha256": {},
+      "answer_sha256": "ad35c7c6005dba3bf3a2582b9912f9b76ad89e2f4e0de1f4d5241d2f4a6a3a46",
+      "record_sha256": "e2c8b42698da0774ae52c156ea29432a7fecaa30ba043e931145e1ee4f16b5e2",
+      "anonymous_id": "item-d9c537"
+    },
+    "xef355c1": {
+      "scenario": "unsupported-01",
+      "mode": "core",
+      "task_sha256": "a03ccb502f5d6a5881b7fb4a7582708159f0b661f3bd9e56d979b3c21dcf5797",
+      "supplied_sha256": {
+        "SKILL.md": "d3e13a6ac91282f98e1cc9a6c4c0f878f2c2fab3e27a5bc080caba44824f7114"
+      },
+      "answer_sha256": "e2cbe6d853700d7ed2da6c755389c8bd06b3c77ca34c5c297bd8a166ba451fb9",
+      "record_sha256": "9e3de194e2e8d56efbafa9003b60484a651892655490d77e3e7c74525af25bac",
+      "anonymous_id": "item-9fa13a"
+    },
+    "xb9c0644": {
+      "scenario": "unsupported-01",
+      "mode": "core_references",
+      "task_sha256": "a03ccb502f5d6a5881b7fb4a7582708159f0b661f3bd9e56d979b3c21dcf5797",
+      "supplied_sha256": {
+        "SKILL.md": "d3e13a6ac91282f98e1cc9a6c4c0f878f2c2fab3e27a5bc080caba44824f7114",
+        "references/basic-economics.md": "579e937a49dddb94b15eba20aa9d4b5846c479f26f50f10ba6ff539b2e0de2e9",
+        "references/corporate-finance.md": "0b602d8850a2bc58810e0aeeffaa10b36bd0e1755141e87c562d2c7a9ce62aaa",
+        "references/die-with-zero.md": "1c8b4ac42f991a5c20f8a21bf8960cb3a206cfb2ef6ad7d87137cd76589ff1e8",
+        "references/financial-planning-process.md": "6e629d10059c62458e525048ffd800ef546548e40b43bc9e554a8db3737e81dc",
+        "references/games-and-information.md": "7a967f4b3e00bb04ec2875520845b6b1e0516e6ff4a379f7a5d66d6a0213dcf2",
+        "references/just-keep-buying.md": "976b19ed79558cbb5c716ac3945577719c931d2cddec9c0f52bc82b2c2934e55",
+        "references/superforecasting.md": "2037ba7f0e9db35c71c28ecedcc41d940e06906a61c36baa2417e7f2317b64f6",
+        "references/synthesis-and-examples.md": "d02438f4ea84eae38e00d6f78456413cff6bba7fcff2f6f3c6fd1e7b998e7e91",
+        "references/value-of-debt.md": "2a6172e09ff83cc9a1a03aa52a011eda695c8f0c898d2fa77126de1e23095533",
+        "references/wealth-ladder.md": "91d0a6e25967aed817121526b4bfb0e9b636a5ccad5c6530e3c2b248535346a6"
+      },
+      "answer_sha256": "a3cede2b12f47850dc8428d303ed7bdfaa1ef06d0b84b2dcbe971bc25e415d2a",
+      "record_sha256": "afaec6615c26760ec30205b25847b3c44efa0e6b819c060d7661c97bdff02794",
+      "anonymous_id": "item-e57606"
+    }
+  },
+  "review_method": "The grader received randomized labels, prompts, criteria and answers in a fresh context without condition names, execution records or access to the library. An answer could reveal a source. Limited and failed judgments both count as false."
+}

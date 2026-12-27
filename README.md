@@ -188,6 +188,10 @@ Connections show primary contributions, not a required reading order or agreemen
 
 ## Coverage and validation
 
+### Three books behind the household decision
+
+Suppose a new job pays more but moves most of the difference into a year-end bonus. Will the household be able to meet a tuition bill in September? The timing of cash, the employer's power to determine the payout and the alternative use of the household's time can change the answer independently. The [chapter review](fidelity-ledger/chapter-2026-12-27/README.md) traces these distinctions to *Basic Economics*, *Principles of Corporate Finance* and *Games and Information*. It includes textbook reviews, appendices and cases, with reasons to leave some material out. The local 8,500-token limit still applies to each module.
+
 ### What kind of distillation this is
 
 Source modules identify the reasoning, examples and limits behind a decision. The [synthesis](references/synthesis-and-examples.md) separates the planner’s own examples and reconstructions from the books. The textbook’s historical US rules, terms, rates and professional standards require verification against current authority and actual policy documents.
@@ -196,7 +200,7 @@ Source modules identify the reasoning, examples and limits behind a decision. Th
 
 Built in the multi-source skill-library pattern (see [Books-to-Skill-Refs](https://github.com/ariel-lee-1023/Books-to-Skill-Refs)). The nine source books remain the property of their respective rights holders.
 
-The 2026-12-27 revision follows this repository’s existing descriptive module paths. Original source books and extraction files are not included. See [the source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) for retained and excluded material and [evaluation](fidelity-ledger/evaluation.md) for what was actually checked. The [source audit](fidelity-ledger/coverage-audit.md) details the chapter review, checks against original tables, conflicting figures and exclusions. The [validation record](fidelity-ledger/validation.json) distinguishes generic and native checks. Controlled behavioral acceptance remains unrun.
+The 2026-12-27 revision follows this repository’s existing descriptive module paths. Original source books and extraction files are not included. See [the source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) for retained and excluded material and [evaluation](fidelity-ledger/evaluation.md) for what was actually checked. The [source audit](fidelity-ledger/coverage-audit.md) details the chapter review, checks against original tables, conflicting figures and exclusions. The [validation record](fidelity-ledger/validation.json) distinguishes generic and native checks. A [four-question comparison](fidelity-ledger/chapter-2026-12-27/development/README.md) tests the use of the revised chapters. The separate acceptance suite remains unrun.
 
 The [household examples](references/synthesis-and-examples.md) show how the answer can change when twelve college bills are paid on their own dates, an insurer pays only after a loss, or monthly interest continues after retirement. The [calculation checks](fidelity-ledger/calculation-checks.md) reproduce the arithmetic and preserve differences from the printed examples. The readings use nine works. A matching PDF and Markdown count as two representations of one work.
 

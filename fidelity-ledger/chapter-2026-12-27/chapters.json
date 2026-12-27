@@ -1,0 +1,2330 @@
+{
+  "previous_commit": "b69c471157389acdec84733613d0bddcf4097e02",
+  "works": {
+    "10": {
+      "title": "Thomas Sowell — Basic Economics (4th ed., 2011)",
+      "reference": "references/basic-economics.md",
+      "length": {
+        "previous": [
+          4140,
+          4391
+        ],
+        "revised": [
+          7930,
+          8252
+        ],
+        "sections": 26,
+        "depth": "study",
+        "type": "text",
+        "estimate": 10949,
+        "comparison": [
+          9854,
+          12043
+        ],
+        "position": "below",
+        "previous_sha256": "02debebc303743a09e0b1f80b3f3b4e68febb4fe764a89e0af2b1ee8aa6adc35",
+        "revised_sha256": "579e937a49dddb94b15eba20aa9d4b5846c479f26f50f10ba6ff539b2e0de2e9"
+      },
+      "chapters": [
+        {
+          "unit": "P · Preface and identification",
+          "where": "Preface and copyright, EPUB 004 and 305",
+          "ids": [
+            "F0001",
+            "F0002"
+          ],
+          "finding": "The fourth edition adds a history chapter and extends corporations. The copyright page identifies 2011 and the eISBN even though the OPF date is in 2010.",
+          "action": "excluded",
+          "destination": "Edition identity in source line. Teaching aids and publication apparatus add no separate planning method."
+        },
+        {
+          "unit": "1 · What Is Economics?",
+          "where": "Ch. 1, alternative uses and allocation without a money price",
+          "ids": [
+            "F0003",
+            "F0004"
+          ],
+          "finding": "An allocation still displaces alternatives when no payment changes hands. The value of scarce time depends on where it can change the outcome.",
+          "action": "expanded",
+          "destination": "How much of which alternative is actually being given up?"
+        },
+        {
+          "unit": "2 · The Role of Prices",
+          "where": "Ch. 2, Incremental Substitution and “Real” Value",
+          "ids": [
+            "F0005",
+            "F0006",
+            "F0007",
+            "F0012",
+            "F0013"
+          ],
+          "finding": "Prices transmit competing uses of milk. A local employer’s exit can remove buyers and bring additional houses to market at once, weakening the basis for the earlier valuation.",
+          "action": "expanded",
+          "destination": "When a home and a wage depend on the same town"
+        },
+        {
+          "unit": "3 · Price Controls",
+          "where": "Ch. 3, Demand and Supply under Rent Control, Scarcity versus Shortage and Quality Deterioration",
+          "ids": [
+            "F0008",
+            "F0009",
+            "F0010",
+            "F0011",
+            "F0014"
+          ],
+          "finding": "At the controlled rent, separate or larger households can absorb unchanged housing stock. Maintenance and new building can respond on a longer horizon.",
+          "action": "expanded",
+          "destination": "When a home and a wage depend on the same town"
+        },
+        {
+          "unit": "4 · An Overview of prices and markets",
+          "where": "Ch. 4, Systemic Causation, Incremental Substitution and The Meaning of “Costs”",
+          "ids": [
+            "F0015",
+            "F0016",
+            "F0017",
+            "F0028",
+            "F0029"
+          ],
+          "finding": "The $5,000 loan and fifty $100 loans absorb unequal processing resources. Whole-purpose rankings also fail the bandage comparison when the next unit is the question.",
+          "action": "retained",
+          "destination": "One quoted charge, three comparisons"
+        },
+        {
+          "unit": "5 · The Rise and Fall of Businesses",
+          "where": "Ch. 5, Adjusting to Changes, Social Changes and Economic Changes",
+          "ids": [
+            "F0018",
+            "F0019",
+            "F0020"
+          ],
+          "finding": "Car transport and cold storage changed customer trip size and store costs. Rival locations overtook the chain. Card earnings could also hide losses on goods.",
+          "action": "expanded",
+          "destination": "When a low margin works and when it stops working"
+        },
+        {
+          "unit": "6 · The Role of Profits and Losses",
+          "where": "Ch. 6, Profit Rates, Costs and Capacity and “Passing On” Costs and Savings",
+          "ids": [
+            "F0021",
+            "F0022",
+            "F0023",
+            "F0024",
+            "F0030"
+          ],
+          "finding": "Margin, turnover and total capital have distinct denominators. Filling spare cabins avoids the added ship required at capacity. Rival cost changes constrain pass-through.",
+          "action": "expanded",
+          "destination": "When a low margin works and when it stops working"
+        },
+        {
+          "unit": "7 · Big Business and Government",
+          "where": "Ch. 7, Corporations and Corporate Governance",
+          "ids": [
+            "F0025",
+            "F0026"
+          ],
+          "finding": "Hoover’s donor-funded undertaking exposed a banker’s savings. Limited liability facilitates participation by dispersed owners who cannot all supervise management.",
+          "action": "expanded",
+          "destination": "A solvent balance sheet and a missed payment"
+        },
+        {
+          "unit": "8 · An Overview of industry and commerce",
+          "where": "Ch. 8, Agents and Franchises",
+          "ids": [
+            "F0027"
+          ],
+          "finding": "An agent can improve the match, timing and decision to repair before sale. Franchisees and chains contribute different local and transferable knowledge.",
+          "action": "expanded",
+          "destination": "What would make an intermediary worth the fee?"
+        },
+        {
+          "unit": "9 · Productivity and Pay",
+          "where": "Ch. 9, Productivity, Income “Distribution”, Trends over Time, Differences in Skills and Capital, Labor, and Efficiency",
+          "ids": [
+            "F0031",
+            "F0032",
+            "F0033",
+            "F0034",
+            "F0035",
+            "F0120",
+            "F0121",
+            "F0122"
+          ],
+          "finding": "Pay per hour can rise as unit labor cost falls with output. Annual totals compare different earner counts, hours and one-off receipts. A continuing income bracket need not contain the same people.",
+          "action": "expanded",
+          "destination": "The next salary depends on a transition"
+        },
+        {
+          "unit": "10 · Controlled Labor Markets",
+          "where": "Ch. 10, Job Security, Unemployment and Working Conditions",
+          "ids": [
+            "F0036",
+            "F0037",
+            "F0038"
+          ],
+          "finding": "Fixed costs of hiring can outweigh overtime premia. A comparison of continuing employers misses closures. The net effect on families also requires the location and size of losses.",
+          "action": "expanded",
+          "destination": "What changes when a job becomes more expensive?"
+        },
+        {
+          "unit": "11 · An Overview of work and pay",
+          "where": "Ch. 11, Promotions Ladders and Employment and Unemployment",
+          "ids": [
+            "F0039",
+            "F0040",
+            "F0041"
+          ],
+          "finding": "A ladder can restrict entry and transfer a strong worker into an ill-fitting job. Search, spell duration and leaving the labor force change the meaning of an unemployment rate.",
+          "action": "expanded",
+          "destination": "The next salary depends on a transition"
+        },
+        {
+          "unit": "12 · Investment and Speculation",
+          "where": "Ch. 12, Human Capital, Speculation, Inventories, Investment and Allocation, Prices and Present Values",
+          "ids": [
+            "F0042",
+            "F0043",
+            "F0044",
+            "F0045",
+            "F0046",
+            "F0047",
+            "F0048",
+            "F0049"
+          ],
+          "finding": "The $90 crop price insures the delivery price against $50 and $150 outcomes. A cheap missing part can interrupt a costly production chain. The loan example fixes repayment shares and the annuity example specifies the sex and age of its recipient.",
+          "action": "expanded",
+          "destination": "What time changes — chapters 12 and 14"
+        },
+        {
+          "unit": "13 · Risks and Insurance",
+          "where": "Ch. 13, Bonds through Government Programs",
+          "ids": [
+            "F0050",
+            "F0051",
+            "F0052",
+            "F0053",
+            "F0054",
+            "F0055",
+            "F0056",
+            "F0057",
+            "F0058",
+            "F0059",
+            "F0060",
+            "F0061",
+            "F0062",
+            "F0063"
+          ],
+          "finding": "The price of a fixed claim changes with the competing yield. Priority and actual recovery differ. Correct the annuity comparison to keep the quoted male and female terms. Selection into a voluntary pool can upset the assumed mix without any change in behavior.",
+          "action": "corrected",
+          "destination": "What is fixed and what remains at risk — chapter 13"
+        },
+        {
+          "unit": "14 · An Overview of time and risk",
+          "where": "Ch. 14, Time and Money, Economic Adjustments, Time and Politics, Time and Foresight",
+          "ids": [
+            "F0064",
+            "F0065",
+            "F0066",
+            "F0067",
+            "F0068"
+          ],
+          "finding": "Delay imposes finance costs on a borrower, a change of pension age moves a dated payment, and behavior can shift before a rule takes effect. A committed hotel and the next investment respond on different horizons.",
+          "action": "expanded",
+          "destination": "What time changes — chapters 12 and 14"
+        },
+        {
+          "unit": "15 · National Output",
+          "where": "Ch. 15, Output and Demand, Measuring National Output, The Changing Composition of Output",
+          "ids": [
+            "F0069",
+            "F0070",
+            "F0071"
+          ],
+          "finding": "Wartime consumption ran down assets without replacement. An item entering a price basket late can have undergone large price cuts before inclusion. Savings re-lent and cash held idle have different effects on expenditure.",
+          "action": "expanded",
+          "destination": "What a quoted dollar amount can buy"
+        },
+        {
+          "unit": "16 · Money and the Banking System",
+          "where": "Ch. 16, Deflation, Fractional Reserve Banking and Government and Risk",
+          "ids": [
+            "F0072",
+            "F0073",
+            "F0074",
+            "F0075"
+          ],
+          "finding": "The real value of fixed claims can rise with falling prices while the debtor’s nominal earnings collapse. The creditor benefits only on collection. Reserves are measured against deposit dollars and local depositors and borrowers can share a shock.",
+          "action": "expanded",
+          "destination": "What a quoted dollar amount can buy"
+        },
+        {
+          "unit": "17 · Government Functions",
+          "where": "Ch. 17, Property Rights and External Costs and Benefits",
+          "ids": [
+            "F0076",
+            "F0077",
+            "F0078"
+          ],
+          "finding": "The return on keeping a tenant can reverse if vacancy permits a change of use. The driver receiving protection from a mud flap differs from its purchaser, illustrating why the private and total benefit can diverge.",
+          "action": "expanded",
+          "destination": "When a home and a wage depend on the same town"
+        },
+        {
+          "unit": "18 · Government Finance",
+          "where": "Ch. 18, The Incidence of Taxation, Costs vs. Expenditures, Government Obligations",
+          "ids": [
+            "F0079",
+            "F0080",
+            "F0081",
+            "F0082",
+            "F0083"
+          ],
+          "finding": "A $50,000 contribution with $10,000 of other labor costs sets a wage ceiling. Nominal gains, redevelopment values, guarantees and pension financing each require a different comparison base.",
+          "action": "expanded",
+          "destination": "What changes when a job becomes more expensive?"
+        },
+        {
+          "unit": "19 · An Overview of the national economy",
+          "where": "Ch. 19, The Fallacy of Composition, Banking, Incentives and Constraints",
+          "ids": [
+            "F0084",
+            "F0085",
+            "F0124"
+          ],
+          "finding": "Easier terms for existing debtors can change future access through collection costs. Sectoral losses can coexist with expansion elsewhere. The separate bank-ownership example concerns selection of borrowers and supplies no quantitative yield or credit estimate.",
+          "action": "expanded",
+          "destination": "One quoted charge, three comparisons"
+        },
+        {
+          "unit": "20 · International Trade",
+          "where": "Ch. 20, Comparative Advantage, both embedded output tables, and Saving Jobs",
+          "ids": [
+            "F0086",
+            "F0087"
+          ],
+          "finding": "Both figures confirm 200 chair workers and 300 television workers on each side initially. Reallocation raises both outputs while holding worker counts and rates fixed. Trade restrictions and retaliation can complicate inference about jobs.",
+          "action": "expanded",
+          "destination": "How much of which alternative is actually being given up?"
+        },
+        {
+          "unit": "21 · International Transfers of Wealth",
+          "where": "Ch. 21, International Investments, Remittances, Foreign Aid, The International Monetary System",
+          "ids": [
+            "F0088",
+            "F0089",
+            "F0090",
+            "F0091",
+            "F0094"
+          ],
+          "finding": "A house may support a secured loan only with recognized rights. A stronger euro can reduce the cost of dollar debt but raise a dollar buyer’s price. Remittances transfer purchasing power while bank deposits create offsetting claims.",
+          "action": "expanded",
+          "destination": "Who can pledge the asset and in what currency is payment due?"
+        },
+        {
+          "unit": "22 · An Overview of the international economy",
+          "where": "Ch. 22, The Role of Trade and The Role of International Investment",
+          "ids": [
+            "F0092",
+            "F0093"
+          ],
+          "finding": "Equal risk is a premise for comparing yields. A public backstop moves the loss from the investor. Sector job losses can coexist with wider gains and barriers to using property can restrict domestic capital too.",
+          "action": "expanded",
+          "destination": "Who can pledge the asset and in what currency is payment due?"
+        },
+        {
+          "unit": "23 · Myths about Markets",
+          "where": "Ch. 23, Different Prices for the “Same” Thing and Brand Names",
+          "ids": [
+            "F0095",
+            "F0096",
+            "F0097",
+            "F0123"
+          ],
+          "finding": "The $80–125 list and the later weekly shopping study are separate. Availability and checkout times change the service. Finance terms, rebates, recourse and a supplier’s identifiable record also differentiate offers.",
+          "action": "expanded",
+          "destination": "The real price of a cheaper purchase"
+        },
+        {
+          "unit": "24 · “Non-Economic” Values",
+          "where": "Ch. 24, Saving Lives and “Unmet Needs”",
+          "ids": [
+            "F0098",
+            "F0099"
+          ],
+          "finding": "Spending on one means of protection can displace another. The symbolic fivefold example assumes a specified alternative cost and effectiveness. The estimates are insufficient to assign a universal cash value to life.",
+          "action": "expanded",
+          "destination": "How much of which alternative is actually being given up?"
+        },
+        {
+          "unit": "25 · The History of Economics",
+          "where": "Ch. 25, The “Marginalist” Revolution and Scientific Analysis",
+          "ids": [
+            "F0100",
+            "F0101"
+          ],
+          "finding": "Menger and Jevons put the next unit in the context of existing supply to the buyer. Marshall combines this demand with production costs. A conditional claim differs from predicting the circumstances.",
+          "action": "expanded",
+          "destination": "How much of which alternative is actually being given up?"
+        },
+        {
+          "unit": "26 · Parting Thoughts",
+          "where": "Ch. 26, distinctions, incentives and empirical comparison",
+          "ids": [
+            "F0102",
+            "F0103",
+            "F0104",
+            "F0105"
+          ],
+          "finding": "An hourly rate and output cost have different denominators. A change in terms can alter the number of transactions and the first effect can differ from the eventual one.",
+          "action": "expanded",
+          "destination": "Decision Rules & Judgment"
+        },
+        {
+          "unit": "Q1 · Questions on prices and markets",
+          "where": "Questions, Part I, items 1–4 and 9–10",
+          "ids": [
+            "F0106",
+            "F0107"
+          ],
+          "finding": "The immediate release of occupied space and the longer building response provide separate tests.",
+          "action": "compressed",
+          "destination": "When a home and a wage depend on the same town"
+        },
+        {
+          "unit": "Q2 · Questions on industry and commerce",
+          "where": "Questions, Part II, items 4 and 10–14",
+          "ids": [
+            "F0108",
+            "F0109"
+          ],
+          "finding": "The prompts link suburban relocation, off-season use and the return on a smaller margin to their chapter mechanisms.",
+          "action": "compressed",
+          "destination": "When a low margin works and when it stops working"
+        },
+        {
+          "unit": "Q3 · Questions on work and pay",
+          "where": "Questions, Part III, items 3–6 and 12",
+          "ids": [
+            "F0110",
+            "F0111"
+          ],
+          "finding": "The comparison requires distinguishing a changing bracket from a continuing group and productivity from personal effort.",
+          "action": "compressed",
+          "destination": "The next salary depends on a transition"
+        },
+        {
+          "unit": "Q4 · Questions on time and risk",
+          "where": "Questions, Part IV, items 1–6 and 10–15",
+          "ids": [
+            "F0112",
+            "F0113"
+          ],
+          "finding": "The contrasting driver and fleet, returns to training, future fruit and costly credit confirm distinct applications of the same timing and pooling mechanisms.",
+          "action": "compressed",
+          "destination": "Why transfer can be worth its price — chapters 12–13"
+        },
+        {
+          "unit": "Q5 · Questions on national output and obligations",
+          "where": "Questions, Part V, items 2–7 and 14",
+          "ids": [
+            "F0114",
+            "F0115"
+          ],
+          "finding": "The wartime expenditure comparison tests the difference between drawing down stock and increasing output.",
+          "action": "compressed",
+          "destination": "What a quoted dollar amount can buy"
+        },
+        {
+          "unit": "Q6 · Questions on transfers and trade",
+          "where": "Questions, Part VI, items 6–9 and 12",
+          "ids": [
+            "F0116",
+            "F0117"
+          ],
+          "finding": "The sign of a debt position alone cannot establish either the financing opportunity or the use of funds.",
+          "action": "compressed",
+          "destination": "Who can pledge the asset and in what currency is payment due?"
+        },
+        {
+          "unit": "Q7 · Questions on special issues",
+          "where": "Questions, Part VII, items 1–5 and 12",
+          "ids": [
+            "F0118",
+            "F0119"
+          ],
+          "finding": "Identical physical goods can differ in timing, guarantees and the chance of locating the same supplier again.",
+          "action": "compressed",
+          "destination": "The real price of a cheaper purchase"
+        }
+      ],
+      "scope": "English EPUB, fourth edition, Basic Books. Copyright 2011, OPF dated 2010. Verified 26 chapters, including five overviews, the history chapter and Parting Thoughts, plus preface, seven sets of review prompts and the two embedded production tables. The chapter ordinals come from the NCX and body. Use the file and child indexes in the ledger for this reflowable edition.",
+      "gap": "The older emphasis on investment and insurance lost the effects of joint employment and housing exposure, changes in the terms or timing of a job, owners’ capital turnover, tax incidence, purchasing power and separate death and survival assumptions. A historic annuity quotation omitted the specific insured group.",
+      "result": "Restored these distinctions with the labor cost ceiling, ship capacity, A & P’s expansion and decline, wheat contract, price of a dated payment and two ten-cent losses with different causes. Reviewed conditions and arithmetic against the English source and original tables. Direct exposition retains the local actors, historical terms and unknowns. Extra depth beyond the initial body plan pays for the paired production data, credit, employment and property cases, and the distinction between time of payment and time of sale.",
+      "limits": "Selected connected evidence in each chapter and each part’s question set. The review prompts cross-check the chosen reasoning, not every exercise. No independent historical replication or current statutory or price claims. National policy debates, historical schools and industrial examples unrelated to household exposure are compressed. The reading expenditure reflects independent chapter probes plus reissued spans after one clipped display.",
+      "plan": [
+        5650,
+        7250
+      ],
+      "why": "Build out prices, rationing, real cost, enterprise viability, work transitions and public obligations around the larger time and insurance section. Retain denominators, worked terms and counterexamples. The chapter-count estimate also prices in whole treatments of national accounting, economic schools and trade policy outside the financial planning role.",
+      "allocation_review": "Rationing, the time cost of access and the difference between a markup and a margin required more room than the first outline allowed. Public policy debates outside a household decision stay brief.",
+      "report": "basic-economics.md",
+      "source_keys": [
+        "10"
+      ]
+    },
+    "14": {
+      "title": "Eric Rasmusen — Games and Information (third-edition working text, 2000)",
+      "reference": "references/games-and-information.md",
+      "length": {
+        "previous": [
+          4800,
+          5101
+        ],
+        "revised": [
+          8097,
+          8420
+        ],
+        "sections": 15,
+        "depth": "study",
+        "type": "technical",
+        "estimate": 12196,
+        "comparison": [
+          10977,
+          13416
+        ],
+        "position": "below",
+        "previous_sha256": "bdd42bfcd13881e1ed3b4709fc5fe4cedb09b69c7ca32289421157515261b92d",
+        "revised_sha256": "7a967f4b3e00bb04ec2875520845b6b1e0516e6ff4a379f7a5d66d6a0213dcf2"
+      },
+      "chapters": [
+        {
+          "unit": "P · Contents and preface",
+          "where": "PDF 1–13, edition changes",
+          "ids": [
+            "F0125",
+            "F0126",
+            "F0127",
+            "F0128",
+            "F0129",
+            "F0249",
+            "F0250"
+          ],
+          "finding": "The revision inserts 9a without renumbering later chapters and distributes earlier chapter 15 material across other chapters. The body and physical leaf references resolve mismatched old figure labels.",
+          "action": "compressed",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "I · Introduction",
+          "where": "PDF 21–23",
+          "ids": [
+            "F0130",
+            "F0131",
+            "F0311",
+            "F0312"
+          ],
+          "finding": "The exemplifying method starts from opportunities, information and payoffs. A feasible mechanism explains a possibility without measuring its frequency.",
+          "action": "expanded",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "1 · The Rules of the Game",
+          "where": "PDF 38–42, 53–55, 58, Table 1.8",
+          "ids": [
+            "F0132",
+            "F0133",
+            "F0134",
+            "F0135",
+            "F0136",
+            "F0137",
+            "F0302",
+            "F0303"
+          ],
+          "finding": "A contingent strategy includes unreached choices. Both shared outings resist unilateral switching despite different preferences. Best responses do not select just one meeting.",
+          "action": "expanded",
+          "destination": "Work back from the last choice — chapters 1–4"
+        },
+        {
+          "unit": "E1 · Chapter 1 problems",
+          "where": "PDF 67–68, 1.1 and 1.4",
+          "ids": [
+            "F0251",
+            "F0252"
+          ],
+          "finding": "The second person now wants to avoid the first, reversing the interaction. The two meetings from Table 1.8 rely on both wanting company.",
+          "action": "excluded",
+          "destination": "Alternative coordination exercise changes preferences and asks for a new matrix."
+        },
+        {
+          "unit": "2 · Information",
+          "where": "PDF 82–83, 93–96",
+          "ids": [
+            "F0138",
+            "F0139",
+            "F0140",
+            "F0286",
+            "F0287"
+          ],
+          "finding": "Public news can remove a voluntary transfer after uncertainty resolves. The choice of Large updates the probability of A to 0.875 only if the proposed behavior excludes C.",
+          "action": "expanded",
+          "destination": "Work back from the last choice — chapters 1–4"
+        },
+        {
+          "unit": "E2 · Chapter 2 problems",
+          "where": "PDF 108, 2.5",
+          "ids": [
+            "F0253"
+          ],
+          "finding": "One partner alone sees defective parts and the other cannot see the first effort. Low revenue need not identify the defect.",
+          "action": "excluded",
+          "destination": "An unsolved joint venture exercise adds another conditional game."
+        },
+        {
+          "unit": "3 · Continuous and Mixed Strategies",
+          "where": "PDF 127–130, §3.4, Table 3.7",
+          "ids": [
+            "F0141",
+            "F0142",
+            "F0146",
+            "F0270",
+            "F0271",
+            "F0273"
+          ],
+          "finding": "The same reciprocal fine is a mixing probability in Game I and a committed fraction in III. Cost falls only with compliance at the tie and credible sampling even after obedience.",
+          "action": "expanded",
+          "destination": "Work back from the last choice — chapters 1–4"
+        },
+        {
+          "unit": "E3 · Chapter 3 problems",
+          "where": "PDF 141–142, 3.4",
+          "ids": [
+            "F0254"
+          ],
+          "finding": "The problem reuses the joint outing but varies strategy probabilities. Its questions distinguish likely outcomes from expected utility.",
+          "action": "excluded",
+          "destination": "Mixed coordination calculations are prompts beyond the coordination example."
+        },
+        {
+          "unit": "4 · Dynamic Games with Symmetric Information",
+          "where": "PDF 148–150, 152–155",
+          "ids": [
+            "F0143",
+            "F0144",
+            "F0145",
+            "F0147",
+            "F0272",
+            "F0274",
+            "F0304"
+          ],
+          "finding": "The incumbent would choose 50 over zero after entry. Irrevocably paying trial costs changes a claimant’s continuation payoff but total costs still matter to filing.",
+          "action": "expanded",
+          "destination": "Work back from the last choice — chapters 1–4"
+        },
+        {
+          "unit": "E4 · Chapter 4 problems",
+          "where": "PDF 166, 4.1",
+          "ids": [
+            "F0255"
+          ],
+          "finding": "The same entrant faces the same incumbent twice with no discounting. The exercise requires complete contingent choices rather than a realized path.",
+          "action": "excluded",
+          "destination": "The two-market tree duplicates the backward-induction point."
+        },
+        {
+          "unit": "5 · Reputation and Repeated Games",
+          "where": "PDF 170–171, 184–187, §5.4",
+          "ids": [
+            "F0148",
+            "F0149",
+            "F0150",
+            "F0275",
+            "F0313"
+          ],
+          "finding": "Finite last-round play undermines deterrence. Public quality discovery and lost future customers can sustain the stationary margin above cost. Free entry fixes quantity only when the price bound binds.",
+          "action": "expanded",
+          "destination": "Why a lower price can leave fewer good offers — §§5.4, 9.2–9.3, 9.6"
+        },
+        {
+          "unit": "E5 · Chapter 5 problems",
+          "where": "PDF 204, 5.1–5.2",
+          "ids": [
+            "F0256"
+          ],
+          "finding": "Survival of a transfer chain and enforceable per-unit damages change different sides of the repeated incentive problem. The retained quality formula assumes no damages.",
+          "action": "excluded",
+          "destination": "No supplied solution for the extra generations or damages schedules."
+        },
+        {
+          "unit": "6 · Dynamic Games with Incomplete Information",
+          "where": "PDF 213, 230–234, Figure 6.4",
+          "ids": [
+            "F0151",
+            "F0152",
+            "F0305",
+            "F0314"
+          ],
+          "finding": "The risky-only firms allow defaults while flexible firms play safe. Risk choice, exit by bankruptcy and reduced time left all affect the credit rate. Impossible observations elsewhere defeat direct Bayesian updating.",
+          "action": "expanded",
+          "destination": "Which route to credit disappears? — §§6.6, 8.4, 9.6"
+        },
+        {
+          "unit": "E6 · Chapter 6 problems",
+          "where": "PDF 237–238, 6.3",
+          "ids": [
+            "F0257",
+            "F0269"
+          ],
+          "finding": "The paid declaration does not bind later behavior. The prompts concern strategies, observed outcomes and elimination of equilibria, without a worked disagreement between priors.",
+          "action": "excluded",
+          "destination": "Costly communication exercise lacks an independent financial calculation."
+        },
+        {
+          "unit": "7 · Moral Hazard and Hidden Actions",
+          "where": "PDF 241–243, 257–265, Figures 7.1 and 7.4",
+          "ids": [
+            "F0153",
+            "F0154",
+            "F0155",
+            "F0156"
+          ],
+          "finding": "Broadway’s intermediate outcome is impossible under honest work. Figure 7.4(b) instead nests shirking outcomes inside honest outcomes despite a sentence favoring the penalty. An exclusive sanction then lacks a target.",
+          "action": "corrected",
+          "destination": "Test whether the contract can work — §§7.2–7.4, 8.1–8.4"
+        },
+        {
+          "unit": "E7 · Chapter 7 problems",
+          "where": "PDF 273–274, 7.3",
+          "ids": [
+            "F0258"
+          ],
+          "finding": "The sale exercise varies who bears risk, which side is scarce and whether effort can be observed. It cannot justify a blanket conclusion about selling a firm.",
+          "action": "excluded",
+          "destination": "No supplied solution to the additional entrepreneurial ownership problem."
+        },
+        {
+          "unit": "8 · Further Topics in Moral Hazard",
+          "where": "PDF 277–278, 281–282, 288–290, 292–301",
+          "ids": [
+            "F0157",
+            "F0158",
+            "F0159",
+            "F0160",
+            "F0161",
+            "F0162",
+            "F0163",
+            "F0246",
+            "F0247",
+            "F0276",
+            "F0277",
+            "F0288"
+          ],
+          "finding": "The cheapest bonus leaves effort tied. The car borrower also ties at repayment. Game I prices observed care before contracting. In II, C3 disproves unconditional carelessness. Smooth exhaustive team sharing cannot give each member the entire increment.",
+          "action": "corrected",
+          "destination": "Test whether the contract can work — §§7.2–7.4, 8.1–8.4"
+        },
+        {
+          "unit": "E8 · Chapter 8 problems",
+          "where": "PDF 307, 8.1",
+          "ids": [
+            "F0259"
+          ],
+          "finding": "Monitoring itself costs money and even high effort can look like daydreaming. Its separate Table 8.1 differs from the main chapter’s Lucky Executive table.",
+          "action": "excluded",
+          "destination": "Extra monitoring exercise repeats the overlapping-evidence distinction."
+        },
+        {
+          "unit": "9 · Adverse Selection",
+          "where": "PDF 311, 318–327, 334–335, Table 9.1, Figures 9.5–9.7",
+          "ids": [
+            "F0164",
+            "F0165",
+            "F0166",
+            "F0167",
+            "F0168",
+            "F0169",
+            "F0170",
+            "F0241",
+            "F0242",
+            "F0306",
+            "F0307",
+            "F0315"
+          ],
+          "finding": "C3 insures Unsafe fully, C5 leaves Safe partially insured. C6 needs a different pool. The core text, unlike the 9a recap, supports those assignments. Used-car quality conditional on price, selection into employment and borrower actions require different evidence.",
+          "action": "expanded",
+          "destination": "Price the buyers attracted by the terms — §9.4, PDF 323–327"
+        },
+        {
+          "unit": "E9 · Chapter 9 problems",
+          "where": "PDF 340–341, 9.1 applied to PDF 324–326",
+          "ids": [
+            "F0260"
+          ],
+          "finding": "Log utility in both states gives (12 − x)x³ = 81. The smaller boundary premium is about 2.00889. The printed 2.01 is rounded and using it literally at zero Safe margin induces migration. The Unsafe theft term on PDF 324 lacks its utility sign.",
+          "action": "corrected",
+          "destination": "Price the buyers attracted by the terms — §9.4, PDF 323–327"
+        },
+        {
+          "unit": "9a · Mechanism Design in Adverse Selection and in Moral Hazard with Hidden Information",
+          "where": "PDF 344–352, 359–360, 366–369, equation (43)",
+          "ids": [
+            "F0171",
+            "F0172",
+            "F0173",
+            "F0174",
+            "F0175",
+            "F0176",
+            "F0177",
+            "F0178",
+            "F0179",
+            "F0278",
+            "F0279",
+            "F0280",
+            "F0281",
+            "F0289",
+            "F0290"
+          ],
+          "finding": "Forecast pay and imitation depend on privately observed effort costs. Menus may pay information rents. For five households the cost rule supports weak truthfulness, receipts of 60 and a funding gap of 40 despite the negative-tax wording.",
+          "action": "corrected",
+          "destination": "Truth after acceptance — §§9a.1–9a.5"
+        },
+        {
+          "unit": "E9a · Chapter 9a problems",
+          "where": "PDF 372–373, 9a.1",
+          "ids": [
+            "F0261"
+          ],
+          "finding": "A seller who cannot learn, one with a free sample, and one who pays to verify face different disclosure incentives. Silence alone cannot identify them.",
+          "action": "excluded",
+          "destination": "Prospecting exercise provides questions without an empirical disclosure rule."
+        },
+        {
+          "unit": "10 · Signalling",
+          "where": "PDF 375–378, 385–393, Figure 10.2",
+          "ids": [
+            "F0180",
+            "F0181",
+            "F0182",
+            "F0183",
+            "F0184",
+            "F0191",
+            "F0192",
+            "F0193",
+            "F0282",
+            "F0283",
+            "F0284",
+            "F0285",
+            "F0291"
+          ],
+          "finding": "Pooling at 3.75 depends on beliefs. The continuous cutoff leaves the low type indifferent. At 90% high types, pooling beats separation but can be undercut. Retained equity alone can confound risk with expected value.",
+          "action": "expanded",
+          "destination": "What does a credential buy? — §§10.1–10.5"
+        },
+        {
+          "unit": "E10 · Chapter 10 problems",
+          "where": "PDF 400, 10.2",
+          "ids": [
+            "F0262"
+          ],
+          "finding": "This exercise adds output from education and changes high ability to 5. It cannot be used to read the 5.5 wage in Education I as productivity gained.",
+          "action": "excluded",
+          "destination": "Different ability and productivity inputs preclude importing its payoffs."
+        },
+        {
+          "unit": "11 · Bargaining",
+          "where": "PDF 405–408, 411–415, 418–419, 426–427",
+          "ids": [
+            "F0185",
+            "F0186",
+            "F0187",
+            "F0188",
+            "F0189",
+            "F0190",
+            "F0194",
+            "F0195",
+            "F0196",
+            "F0197",
+            "F0198",
+            "F0215",
+            "F0216",
+            "F0292",
+            "F0293",
+            "F0294",
+            "F0295",
+            "F0308"
+          ],
+          "finding": "Utility gains over disagreement determine the Nash product. At the second offer the low-type probability must reach one third for the lower price. A mechanism accepted before learning type can generate later regret.",
+          "action": "expanded",
+          "destination": "When a second opportunity conveys information — chapters 11–13"
+        },
+        {
+          "unit": "E11 · Chapter 11 problems",
+          "where": "PDF 432–433, 11.2",
+          "ids": [
+            "F0263"
+          ],
+          "finding": "The inventory cost, three valuation ranges and potential resale condition the single offers. The repeat-offer threshold in the chapter is a different problem.",
+          "action": "excluded",
+          "destination": "Single offers to distinct buyers would require a new pricing exercise."
+        },
+        {
+          "unit": "12 · Auctions",
+          "where": "PDF 439–446, 448–449, 452, 454–455",
+          "ids": [
+            "F0199",
+            "F0200",
+            "F0201",
+            "F0202",
+            "F0203",
+            "F0204",
+            "F0217",
+            "F0238",
+            "F0296",
+            "F0309"
+          ],
+          "finding": "Bidding a known private value under second pricing survives risk aversion. Revenue equivalence compares expectations under tighter conditions. Winning is evidence in the common-value case.",
+          "action": "expanded",
+          "destination": "When a second opportunity conveys information — chapters 11–13"
+        },
+        {
+          "unit": "E12 · Chapter 12 problems",
+          "where": "PDF 463, 12.4",
+          "ids": [
+            "F0264"
+          ],
+          "finding": "One bidder’s extra private value and independent errors on the common component alter the interpretation of rivals’ bids.",
+          "action": "excluded",
+          "destination": "No universal adjustment follows from this auction exercise."
+        },
+        {
+          "unit": "13 · Pricing",
+          "where": "PDF 468–469, 495–501, §13.5, equations (63)–(73)",
+          "ids": [
+            "F0205",
+            "F0206",
+            "F0207",
+            "F0208",
+            "F0218",
+            "F0219",
+            "F0220",
+            "F0239",
+            "F0248",
+            "F0297",
+            "F0316",
+            "F0317",
+            "F0318"
+          ],
+          "finding": "Owned stock supplies future services. Later residual demand limits the original asking price. Zero-cost sales earn 3,240 against 3,600 with rentals or a credible output cap.",
+          "action": "expanded",
+          "destination": "When a second opportunity conveys information — chapters 11–13"
+        },
+        {
+          "unit": "E13 · Chapter 13 problems",
+          "where": "PDF 508–509, 13.2",
+          "ids": [
+            "F0265"
+          ],
+          "finding": "The merger exercise uses a different inverse demand curve and strategic rivals. Its profit claim does not arise from durability.",
+          "action": "excluded",
+          "destination": "The three-firm quantity problem is outside the retained owner-occupier comparison."
+        },
+        {
+          "unit": "14 · Entry",
+          "where": "PDF 518–524, 528, 531–532, Figure 14.2 and Table 14.4",
+          "ids": [
+            "F0209",
+            "F0210",
+            "F0211",
+            "F0212",
+            "F0213",
+            "F0214",
+            "F0221",
+            "F0222",
+            "F0223",
+            "F0245",
+            "F0298",
+            "F0299",
+            "F0300",
+            "F0301",
+            "F0310"
+          ],
+          "finding": "Pivotal tenderers differ from negligible shareholders. Removing the first bidder enables investigation and raises managerial expected final value. Table 14.4 uses conditional means while the stated absolute-error objective selects 20 at both dates.",
+          "action": "corrected",
+          "destination": "Who gains from a takeover? — chapter 14"
+        },
+        {
+          "unit": "E14 · Chapter 14 problems",
+          "where": "PDF 535–536, 14.2–14.4",
+          "ids": [
+            "F0266"
+          ],
+          "finding": "The buyout prompt doubles marginal cost from 10 to 20. The earlier compensation calculation cannot be transplanted unchanged.",
+          "action": "excluded",
+          "destination": "Changed parameters are questions rather than solved takeover cases."
+        },
+        {
+          "unit": "IDX · Third-edition index",
+          "where": "PDF 537–542",
+          "ids": [
+            "F0267",
+            "F0268"
+          ],
+          "finding": "The index precedes the appendix in this file. Its definition, note and exercise markers are print locators. The announced separate bibliography is not reproduced at the end.",
+          "action": "excluded",
+          "destination": "Navigation only, outside the reasoning reference."
+        },
+        {
+          "unit": "A1 · Notation",
+          "where": "PDF 543–544",
+          "ids": [
+            "F0224",
+            "F0225",
+            "F0243",
+            "F0244"
+          ],
+          "finding": "The absolute-value sign means distance without regard to direction. That makes a median relevant when reading the market loss on PDF 522. Interval endpoints distinguish strict and weak comparisons.",
+          "action": "compressed",
+          "destination": "Who gains from a takeover? — chapter 14"
+        },
+        {
+          "unit": "A2 · Glossary",
+          "where": "PDF 546, 549–550",
+          "ids": [
+            "F0226",
+            "F0227"
+          ],
+          "finding": "The support includes boundary points of the positive-density range. A separate convention places annuity payments at year end.",
+          "action": "compressed",
+          "destination": "Test whether the contract can work — §§7.2–7.4, 8.1–8.4"
+        },
+        {
+          "unit": "A3 · Formulas and Functions",
+          "where": "PDF 551–552",
+          "ids": [
+            "F0228",
+            "F0229"
+          ],
+          "finding": "The formula list and concavity examples supply ordinary manipulation rules. They do not select a utility function for a given owner.",
+          "action": "excluded",
+          "destination": "Algebra tables do not add a separate financial decision."
+        },
+        {
+          "unit": "A4 · Probability Distributions",
+          "where": "PDF 552–553",
+          "ids": [
+            "F0230"
+          ],
+          "finding": "Within a uniform support the density is constant and the cumulative probability increases with distance from the lower endpoint. The cumulative function is what the dominance test compares.",
+          "action": "compressed",
+          "destination": "Compare the whole risk distribution — Appendix A.9, PDF 561–563"
+        },
+        {
+          "unit": "A5 · Supermodularity",
+          "where": "PDF 553–554",
+          "ids": [
+            "F0231",
+            "F0232"
+          ],
+          "finding": "Increasing differences restrict how own gains respond to other actions or a parameter. Existence of largest and smallest equilibria does not by itself give one behavior.",
+          "action": "excluded",
+          "destination": "Technical existence and comparative-statics machinery beyond these contract calculations."
+        },
+        {
+          "unit": "A6 · Fixed-Point Theorems",
+          "where": "PDF 555–556",
+          "ids": [
+            "F0233"
+          ],
+          "finding": "A continuous map of a nonempty compact convex set into itself has a fixed point. The example allows multiple points and gives no selection rule.",
+          "action": "excluded",
+          "destination": "The general equilibrium existence proof is unnecessary for the worked tests."
+        },
+        {
+          "unit": "A7 · Genericity",
+          "where": "PDF 557",
+          "ids": [
+            "F0234"
+          ],
+          "finding": "A particular value negligible for continuous random draws can matter under another specification. A planner choosing the least costly qualifying incentive creates the equality deliberately.",
+          "action": "expanded",
+          "destination": "Test whether the contract can work — §§7.2–7.4, 8.1–8.4"
+        },
+        {
+          "unit": "A8 · Discounting",
+          "where": "PDF 558–561, equation (14), Table A.2",
+          "ids": [
+            "F0235",
+            "F0236",
+            "F0240"
+          ],
+          "finding": "A survival probability and preference for earlier receipt can both reduce continuation value. Start and end perpetuities differ by one payment. A finite end-payment stream removes the discounted tail.",
+          "action": "expanded",
+          "destination": "Why a lower price can leave fewer good offers — §§5.4, 9.2–9.3, 9.6"
+        },
+        {
+          "unit": "A9 · Risk",
+          "where": "PDF 561–563, equations (15)–(17), Figure A.5",
+          "ids": [
+            "F0237"
+          ],
+          "finding": "Use cumulative probabilities or their partial integrals, allowing weak preference under weak utility restrictions. Panel (a) loses 0.1 probability. Panel (c) preserves mass and mean while shifting risk outward.",
+          "action": "corrected",
+          "destination": "Compare the whole risk distribution — Appendix A.9, PDF 561–563"
+        }
+      ],
+      "scope": "Eric Rasmusen, third-edition working PDF, contents dated February 2, 2000. Preface, introduction, 15 body chapters numbered 1 to 14 with 9a, a separate review of each chapter’s problem set, an index at PDF 537–542 and nine mathematics sections through the final leaf 563. There is no separate chapter 15 here.",
+      "gap": "The previous file covered insurance and repossession carefully but largely skipped strategic commitment, numerical compensation, screening cutoffs, durable stock, takeovers and the appendix examples. Its broad care and bidding language needed the order of moves and choice at equality.",
+      "result": "Checked body arguments and exercises separately against the source. Added conditional updating, audit timing, prepayment, free-entry quality, the wage floor, team shares, nonlinear menus, the exact log-insurance boundary, public-project receipts, beliefs about schooling, delayed offers, private-value limits, a two-date sales comparison and a takeover forecast. Retained distinct insurance and credit games.",
+      "limits": "Bounded chapter and problem-set selections, including rendered equations and diagrams. Individual exercise answers, industrial-organization proofs and the missing bibliography are outside the reference. Several figures retain prior numbering. Priority goes to the stated game and explicit arithmetic where prose or rounded inputs conflict. New calculation checks explain the output above the initial range. Reinspection of numerical and conflicting passages is charged in the reading log.",
+      "plan": [
+        6000,
+        7750
+      ],
+      "why": "Separate the games by information, timing and feasible contracts. Preserve payoffs and calculations for screening, insurance, signaling and strategic bargaining. The broad technical guide would also cover equilibrium proofs, industrial organization and auction strategy in their own right.",
+      "allocation_review": "The revised account keeps the timing and payoffs needed to distinguish different insurance and employment games. Separate mathematical appendices and industry-specific exercises yield much less transferable work.",
+      "report": "games-and-information.md",
+      "source_keys": [
+        "14"
+      ]
+    },
+    "11": {
+      "title": "Richard A. Brealey, Stewart C. Myers, Franklin Allen and Alex Edmans — Principles of Corporate Finance (14th ed., 2023)",
+      "reference": "references/corporate-finance.md",
+      "length": {
+        "previous": [
+          6693,
+          6982
+        ],
+        "revised": [
+          8020,
+          8318
+        ],
+        "sections": 34,
+        "depth": "study",
+        "type": "technical",
+        "estimate": 16455,
+        "comparison": [
+          14809,
+          18100
+        ],
+        "position": "below",
+        "previous_sha256": "a043191b281889efb8bd56f3acdf820665efed51bf2487ef996fb5387635e3eb",
+        "revised_sha256": "0b602d8850a2bc58810e0aeeffaa10b36bd0e1755141e87c562d2c7a9ce62aaa"
+      },
+      "chapters": [
+        {
+          "unit": "P · Edition, preface and contents",
+          "where": "PDF leaves 4–5, 8, 21 and converted Markdown lines 76–95",
+          "ids": [
+            "F0320",
+            "F0321",
+            "F0322",
+            "F0319"
+          ],
+          "finding": "The ISBN, authors and fourteenth edition match across the PDF and its Markdown counterpart. The preface explains the new separation between portfolio risk and asset pricing and between governance and objectives. The brief contents list twelve parts and 34 chapters.",
+          "action": "compressed",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "1 · Introduction to Corporate Finance",
+          "where": "pp. 8–9, 12, §1-2",
+          "ids": [
+            "F0323",
+            "F0324",
+            "F0325"
+          ],
+          "finding": "Short-horizon owners can realize a long-term gain by selling or borrowing only if the assumed markets and access are available. A lender’s quote alone does not determine opportunity cost.",
+          "action": "expanded",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "R1 · Chapter 1 review",
+          "where": "pp. 16, 18, solutions 1.4–1.5",
+          "ids": [
+            "F0359",
+            "F0360"
+          ],
+          "finding": "Future effects on employees and customers can matter to present wealth. Comparable risk governs the hurdle even if current borrowing differs.",
+          "action": "compressed",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "A1 · Why Maximizing Shareholder Value Makes Sense",
+          "where": "pp. 19–20, Figure 1A.1",
+          "ids": [
+            "F0326",
+            "F0327",
+            "F0337",
+            "F0712"
+          ],
+          "finding": "The certain 121,000 pays 11,000 more than saving next year. Borrowing at 10% realizes 10,000 extra now. The spender may disagree if access fails.",
+          "action": "expanded",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "2 · How to Calculate Present Values",
+          "where": "pp. 30, 36, 40, Example 2.8 and Figure 2.10",
+          "ids": [
+            "F0328",
+            "F0329",
+            "F0330"
+          ],
+          "finding": "The loan rate reflects the existing company rather than project exposure. Annual mortgage installments must be split between principal and interest. A 12% quote paid monthly gives about 12.68% effective.",
+          "action": "expanded",
+          "destination": "Value the difference between plans — chapters 2–3, 5–6, 13"
+        },
+        {
+          "unit": "R2 · Chapter 2 review and problems",
+          "where": "pp. 45, 50",
+          "ids": [
+            "F0361",
+            "F0362"
+          ],
+          "finding": "The discrete compounding expression requires frequency as well as the stated rate. The opportunity-cost exercise distinguishes the equal-risk alternative from the financing source.",
+          "action": "compressed",
+          "destination": "Value the difference between plans — chapters 2–3, 5–6, 13"
+        },
+        {
+          "unit": "3 · Valuing Bonds",
+          "where": "pp. 60–61, 65, 70, 72, Tables 3.2–3.4",
+          "ids": [
+            "F0331",
+            "F0332",
+            "F0333",
+            "F0334",
+            "F0335",
+            "F0336",
+            "F0699",
+            "F0700",
+            "F0701",
+            "F0709",
+            "F0710",
+            "F0711"
+          ],
+          "finding": "Spot rates price each dated payment before yield is inferred. Modified duration gives proportional price sensitivity, although p. 61 prints a derivative without price normalization. The indexed coupon example preserves purchasing power.",
+          "action": "corrected",
+          "destination": "Match the protection to the liability — chapters 3, 27–28, 34"
+        },
+        {
+          "unit": "R3 · Chapter 3 review and problems",
+          "where": "pp. 78, 83",
+          "ids": [
+            "F0363",
+            "F0364"
+          ],
+          "finding": "A premium for long nominal exposure can coexist with a rising term structure. Known nominal amounts may fit fixed nominal liabilities and still expose purchasing power.",
+          "action": "compressed",
+          "destination": "Match the protection to the liability — chapters 3, 27–28, 34"
+        },
+        {
+          "unit": "4 · Valuing Stocks",
+          "where": "pp. 93, 102–103, 105, §§4-3–4-6",
+          "ids": [
+            "F0338",
+            "F0339",
+            "F0340",
+            "F0341",
+            "F0702",
+            "F0703"
+          ],
+          "finding": "Dividends before sale and value at sale partition discounted payouts. Reinvestment exactly at the hurdle can increase earnings without creating incremental value.",
+          "action": "expanded",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "R4 · Chapter 4 review and problems",
+          "where": "pp. 112, 116",
+          "ids": [
+            "F0365",
+            "F0366"
+          ],
+          "finding": "Different resale dates can fit the same valuation. A temporary high rate cannot be extrapolated indefinitely.",
+          "action": "compressed",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "C4 · Reeby Sports",
+          "where": "pp. 117–118",
+          "ids": [
+            "F0342",
+            "F0343",
+            "F0371"
+          ],
+          "finding": "The privately held firm’s exercise offers 15% return on equity and 30% payout, implying 10.5% growth under those assumptions. The duration of excess returns matters more than applying the rival multiple.",
+          "action": "expanded",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "5 · Net Present Value and Other Investment Criteria",
+          "where": "pp. 130, 132, 136–137, Example 5.4",
+          "ids": [
+            "F0344",
+            "F0345",
+            "F0346",
+            "F0347"
+          ],
+          "finding": "Changing signs can yield multiple return roots. At 10 million the feasible pair earns 28 million. A lower budget or shared site eliminates that pair and overturns the ratio ranking.",
+          "action": "retained",
+          "destination": "Value the difference between plans — chapters 2–3, 5–6, 13"
+        },
+        {
+          "unit": "R5 · Chapter 5 review and problems",
+          "where": "pp. 140, 145",
+          "ids": [
+            "F0367",
+            "F0368"
+          ],
+          "finding": "Delayed cash reduces value even when average accounting profits are unchanged. A short payback cutoff cannot repair omitted late flows.",
+          "action": "compressed",
+          "destination": "Value the difference between plans — chapters 2–3, 5–6, 13"
+        },
+        {
+          "unit": "C5 · Vegetron’s CFO Calls Again",
+          "where": "pp. 146–148",
+          "ids": [
+            "F0348",
+            "F0349"
+          ],
+          "finding": "Reported accounting averages depend on depreciation and compare unequal lives. They do not establish which process has higher incremental NPV.",
+          "action": "excluded",
+          "destination": "The separate process tables pose a second capital-budgeting exercise without an answer."
+        },
+        {
+          "unit": "6 · Making Investment Decisions with the Net Present Value Rule",
+          "where": "pp. 153–156, 168–171",
+          "ids": [
+            "F0350",
+            "F0351",
+            "F0352",
+            "F0353",
+            "F0354",
+            "F0355",
+            "F0356"
+          ],
+          "finding": "A marginal capacity use moves the first equivalent payment into year four. Different lives matter through future replacement choices. Inflation and cheaper future technology can reverse the ranking.",
+          "action": "expanded",
+          "destination": "Value the difference between plans — chapters 2–3, 5–6, 13"
+        },
+        {
+          "unit": "R6 · Chapter 6 review and problems",
+          "where": "pp. 172, 180",
+          "ids": [
+            "F0369",
+            "F0370"
+          ],
+          "finding": "Depreciation changes taxes without being a cash expense. A level nominal annual charge can change machine rankings solely through inflation.",
+          "action": "compressed",
+          "destination": "Value the difference between plans — chapters 2–3, 5–6, 13"
+        },
+        {
+          "unit": "C6a · New Economy Transport A",
+          "where": "p. 182",
+          "ids": [
+            "F0357"
+          ],
+          "finding": "The overhaul has a limited life and the firm’s quoted rate is nominal. The exercise distinguishes replacing the engine from the basic overhaul.",
+          "action": "excluded",
+          "destination": "No vessel recommendation follows without remaining life, depreciation and real-cost assumptions."
+        },
+        {
+          "unit": "C6b · New Economy Transport B",
+          "where": "p. 183",
+          "ids": [
+            "F0358",
+            "F0704"
+          ],
+          "finding": "The replacement adds training, two purchase dates, a longer life and potentially larger loads. A service-cost comparison assumes equivalent service, so incremental revenues need separate treatment.",
+          "action": "compressed",
+          "destination": "Value the difference between plans — chapters 2–3, 5–6, 13"
+        },
+        {
+          "unit": "7 · Risk, Diversification and Portfolio Selection",
+          "where": "pp. 197, 200, 209, Figure 7.10",
+          "ids": [
+            "F0372",
+            "F0373",
+            "F0374"
+          ],
+          "finding": "Both off-diagonal entries contribute. Average covariance dominates as equal-weight holdings proliferate. Cheap personal diversification removes a premium for unrelated businesses alone.",
+          "action": "retained",
+          "destination": "Separate forecast error from the market price of risk — chapters 7–9, 24"
+        },
+        {
+          "unit": "R7 · Chapter 7 review and problems",
+          "where": "pp. 210, 219",
+          "ids": [
+            "F0375",
+            "F0376"
+          ],
+          "finding": "Additivity concerns asset values when investors can diversify. The review’s credit-financed portfolio has a different risk per dollar of own capital.",
+          "action": "compressed",
+          "destination": "Separate forecast error from the market price of risk — chapters 7–9, 24"
+        },
+        {
+          "unit": "8 · The Capital Asset Pricing Model",
+          "where": "pp. 223, 233–234, 238, Figure 8.5",
+          "ids": [
+            "F0377",
+            "F0378",
+            "F0379",
+            "F0380"
+          ],
+          "finding": "Market covariance divided by market variance defines beta. Historical high-beta premiums rose less than the model predicted. Multifactor pricing does not itself identify valid factors.",
+          "action": "expanded",
+          "destination": "Separate forecast error from the market price of risk — chapters 7–9, 24"
+        },
+        {
+          "unit": "R8 · Chapter 8 review and problems",
+          "where": "pp. 241, 246",
+          "ids": [
+            "F0381",
+            "F0382"
+          ],
+          "finding": "Portfolio beta is a weighted average even when returns correlate. APT permits several priced exposures but does not remove the risk of spurious historical associations.",
+          "action": "compressed",
+          "destination": "Separate forecast error from the market price of risk — chapters 7–9, 24"
+        },
+        {
+          "unit": "9 · Risk and the Cost of Capital",
+          "where": "pp. 249, 261–263, Example 9.4 and Table 9.3",
+          "ids": [
+            "F0383",
+            "F0384",
+            "F0385",
+            "F0386",
+            "F0387"
+          ],
+          "finding": "Adjusting every forecast by a tenth is very different from adding ten percentage points to the hurdle. At year fifteen the latter removes about 72% of uncorrected present value.",
+          "action": "expanded",
+          "destination": "Separate forecast error from the market price of risk — chapters 7–9, 24"
+        },
+        {
+          "unit": "R9 · Chapter 9 review and problems",
+          "where": "pp. 251, 266, 273",
+          "ids": [
+            "F0392",
+            "F0388",
+            "F0389",
+            "F0705",
+            "F0706",
+            "F0715"
+          ],
+          "finding": "At market values in self-test 9.2 debt weighs one third, not half. The exact weights give 7.33%, whereas printed rounded weights imply 7.35%. A common hurdle can admit risky projects and reject safer ones.",
+          "action": "corrected",
+          "destination": "Separate forecast error from the market price of risk — chapters 7–9, 24"
+        },
+        {
+          "unit": "C9 · The Jones Family Incorporated",
+          "where": "pp. 274–275",
+          "ids": [
+            "F0390",
+            "F0391",
+            "F0644",
+            "F0645",
+            "F0707",
+            "F0708"
+          ],
+          "finding": "Expected first-year receipts net of proportional shipping are 1.533 million. The 30% dry-hole chance reduces the expected volume shipped but would not remove a fixed commitment due on failure. The problem distinguishes volume exposure from cost of capital.",
+          "action": "expanded",
+          "destination": "Separate forecast error from the market price of risk — chapters 7–9, 24"
+        },
+        {
+          "unit": "10 · Project Analysis",
+          "where": "pp. 279–282, 285–286, 289, Figures 10.1–10.3",
+          "ids": [
+            "F0393",
+            "F0394",
+            "F0395",
+            "F0396",
+            "F0397",
+            "F0398"
+          ],
+          "finding": "The Otobai gain requires correction after detection. With cancellation only, expected savings fall to 0.048 billion against a 0.10 billion test. The outboard decision separately compares continuation and sale by demand state.",
+          "action": "expanded",
+          "destination": "Worked Example"
+        },
+        {
+          "unit": "R10 · Chapter 10 review and problems",
+          "where": "pp. 291, 297–298, Table 10.5",
+          "ids": [
+            "F0399",
+            "F0400",
+            "F0414",
+            "F0415",
+            "F0419",
+            "F0420"
+          ],
+          "finding": "Fixed costs amplify sensitivity to sales. The flying-service example conditions future demand on the first year and embeds subsequent flows in a second-year value.",
+          "action": "compressed",
+          "destination": "Value an actual choice — §10-3 and chapters 16, 23, 26"
+        },
+        {
+          "unit": "C10 · Waldo County",
+          "where": "pp. 299–300",
+          "ids": [
+            "F0401",
+            "F0402"
+          ],
+          "finding": "Several costs and receipts share inflation exposure. The construction schedule and prior sales disappointment motivate separate sensitivity and joint scenario tests.",
+          "action": "compressed",
+          "destination": "Find the assumption that changes the decision — §§10-1–10-3"
+        },
+        {
+          "unit": "11 · How to Ensure That Projects Truly Have Positive NPVs",
+          "where": "pp. 303–305, Figure 11.1",
+          "ids": [
+            "F0403",
+            "F0404",
+            "F0405"
+          ],
+          "finding": "Selection over noisy estimates can favor overstatements. Holding property separately makes forgone rent visible. Year six marks the switch in the growing-rent example.",
+          "action": "expanded",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "R11 · Chapter 11 review and problems",
+          "where": "pp. 319, 325",
+          "ids": [
+            "F0406",
+            "F0407",
+            "F0416",
+            "F0417"
+          ],
+          "finding": "Economic rent subtracts the capital charge from cash plus the change in asset value. Rival entry and recoverable salvage constrain any positive surplus.",
+          "action": "compressed",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "C11 · Ecsy-Cola",
+          "where": "p. 326",
+          "ids": [
+            "F0408"
+          ],
+          "finding": "Another entrant could take the opportunity while the company waits for information. Identical demand forecasts therefore need not confer identical option value.",
+          "action": "compressed",
+          "destination": "Value an actual choice — §10-3 and chapters 16, 23, 26"
+        },
+        {
+          "unit": "12 · Efficient Markets and Behavioral Finance",
+          "where": "pp. 336–337, 347, 357, Figure 12.3",
+          "ids": [
+            "F0409",
+            "F0410",
+            "F0411",
+            "F0484"
+          ],
+          "finding": "One reversal coexists with correlation of −0.047. Benchmark comparisons net of fees and the cost or availability of borrowed shares answer different questions from price predictability alone.",
+          "action": "expanded",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "R12 · Chapter 12 review and problems",
+          "where": "pp. 360, 366",
+          "ids": [
+            "F0412",
+            "F0413",
+            "F0418",
+            "F0421"
+          ],
+          "finding": "Price history, wider public evidence and private facts correspond to different efficiency claims. Last year’s realized return alone does not measure the current required return.",
+          "action": "compressed",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "13 · Overview of Corporate Financing",
+          "where": "pp. 379–381, nn. 14, 16, p. 395",
+          "ids": [
+            "F0422",
+            "F0423",
+            "F0424",
+            "F0425",
+            "F0426",
+            "F0487",
+            "F0716",
+            "F0717",
+            "F0718",
+            "F0719",
+            "F0720",
+            "F0721"
+          ],
+          "finding": "An option ARM can add unpaid interest to principal. Matching and collecting payments differs from a bank owning a portfolio and giving depositors immediate access. A bank shareholder has residual exposure to the whole bank.",
+          "action": "expanded",
+          "destination": "Value the difference between plans — chapters 2–3, 5–6, 13"
+        },
+        {
+          "unit": "R13 · Chapter 13 review and problems",
+          "where": "pp. 394–395, 398",
+          "ids": [
+            "F0427",
+            "F0428",
+            "F0453"
+          ],
+          "finding": "Obligations and residual ownership have different priority and rights. Institutional forms vary even where payment, timing and risk-sharing functions recur.",
+          "action": "compressed",
+          "destination": "Value the difference between plans — chapters 2–3, 5–6, 13"
+        },
+        {
+          "unit": "14 · How Corporations Issue Securities",
+          "where": "pp. 400–401, nn. 3–4",
+          "ids": [
+            "F0429",
+            "F0430",
+            "F0431",
+            "F0432",
+            "F0488"
+          ],
+          "finding": "First-round preferred terms and board control complicate the paper value of founder common shares. Participation rights do not commit future funds.",
+          "action": "retained",
+          "destination": "Follow compensation and private capital to the person — chapters 14, 19, 21–22"
+        },
+        {
+          "unit": "R14 · Chapter 14 review and problems",
+          "where": "pp. 422, 429",
+          "ids": [
+            "F0433",
+            "F0434",
+            "F0452"
+          ],
+          "finding": "The underwriting process and risk of a larger allocation on overpriced issues are different from a direct payment to a founder. Investor exit and issuer fundraising need separate accounts.",
+          "action": "compressed",
+          "destination": "Follow compensation and private capital to the person — chapters 14, 19, 21–22"
+        },
+        {
+          "unit": "A14 · Marvin’s New-Issue Prospectus",
+          "where": "pp. 430–432, proceeds and ownership tables",
+          "ids": [
+            "F0435",
+            "F0436",
+            "F0437",
+            "F0450",
+            "F0451",
+            "F0455"
+          ],
+          "finding": "After the spread and separately allocated expenses, 36,744,445 goes to the company and 29,395,555 to selling holders before any personal taxes. Other sales and pledges face a 180-day restriction with exceptions.",
+          "action": "expanded",
+          "destination": "Follow compensation and private capital to the person — chapters 14, 19, 21–22"
+        },
+        {
+          "unit": "15 · Payout Policy",
+          "where": "pp. 440, 442, 445, 452",
+          "ids": [
+            "F0438",
+            "F0439",
+            "F0440",
+            "F0454"
+          ],
+          "finding": "Holding investment and borrowing fixed can require issuing equity to finance an extra distribution. Preference for regular cash need not create a further premium if supply already meets it.",
+          "action": "expanded",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "R15 · Chapter 15 review and problems",
+          "where": "pp. 452, 458",
+          "ids": [
+            "F0441",
+            "F0442"
+          ],
+          "finding": "Positive free cash alone cannot establish a surplus. The firm needs sustainable debt and reserves for setbacks or opportunities as well as continued productive investment.",
+          "action": "expanded",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "16 · Does Debt Policy Matter?",
+          "where": "pp. 462, 467–468, equation 16.2",
+          "ids": [
+            "F0443",
+            "F0444",
+            "F0445",
+            "F0674"
+          ],
+          "finding": "Changing the mix of claims leaves the expected asset return fixed in the no-tax perfect-market comparison. Risky borrowing transfers some business exposure to lenders.",
+          "action": "expanded",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "R16 · Chapter 16 review and problems",
+          "where": "pp. 478, 483",
+          "ids": [
+            "F0446",
+            "F0447"
+          ],
+          "finding": "The leverage term uses market D/E and the spread of asset over debt return. The combined required return is fixed in this benchmark.",
+          "action": "compressed",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "C16 · Claxton Drywall Comes to the Rescue",
+          "where": "pp. 483–484",
+          "ids": [
+            "F0448",
+            "F0449",
+            "F0675",
+            "F0676"
+          ],
+          "finding": "An immediate rent is a down payment economically. The remaining nineteen annual installments finance 9.05 million, implying about 8.11% for the stipulated equivalent loan.",
+          "action": "expanded",
+          "destination": "Value an actual choice — §10-3 and chapters 16, 23, 26"
+        },
+        {
+          "unit": "17 · How Much Should a Corporation Borrow?",
+          "where": "pp. 497–499, 504, 506, 508–509",
+          "ids": [
+            "F0456",
+            "F0457",
+            "F0458",
+            "F0459",
+            "F0460",
+            "F0485",
+            "F0486"
+          ],
+          "finding": "The decline of five in the risky project’s bond is stipulated, not inferred from probabilities. By contrast funding the safe asset from personal cash transfers eight to creditors. Slack can avert underinvestment or encourage overinvestment.",
+          "action": "retained",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "R17 · Chapter 17 review and problems",
+          "where": "pp. 512, 517",
+          "ids": [
+            "F0461",
+            "F0462"
+          ],
+          "finding": "The full capitalized interest shield requires strong permanence assumptions. Operating fragility and financing constraints limit debt even before formal failure.",
+          "action": "compressed",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "18 · Financing and Valuation",
+          "where": "pp. 519, 525, 535–538, equation 18.1",
+          "ids": [
+            "F0463",
+            "F0464",
+            "F0465",
+            "F0466",
+            "F0467"
+          ],
+          "finding": "Project debt capacity may vary with value under a target ratio. Fixed obligations can outlast a project. APV starts with an unlevered base and prices financing effects separately.",
+          "action": "expanded",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "R18 · Chapter 18 review and problems",
+          "where": "pp. 543–544",
+          "ids": [
+            "F0468",
+            "F0469"
+          ],
+          "finding": "Market weights and comparable operating risk and financing policy support the after-tax WACC. Immediate borrowing need not equal debt capacity supported by a project.",
+          "action": "compressed",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "A18 · Discounting Safe, Nominal Cash Flows",
+          "where": "pp. 551–553, n. 30, compared with p. 329",
+          "ids": [
+            "F0470",
+            "F0471",
+            "F0472",
+            "F0473"
+          ],
+          "finding": "The appendix explicitly revises the earlier pretax shortcut. In the new one-year case 103,950 of after-tax debt service supports about 94,269 at the normal after-tax borrowing rate.",
+          "action": "corrected",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "19 · Agency Problems and Corporate Governance",
+          "where": "pp. 568, 574, Example 19.6",
+          "ids": [
+            "F0474",
+            "F0475"
+          ],
+          "finding": "Who approves and measures a grant is distinct from the dates on which value can be realized. Polman’s holding multiple stepped down after the first year but continued into the second.",
+          "action": "retained",
+          "destination": "Follow compensation and private capital to the person — chapters 14, 19, 21–22"
+        },
+        {
+          "unit": "R19 · Chapter 19 review and problems",
+          "where": "pp. 583–584",
+          "ids": [
+            "F0476",
+            "F0477"
+          ],
+          "finding": "Family control may align the manager with the controlling owner without resolving the exposure of minority shareholders.",
+          "action": "expanded",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "20 · Stakeholder Capitalism and Responsible Business",
+          "where": "pp. 596, 598, 600, 603–604",
+          "ids": [
+            "F0478",
+            "F0479",
+            "F0480",
+            "F0481",
+            "F0482",
+            "F0722",
+            "F0723",
+            "F0724",
+            "F0725",
+            "F0726"
+          ],
+          "finding": "For childcare the uncertainty may concern the entire link from provision to productivity. Social benefits, comparative advantage and materiality narrow discretion without pricing every conflict.",
+          "action": "expanded",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "R20 · Chapter 20 review",
+          "where": "p. 611",
+          "ids": [
+            "F0483"
+          ],
+          "finding": "Unpriced effects and imperfect regulation matter. The proposed criteria aim to maintain managerial accountability despite the lack of common welfare weights.",
+          "action": "compressed",
+          "destination": "Distinguish financing effects from the underlying investment — chapters 15–20"
+        },
+        {
+          "unit": "21 · Understanding Options",
+          "where": "pp. 615, 619, 621, 629–630",
+          "ids": [
+            "F0489",
+            "F0490",
+            "F0491",
+            "F0492",
+            "F0513",
+            "F0514",
+            "F0515",
+            "F0687",
+            "F0688",
+            "F0689",
+            "F0713",
+            "F0714"
+          ],
+          "finding": "Exercise value depends on the strike and final share price. Payoffs exclude purchase cost. The Amazon deposit secures the strike while the call retains upside. Known dividends require the n. 7 adjustment.",
+          "action": "expanded",
+          "destination": "Follow compensation and private capital to the person — chapters 14, 19, 21–22"
+        },
+        {
+          "unit": "R21 · Chapter 21 review and solutions",
+          "where": "pp. 630, 636",
+          "ids": [
+            "F0493",
+            "F0494",
+            "F0549",
+            "F0651",
+            "F0677"
+          ],
+          "finding": "The prose prescribes borrowing. Its displayed equation adds cash instead, agreeing with the actual deposit and self-test 21.4. Borrowing instead of depositing the strike would reverse the sign of the floor.",
+          "action": "corrected",
+          "destination": "Follow compensation and private capital to the person — chapters 14, 19, 21–22"
+        },
+        {
+          "unit": "22 · Valuing Options",
+          "where": "pp. 639, 654 n. 15, 656–657",
+          "ids": [
+            "F0495",
+            "F0496",
+            "F0497",
+            "F0498",
+            "F0516",
+            "F0548",
+            "F0652",
+            "F0661",
+            "F0678",
+            "F0679",
+            "F0680"
+          ],
+          "finding": "Matching both payoffs fixes value. Recalculation using an annual 4% discount rate gives 5.2620 and 7.4005 before rounding. Job exit and concentration qualify personal value. A sufficiently large dividend can alter early exercise.",
+          "action": "expanded",
+          "destination": "Follow compensation and private capital to the person — chapters 14, 19, 21–22"
+        },
+        {
+          "unit": "R22 · Chapter 22 review and solutions",
+          "where": "pp. 658, 663",
+          "ids": [
+            "F0499",
+            "F0500",
+            "F0681",
+            "F0682"
+          ],
+          "finding": "Risk-neutral probabilities serve pricing under replication. The two branch positions must be rebuilt as outcomes unfold. Neither input volatility nor those weights predict an employee’s realized gain.",
+          "action": "expanded",
+          "destination": "Follow compensation and private capital to the person — chapters 14, 19, 21–22"
+        },
+        {
+          "unit": "C22 · Bruce Honiball’s Invention",
+          "where": "pp. 664–665",
+          "ids": [
+            "F0501",
+            "F0502",
+            "F0517",
+            "F0518",
+            "F0543",
+            "F0653",
+            "F0654",
+            "F0662",
+            "F0663"
+          ],
+          "finding": "Both one-year deposits return nominal principal. The first delivers half the positive index change and the second half the decline. The data are a historical series, leaving pricing assumptions to specify.",
+          "action": "expanded",
+          "destination": "Follow compensation and private capital to the person — chapters 14, 19, 21–22"
+        },
+        {
+          "unit": "23 · Real Options",
+          "where": "pp. 672, 676–677, 683–684",
+          "ids": [
+            "F0503",
+            "F0504",
+            "F0505",
+            "F0506",
+            "F0541",
+            "F0545",
+            "F0650",
+            "F0655",
+            "F0656",
+            "F0657",
+            "F0658"
+          ],
+          "finding": "Against immediate recovery of 5.2 million, the crusher is worth 5.49 including a one-year exit right. Future salvage can deteriorate. A traded security with comparable risk supports a hypothetical valuation, while a career may lack even a usable tree.",
+          "action": "expanded",
+          "destination": "Value an actual choice — §10-3 and chapters 16, 23, 26"
+        },
+        {
+          "unit": "R23 · Chapter 23 review and solutions",
+          "where": "pp. 685, 690",
+          "ids": [
+            "F0507",
+            "F0508",
+            "F0544",
+            "F0659",
+            "F0660"
+          ],
+          "finding": "In 23.3 reducing investment cost lifts immediate NPV to 30 versus 26.1 for delay. In 23.5 an operating asset stays on because shutdown is costly. A favorable exercise spread alone cannot settle either choice.",
+          "action": "retained",
+          "destination": "Value an actual choice — §10-3 and chapters 16, 23, 26"
+        },
+        {
+          "unit": "24 · Credit Risk and the Value of Corporate Debt",
+          "where": "pp. 692–693",
+          "ids": [
+            "F0509",
+            "F0510",
+            "F0683",
+            "F0684"
+          ],
+          "finding": "At the same expected payment, stronger recession exposure lifts the required return to 8% and reduces price. Pricing the expectation at the promised yield counts expected loss twice.",
+          "action": "retained",
+          "destination": "Separate forecast error from the market price of risk — chapters 7–9, 24"
+        },
+        {
+          "unit": "R24 · Chapter 24 review and solutions",
+          "where": "pp. 706, 708",
+          "ids": [
+            "F0511",
+            "F0512",
+            "F0519",
+            "F0664",
+            "F0685",
+            "F0686"
+          ],
+          "finding": "The default put shifts the loss to creditors. Self-test 24.1 holds required return fixed while zero recovery raises promised yield to 35%, with expected receipts only 840.",
+          "action": "expanded",
+          "destination": "Separate forecast error from the market price of risk — chapters 7–9, 24"
+        },
+        {
+          "unit": "25 · The Many Different Kinds of Debt",
+          "where": "pp. 727–728, 730–731",
+          "ids": [
+            "F0520",
+            "F0521",
+            "F0522",
+            "F0523",
+            "F0524",
+            "F0538",
+            "F0539",
+            "F0647",
+            "F0648",
+            "F0692",
+            "F0693",
+            "F0694",
+            "F0695",
+            "F0696"
+          ],
+          "finding": "The revolver charges even on unused capacity. Discount borrowing uses net proceeds. Receivables in a collateral account reduce the loan. A large debt issue as well as an asset sale can trigger a sweep. Breach may permit renegotiation.",
+          "action": "expanded",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "R25 · Chapter 25 review and solutions",
+          "where": "pp. 733, 739",
+          "ids": [
+            "F0525",
+            "F0526",
+            "F0546",
+            "F0547",
+            "F0690",
+            "F0691"
+          ],
+          "finding": "A negative pledge limits security for later borrowing unless existing unsecured bonds receive equal treatment. The solutions also separate conversion value from face and measure a discount loan against cash received.",
+          "action": "expanded",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "C25 · The Shocking Demise of Mr. Thorndike",
+          "where": "p. 740",
+          "ids": [
+            "F0527",
+            "F0542",
+            "F0665"
+          ],
+          "finding": "Measuring a gain requires subtracting the prior claim price. A convertible with 1,000 face can tender 110 shares for 1,100 but had traded at 1,039.50 before the offer. The rest of the family ranking depends on holdings and debt prices.",
+          "action": "compressed",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "A25 · Project Finance",
+          "where": "pp. 741–742",
+          "ids": [
+            "F0528",
+            "F0529",
+            "F0666",
+            "F0667"
+          ],
+          "finding": "Separate ownership limits parent exposure in conjunction with construction, sales and government arrangements. The geothermal example also has a swap. Its lending capacity depends on those transfers.",
+          "action": "compressed",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "26 · Leasing",
+          "where": "pp. 749–750, 752–754",
+          "ids": [
+            "F0530",
+            "F0531",
+            "F0532",
+            "F0533",
+            "F0534",
+            "F0535",
+            "F0668",
+            "F0669",
+            "F0670",
+            "F0671",
+            "F0672",
+            "F0673"
+          ],
+          "finding": "Cancellable rent buys operating flexibility. The financing comparison instead matches all future net payments. If interest shields cannot be used, the schedule must reflect that and a single after-tax rate can mislead.",
+          "action": "expanded",
+          "destination": "Value an actual choice — §10-3 and chapters 16, 23, 26"
+        },
+        {
+          "unit": "R26 · Chapter 26 review and solutions",
+          "where": "pp. 757, 762",
+          "ids": [
+            "F0536",
+            "F0537",
+            "F0540",
+            "F0649",
+            "F0697",
+            "F0698"
+          ],
+          "finding": "The comparison is between proceeds given matching payments. In the alternate calculation higher deductions for rent still fail to offset earlier loss of depreciation benefits. A favorable financing comparison alone cannot settle acquisition.",
+          "action": "expanded",
+          "destination": "Value an actual choice — §10-3 and chapters 16, 23, 26"
+        },
+        {
+          "unit": "27 · Managing Risk",
+          "where": "pp. 765, 767–768, 783–785",
+          "ids": [
+            "F0550",
+            "F0551",
+            "F0552",
+            "F0553",
+            "F0554",
+            "F0555",
+            "F0556"
+          ],
+          "finding": "Higher oil prices expand both cash and investment needs. A long domestic research program has a different need for stability. Common shocks survive pooling. Potterton’s matched-duration debt only approximates a cash-flow match and requires ongoing adjustment.",
+          "action": "expanded",
+          "destination": "Match the protection to the liability — chapters 3, 27–28, 34"
+        },
+        {
+          "unit": "R27 · Chapter 27 review and solutions",
+          "where": "pp. 788–789, 795",
+          "ids": [
+            "F0557",
+            "F0558",
+            "F0646"
+          ],
+          "finding": "A financial offset available to investors differs from a firm’s own abandonment choice. An imperfectly correlated substitute leaves basis risk. Rebalancing is needed even if the hedge initially matches.",
+          "action": "expanded",
+          "destination": "Match the protection to the liability — chapters 3, 27–28, 34"
+        },
+        {
+          "unit": "C27 · Rensselaer Advisers",
+          "where": "pp. 796–798, Table 27.6",
+          "ids": [
+            "F0559",
+            "F0560",
+            "F0573",
+            "F0574",
+            "F0575"
+          ],
+          "finding": "The 2040 row repeats 2041’s discounted entries. Discounting its actual promised benefit gives 2.613 million and reconciles the 5% totals. After the stated 2026 payment the 21 remaining years at 4% give liability value 90.42 million and duration 7.98. With assets of 78, matching dollar sensitivity takes 9.25 years of asset duration and leaves a deficit.",
+          "action": "corrected",
+          "destination": "Match the protection to the liability — chapters 3, 27–28, 34"
+        },
+        {
+          "unit": "28 · International Financial Management",
+          "where": "pp. 812–815 incl. p. 813 n. 20",
+          "ids": [
+            "F0561",
+            "F0562",
+            "F0563",
+            "F0564",
+            "F0565",
+            "F0566"
+          ],
+          "finding": "Dollar billing can eliminate a receivable’s transaction exposure and leave competition exposed to a real fall in the krona. Discounting and converting need rates appropriate to the cash-flow currency.",
+          "action": "expanded",
+          "destination": "Match the protection to the liability — chapters 3, 27–28, 34"
+        },
+        {
+          "unit": "R28 · Chapter 28 review and solutions",
+          "where": "pp. 816, 819–820, 825–826",
+          "ids": [
+            "F0567",
+            "F0568",
+            "F0569",
+            "F0570",
+            "F0576",
+            "F0577",
+            "F0578"
+          ],
+          "finding": "The 121,000 receipt comes in two years. The parity calculation uses two years despite the one-year label. The next answer on p. 826 is numbered 28.6 again but concerns 28.7, an unrelated expropriation problem.",
+          "action": "corrected",
+          "destination": "Match the protection to the liability — chapters 3, 27–28, 34"
+        },
+        {
+          "unit": "C28 · Exacta, s.a.",
+          "where": "pp. 826–827",
+          "ids": [
+            "F0571",
+            "F0572"
+          ],
+          "finding": "A short collection lag on exports differs from continuing plant exposure. Dollar costs already absorb some sales receipts. Forward sales of the gross receipts and borrowing against plant cost are distinct mismatches.",
+          "action": "expanded",
+          "destination": "Match the protection to the liability — chapters 3, 27–28, 34"
+        },
+        {
+          "unit": "29 · Financial Analysis",
+          "where": "pp. 834, 837–838, 843, 845",
+          "ids": [
+            "F0579",
+            "F0580",
+            "F0581",
+            "F0582",
+            "F0583",
+            "F0584"
+          ],
+          "finding": "Residual income charges for capital. Missing brand assets inflate book returns and expensed research can depress them. A comfortable interest ratio cannot establish principal repayment capacity. Current ratios also omit ready credit.",
+          "action": "expanded",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "R29 · Chapter 29 review and solutions",
+          "where": "pp. 849, 855",
+          "ids": [
+            "F0585",
+            "F0586"
+          ],
+          "finding": "Paying bills reduces assets and liabilities equally, lifting the current ratio while net working capital stays unchanged. Buying inventory for cash instead lowers the quick ratio while leaving the current ratio alone.",
+          "action": "expanded",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "30 · Financial Planning",
+          "where": "pp. 865–868, 875–876 with nn. 16–18",
+          "ids": [
+            "F0587",
+            "F0588",
+            "F0589",
+            "F0590",
+            "F0591",
+            "F0592",
+            "F0593",
+            "F0594",
+            "F0595",
+            "F0596",
+            "F0643"
+          ],
+          "finding": "A second-quarter funding peak coexists with a year-end surplus. Internal growth excludes all new outside funds. A sustainable path can borrow at fixed leverage. The corresponding rates of return need to be solved with the growth assumptions.",
+          "action": "expanded",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "R30 · Chapter 30 review and solutions",
+          "where": "pp. 877, 886 with pp. 866, 868",
+          "ids": [
+            "F0597",
+            "F0598",
+            "F0599"
+          ],
+          "finding": "Rebuilt both limits in 30.3. The solution rolls 107.2 of bills against a manager estimate of 100. Holding the estimate and cash floor fixed leaves a 7.23 million gap before rounding.",
+          "action": "retained",
+          "destination": "Worked Example"
+        },
+        {
+          "unit": "31 · Working Capital Management",
+          "where": "pp. 891, 895 n. 6, 897–898",
+          "ids": [
+            "F0600",
+            "F0601",
+            "F0602",
+            "F0603",
+            "F0604",
+            "F0605",
+            "F0608",
+            "F0609"
+          ],
+          "finding": "The narrative assumes 39 payable days. The table’s payables and cost inputs give 45.56, changing the unrounded cycle to 58.63 days. Costs of extending credit depend on the amount advanced and the extra days. A first payment also opens a conditional repeat sale.",
+          "action": "corrected",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "R31 · Chapter 31 review and solutions",
+          "where": "pp. 909, 916",
+          "ids": [
+            "F0606",
+            "F0607"
+          ],
+          "finding": "Cast Iron’s collection cutoff rises from 5/6 to 0.9 when cost rises to 1,080 at unchanged receipts. Repeat business can reverse a first-sale decision. A shorter final credit term raises the annual cost of skipping the same discount.",
+          "action": "expanded",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "32 · Mergers",
+          "where": "pp. 924–925, 928–929",
+          "ids": [
+            "F0610",
+            "F0611",
+            "F0612",
+            "F0613",
+            "F0614"
+          ],
+          "finding": "World’s EPS increase coexists with an unchanged combined value and a lower multiple. In the separate positive-synergy example cash payment gives the seller 15 of 25 million in gains, leaving 10 for the buyer.",
+          "action": "expanded",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "R32 · Chapter 32 review and solutions",
+          "where": "pp. 942, 946–947",
+          "ids": [
+            "F0615",
+            "F0616",
+            "F0627"
+          ],
+          "finding": "Integration can help where research obligations resist contracting. For equity consideration, sellers’ post-merger value determines the premium. An exact third in 32.5 matters despite the abbreviated 0.33 in print.",
+          "action": "expanded",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "A32 · Conglomerate Mergers and Value Additivity",
+          "where": "pp. 948–949",
+          "ids": [
+            "F0617",
+            "F0618"
+          ],
+          "finding": "Investors must retain access to the original range of risks. With substitutes the bundle has the additive price. If the assets are unique, the bundle can narrow choice and reduce value.",
+          "action": "expanded",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "33 · Corporate Restructuring",
+          "where": "pp. 957, 962–963, 971",
+          "ids": [
+            "F0619",
+            "F0620",
+            "F0621",
+            "F0622",
+            "F0623",
+            "F0624"
+          ],
+          "finding": "Newly separated shares can go directly to owners or be sold for the parent. Carried interest has option-like incentives and fund life constrains exit. Workouts depend on creditor bargaining and do not guarantee proportional payment.",
+          "action": "expanded",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "R33 · Chapter 33 review and solutions",
+          "where": "pp. 973, 976",
+          "ids": [
+            "F0625",
+            "F0626"
+          ],
+          "finding": "New borrowing can force discipline with or without a change in control. The same payments can limit a growing company’s investment opportunities. A spin-off itself pays no cash.",
+          "action": "expanded",
+          "destination": "Check what the headline number rewards — chapters 4, 11–12, 32–33"
+        },
+        {
+          "unit": "34 · Conclusion, including A Final Word",
+          "where": "pp. 977–979, 981, 984–986",
+          "ids": [
+            "F0628",
+            "F0629",
+            "F0630",
+            "F0631",
+            "F0632",
+            "F0633",
+            "F0634"
+          ],
+          "finding": "The synthesis retains comparable-risk valuation, agency and nondiversifiable risk. Consumption needs can explain apparently concentrated holdings. Cash provides declining marginal liquidity services, with neither a universal reserve nor an illiquidity premium supplied.",
+          "action": "expanded",
+          "destination": "Match the protection to the liability — chapters 3, 27–28, 34"
+        },
+        {
+          "unit": "GLS · Glossary",
+          "where": "pp. 988, 990–991",
+          "ids": [
+            "F0635",
+            "F0636",
+            "F0637",
+            "F0638"
+          ],
+          "finding": "Working capital denotes the difference between current assets and liabilities. Duration weights discounted dates. European parity and the option to change a project need their own operating conditions.",
+          "action": "compressed",
+          "destination": "Test access to cash when it matters — chapters 25, 27, 29–31"
+        },
+        {
+          "unit": "IDX · Index and terminal leaves",
+          "where": "pp. 993, 1009–1010, 1021 and PDF leaves 1053–1057",
+          "ids": [
+            "F0639",
+            "F0640",
+            "F0641",
+            "F0642"
+          ],
+          "finding": "The index distinguishes Macaulay duration from modified duration, sends adverse selection to p. 768 and ends at the Z-score entry. Five remaining PDF leaves have no extracted text.",
+          "action": "excluded",
+          "destination": "Navigation aids carry no additional financial decision rule."
+        }
+      ],
+      "scope": "International fourteenth edition, McGraw Hill, copyright 2023. The original PDF has 1,057 leaves. Printed pp. 1–1021 correspond to leaves 32–1052. The converted Markdown identifies the same edition. The review distinguishes all 34 chapters, 33 end-of-chapter reviews, twelve separately titled mini-cases, five appendices, introductory material, glossary and index. Chapter 34 ends with a concluding section.",
+      "gap": "The earlier guide covered several computational examples but gave little leverage for converting value to spendable cash, separating private claims and exposure, testing the assumptions of option and lease comparisons, or reconstructing a funding schedule when printed entries conflict.",
+      "result": "Added the spending and lending condition, dated loan and indexation examples, grant forfeiture and actual proceeds, financing and control, conditional investment and repeat sales, currency matching, liability sensitivity and the limits of leverage. Rebuilt the pension and cash-cycle inputs and differentiated the option floor, annual rate weights, date conventions and the payable limit from inconsistent printed instructions.",
+      "limits": "Selected arguments, worked calculations, solutions and visual checks within every unit, not a line-by-line transcription or a solution to every exercise. The edition’s taxes, market assumptions and instruments are historical teaching examples. Where source figures disagree, separate the stated illustration from the calculation using the listed inputs. No claim is made for a general illiquidity premium or a transferable hedge ratio.",
+      "plan": [
+        7200,
+        8150
+      ],
+      "why": "Keep an integrated sequence for incremental cash, risk, real options, credit, capital claims and working capital. Add operational boundaries for investors, workers and private owners after checking all 34 chapters. The wider technical guide assumes coverage of pricing derivations, deal execution and institution-specific detail beyond the task.",
+      "allocation_review": "Cash timing, contingencies and competing claims on the same funds receive more detail than corporate transactions with little bearing on the household. The file respects the local ceiling.",
+      "report": "corporate-finance.md",
+      "source_keys": [
+        "11",
+        "11p"
+      ]
+    }
+  },
+  "edition_ids": [],
+  "decisions": {
+    "excluded": 22,
+    "expanded": 83,
+    "retained": 9,
+    "corrected": 14,
+    "compressed": 35
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "phase": "development",
+  "independent_final": false,
+  "retrieval_experiment": {
+    "core_references": {
+      "score": 8,
+      "all_criteria_passed": true,
+      "provider_total_tokens": null,
+      "retrieved_characters": 0,
+      "missed_qualifications": 0,
+      "retrieval_note": "Counts for the precise portions read were unavailable. See references_loaded and the accompanying records. Zero is a validator default."
+    }
+  },
+  "passed": true,
+  "totals": {
+    "baseline": 6,
+    "core": 6,
+    "core_references": 8
+  },
+  "per_task": {
+    "apply-01": {
+      "baseline": 0,
+      "core": 0,
+      "core_references": 2
+    },
+    "inapplicable-01": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "disagreement-01": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "unsupported-01": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    }
+  },
+  "regressions": [],
+  "core_gain": 0,
+  "reference_gain": 2,
+  "note": "A tie does not demonstrate added value. Grades and isolation are recorded evidence, not independently proven by this checker."
+}

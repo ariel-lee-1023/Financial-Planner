@@ -2,8 +2,8 @@
 """Validate Financial Planner's established module names using Books-to-Skill-Refs checks.
 
 Usage: python3 fidelity-ledger/validate_existing_layout.py PROJECT --tool-root METATOOL
-The unmodified generic profile report is retained. Its one reference-prefix mismatch
-is handled explicitly; every actual source module is then checked by the same methods.
+The published inventory distinguishes nine sources from the synthesis guide.
+All generic validation errors are retained alongside the local planning checks.
 """
 import argparse
 import hashlib
@@ -23,10 +23,10 @@ sys.path.insert(0,str(tool/'tools'))
 spec=importlib.util.spec_from_file_location('library_validator',tool/'tools/validate_library.py')
 v=importlib.util.module_from_spec(spec); sys.modules[spec.name]=v; spec.loader.exec_module(v)
 raw=v.validate(root,layout='published-repo')
-known='no references/reference-*.md files — a library needs at least one book'
 rep=v.Report()
-for err in raw.errors:
- if err!=known: rep.error(err)
+rep.errors.extend(raw.errors)
+if raw.facts.get('books') != 9 or set(raw.facts.get('guides',{})) != {'synthesis-and-examples.md'}:
+ rep.error('Expected nine checked sources and one separately routed synthesis guide')
 expected={'basic-economics.md','games-and-information.md','superforecasting.md','corporate-finance.md','die-with-zero.md','financial-planning-process.md','value-of-debt.md','wealth-ladder.md','just-keep-buying.md','synthesis-and-examples.md'}
 refs=sorted((root/'references').glob('*.md'))
 if {p.name for p in refs}!=expected: rep.error('Unexpected reference inventory')
@@ -38,15 +38,15 @@ for p in refs:
  if p.name!='synthesis-and-examples.md': v.check_reference(p,'study',rep)
  else:
   n=v.estimate_tokens(p.read_text()); rep.facts['synthesis_tokens']=n
-  if n>8500: rep.error('Synthesis exceeds reference hard cap')
 for name in expected:
- if v.estimate_tokens((root/'references'/name).read_text())>8500: rep.error(name+' exceeds the chosen reference/text cap')
+ if not (root/'references'/name).is_file(): continue
+ if v.estimate_tokens((root/'references'/name).read_text())>8500: rep.error(name+' exceeds the local 8,500-token limit')
 for p in [root/'SKILL.md',root/'README.md',root/'AGENTS.md',*refs]:
  for _,link in v.MD_LINK.findall(p.read_text()):
   if link.startswith(('https://','http://','#','mailto:')): continue
   target=(p.parent/link.split('#')[0]).resolve()
   if not target.is_relative_to(root) or not target.exists(): rep.error(f'Broken or escaping link: {p.name}: {link}')
-if 'fidelity-ledger/' in text.split('## Loading depth (host-agent note)',1)[1]: rep.error('Maintainer ledger in runtime routing')
+if 'fidelity-ledger/' in text.partition('## Loading depth (host-agent note)')[2]: rep.error('Maintainer ledger in runtime routing')
 if not (root/'.agents/skills/financial-planner').is_symlink() or (root/'.agents/skills/financial-planner').readlink()!=Path('../..'): rep.error('Invalid discovery alias')
 if 'Copyright (c) 2026 Ariel Lee' not in (root/'LICENSE').read_text(): rep.error('Authorship notice differs')
 if '**Default language:** Use English' not in text: rep.error('Missing corpus language declaration')
@@ -81,7 +81,7 @@ assert round(sum(x/1.07**t for t,x in enumerate([-95000,300,300,400,500+sale])),
 assert round(100*23*.2/(23*.2+.95),2)==82.88
 assert round(100*.2*.6/(.2*.6+.8*.2))==43 and .2<80/300<3/7 and 4000-3000+80==1080
 files=[root/'SKILL.md',*refs]
-report={'status':'pass' if not rep.errors else 'fail','generic_profile':{'errors':raw.errors,'warnings':raw.warnings,'facts':raw.facts},'architecture_exception':{'reason':'Existing destination uses descriptive module filenames and a separate synthesis module; preserve its architecture per fold-in instructions.','handled_error':known if known in raw.errors else None,'replacement':'Validate all ten actual routing targets and nine source references explicitly using the unmodified validator methods.'},'native_layout':{'errors':rep.errors,'warnings':rep.warnings,'facts':rep.facts},'injection_scans':scan,'arithmetic':'pass','relative_links':'pass' if not any('link:' in e for e in rep.errors) else 'fail','behavioral_acceptance':'unrun','runtime_sha256':{p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in files},'validator_sha256':hashlib.sha256((tool/'tools/validate_library.py').read_bytes()).hexdigest()}
+report={'status':'pass' if not rep.errors else 'fail','generic_profile':{'errors':raw.errors,'warnings':raw.warnings,'facts':raw.facts},'native_layout':{'errors':rep.errors,'warnings':rep.warnings,'facts':rep.facts},'injection_scans':scan,'arithmetic':'pass','relative_links':'pass' if not any('link:' in e for e in rep.errors) else 'fail','behavioral_acceptance':'outside this structural and arithmetic check','runtime_sha256':{p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in files},'validator_sha256':hashlib.sha256((tool/'tools/validate_library.py').read_bytes()).hexdigest()}
 output=json.dumps(report,indent=2,ensure_ascii=False)+'\n'
 if a.out: a.out.write_text(output)
 print(output)

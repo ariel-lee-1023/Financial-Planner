@@ -1,0 +1,156 @@
+{
+  "profile": "published-repo",
+  "date": "2026-12-27",
+  "scope": "Discovery, reference structure, links from the core and advisory sizes. The separate scans cover the core and references. These checks do not assess expert performance.",
+  "checks": {
+    "errors": [],
+    "warnings": [],
+    "facts": {
+      "skill_root": ".",
+      "discovery_entry": ".agents/skills/financial-planner",
+      "layout": "published-repo",
+      "license": {
+        "spdx_id": "MIT",
+        "standard_text": true,
+        "copyright_notices": [
+          "Copyright (c) 2026 Ariel Lee"
+        ]
+      },
+      "guides": {
+        "synthesis-and-examples.md": 6421
+      },
+      "tables": {},
+      "aliases": {},
+      "support": [],
+      "master_body_tokens": 4250,
+      "master_budget": 5375,
+      "master_capabilities": 10,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
+      "references": {
+        "basic-economics.md": {
+          "tokens": 8252,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 26,
+          "budget": 10949
+        },
+        "corporate-finance.md": {
+          "tokens": 8318,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 34,
+          "budget": 16455
+        },
+        "die-with-zero.md": {
+          "tokens": 3813,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 9,
+          "budget": 7800
+        },
+        "financial-planning-process.md": {
+          "tokens": 8370,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 31,
+          "budget": 15882
+        },
+        "games-and-information.md": {
+          "tokens": 8420,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 15,
+          "budget": 12196
+        },
+        "just-keep-buying.md": {
+          "tokens": 7626,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 21,
+          "budget": 10174
+        },
+        "superforecasting.md": {
+          "tokens": 4500,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 12,
+          "budget": 8496
+        },
+        "value-of-debt.md": {
+          "tokens": 6627,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 7,
+          "budget": 9527
+        },
+        "wealth-ladder.md": {
+          "tokens": 7885,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 13,
+          "budget": 11615
+        }
+      },
+      "books": 9
+    }
+  },
+  "instruction_scans": {
+    "core": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    },
+    "references": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    }
+  },
+  "tools_sha256": {
+    "validate_library.py": "645264caa673de3cf5886009fc4644642feede423c27753ecbd9ada84fec56a6",
+    "published_layout.py": "f48c0f4116c4e8a2b6988b21c3bf96c556f40983335437981f8d903f24dad02c",
+    "reference_budget.py": "11623c9270c5a8c6f9be618c360c2c75d65580e54cedf16b2460b5f8b0aae096",
+    "scan_generated_skill.py": "be4a5a83dca864b535c8012d5f25643592662611ca92ea807b9d25487fa4304f"
+  },
+  "runtime_sha256": {
+    "SKILL.md": "d3e13a6ac91282f98e1cc9a6c4c0f878f2c2fab3e27a5bc080caba44824f7114",
+    "references/basic-economics.md": "579e937a49dddb94b15eba20aa9d4b5846c479f26f50f10ba6ff539b2e0de2e9",
+    "references/corporate-finance.md": "0b602d8850a2bc58810e0aeeffaa10b36bd0e1755141e87c562d2c7a9ce62aaa",
+    "references/die-with-zero.md": "1c8b4ac42f991a5c20f8a21bf8960cb3a206cfb2ef6ad7d87137cd76589ff1e8",
+    "references/financial-planning-process.md": "6e629d10059c62458e525048ffd800ef546548e40b43bc9e554a8db3737e81dc",
+    "references/games-and-information.md": "7a967f4b3e00bb04ec2875520845b6b1e0516e6ff4a379f7a5d66d6a0213dcf2",
+    "references/just-keep-buying.md": "976b19ed79558cbb5c716ac3945577719c931d2cddec9c0f52bc82b2c2934e55",
+    "references/superforecasting.md": "2037ba7f0e9db35c71c28ecedcc41d940e06906a61c36baa2417e7f2317b64f6",
+    "references/synthesis-and-examples.md": "d02438f4ea84eae38e00d6f78456413cff6bba7fcff2f6f3c6fd1e7b998e7e91",
+    "references/value-of-debt.md": "2a6172e09ff83cc9a1a03aa52a011eda695c8f0c898d2fa77126de1e23095533",
+    "references/wealth-ladder.md": "91d0a6e25967aed817121526b4bfb0e9b636a5ccad5c6530e3c2b248535346a6"
+  }
+}

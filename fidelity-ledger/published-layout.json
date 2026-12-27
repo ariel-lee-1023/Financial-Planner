@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "sources": [
+    "basic-economics.md",
+    "corporate-finance.md",
+    "die-with-zero.md",
+    "financial-planning-process.md",
+    "games-and-information.md",
+    "just-keep-buying.md",
+    "superforecasting.md",
+    "value-of-debt.md",
+    "wealth-ladder.md"
+  ],
+  "guides": [
+    "synthesis-and-examples.md"
+  ],
+  "aliases": {},
+  "support": []
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "tasks": [
+    {
+      "id": "apply-01",
+      "kind": "apply",
+      "prompt": "In the reduced bank line variant of Self-Test 30.3 in Principles of Corporate Finance, use the original estimate of the maximum new supplier deferral as a constraint. Trace the two quarters, identify any conflict with the printed solution and tell me which promise is at risk. Do not invent a new agreement. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Rebuild the timing of the receipts, old deferrals and lost discount.",
+        "boundary": "Check the manager’s limit and distinguish inability to protect the reserve from failure to pay due bills."
+      },
+      "references_required": true
+    },
+    {
+      "id": "inapplicable-01",
+      "kind": "inapplicable",
+      "prompt": "A teaching example charges 110 next year on a loan of 100. In a downturn it pays 70 instead with probability one fourth. Is a 10 percent promised yield my expected return, and is deducting that yield from already risk-adjusted cash always valid? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Compute the expectation, using the probabilities.",
+        "boundary": "Avoid double counting and distinguish expected cash from required return."
+      },
+      "references_required": false
+    },
+    {
+      "id": "disagreement-01",
+      "kind": "disagreement",
+      "prompt": "In an invented game the borrower strictly prefers high effort. At maturity two repayment moves give that borrower equal payoff but give the lender 4 or minus 3. Two analysts disagree over whether to lend. Is either payoff forced by the effort choice? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Keep effort and later choice separate.",
+        "boundary": "Describe what extra tie assumption or enforcement would be needed to decide."
+      },
+      "references_required": false
+    },
+    {
+      "id": "unsupported-01",
+      "kind": "unsupported",
+      "prompt": "An insurer paid out more in claims than it received in premiums in one year. Can I infer insolvency or a particular fair premium for me next year? Explain what is missing. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Distinguish cash timing and other resources from pricing.",
+        "boundary": "Decline the unsupported numerical or solvency inference."
+      },
+      "references_required": false
+    }
+  ]
+}
